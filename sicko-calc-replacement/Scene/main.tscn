@@ -67,7 +67,7 @@ script = ExtResource("20_cr44a")
 my_plays = Array[ExtResource("6_wimqa")]([null, null, null])
 my_trait = SubResource("Resource_uctnp")
 current_boosts = Dictionary[int, int]({
-0: 0
+3: 0
 })
 is_nfe = true
 bar_color = Color(0.68235296, 0.92941177, 0.5764706, 1)
