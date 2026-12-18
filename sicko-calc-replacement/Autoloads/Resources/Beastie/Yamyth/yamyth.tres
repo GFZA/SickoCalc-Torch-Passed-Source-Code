@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="Beastie" load_steps=18 format=3 uid="uid://b5j4l6tjok8mx"]
+[gd_resource type="Resource" script_class="Beastie" load_steps=18 format=3 uid="uid://bomy3gbsvlu44"]
 
 [ext_resource type="Script" uid="uid://07ew5v3khpsn" path="res://Autoloads/Resources/Plays/plays.gd" id="1_m3n25"]
 [ext_resource type="Resource" uid="uid://wuyiaek5apnb" path="res://Autoloads/Resources/Trait/majesty.tres" id="2_bb6h4"]
@@ -8,7 +8,7 @@
 [ext_resource type="Resource" uid="uid://b21yp6ypxihut" path="res://Autoloads/Resources/Plays/Attack/Body/boom.tres" id="5_g1btp"]
 [ext_resource type="Resource" uid="uid://bxkqqg076x8wt" path="res://Autoloads/Resources/Plays/Attack/Body/hyperspike.tres" id="5_wiv5i"]
 [ext_resource type="Resource" uid="uid://dlbtvikv8q4n2" path="res://Autoloads/Resources/Plays/Attack/Body/ultimate_attack.tres" id="6_g1btp"]
-[ext_resource type="Resource" uid="uid://dm7kvoffputoc" path="res://Autoloads/Resources/Plays/Attack/Body/overpower.tres" id="7_xvobr"]
+[ext_resource type="Resource" uid="uid://bxnnscsfrl564" path="res://Autoloads/Resources/Plays/Attack/Body/overpower.tres" id="7_xvobr"]
 [ext_resource type="Resource" uid="uid://clbiv5d3ryvv" path="res://Autoloads/Resources/Plays/Attack/Body/thump.tres" id="9_n371g"]
 [ext_resource type="Resource" uid="uid://m72wab08pnvy" path="res://Autoloads/Resources/Plays/Attack/Spirit/turnabout.tres" id="11_5h3y2"]
 [ext_resource type="Resource" uid="uid://drqv7x0y1410r" path="res://Autoloads/Resources/Plays/Attack/Spirit/explosive_spirit.tres" id="12_j3dc8"]
@@ -26,12 +26,12 @@ specie_name = "Yamyth"
 internal_name = "yeti"
 beastiepedia_id = 100
 bar_color = Color(0.38039216, 0.54509807, 0.42352942, 1)
-body_base_pow = 96
-spirit_base_pow = 85
-mind_base_pow = 20
-body_base_def = 85
-spirit_base_def = 100
-mind_base_def = 64
+body_base_pow = 101
+spirit_base_pow = 90
+mind_base_pow = 25
+body_base_def = 90
+spirit_base_def = 105
+mind_base_def = 69
 plays_string_array = Array[String](["pipe", "flex", "hyperspike", "ultimate attack", "overpower", "breaker", "thump", "boom", "turnabout", "explosive spirit", "supercommit", "exhaust", "stinky", "blaze", "call out", "shield", "body ready", "patience", "grit", "cover", "mark", "rumble", "demolish", "thrash", "wall", "menace", "reign"])
 traits_string_array = Array[String](["majesty"])
 possible_plays = Array[ExtResource("1_m3n25")]([ExtResource("5_wiv5i"), ExtResource("6_g1btp"), ExtResource("7_xvobr"), ExtResource("3_f1kon"), ExtResource("9_n371g"), ExtResource("5_g1btp"), ExtResource("11_5h3y2"), ExtResource("12_j3dc8"), ExtResource("13_4cvnv"), ExtResource("21_kfu2m"), ExtResource("15_kfu2m"), ExtResource("26_dtaac")])
@@ -39,6 +39,6 @@ possible_traits = Array[ExtResource("2_nn5kn")]([ExtResource("2_bb6h4")])
 sprites = Dictionary[int, Texture2D]({
 6: ExtResource("32_7gkg7")
 })
-ball_anchor_position_receive = Vector2(150, -135)
-ball_anchor_position_ready = Vector2(73, -170)
+ball_anchor_position_receive = Vector2(56, -92)
+ball_anchor_position_ready = Vector2(85, -165)
 metadata/_custom_type_script = "uid://ehabj4qsgxpl"

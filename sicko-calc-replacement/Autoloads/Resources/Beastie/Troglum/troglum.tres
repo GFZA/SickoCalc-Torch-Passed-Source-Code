@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="Beastie" load_steps=24 format=3 uid="uid://cprskccmhgvhr"]
+[gd_resource type="Resource" script_class="Beastie" load_steps=24 format=3 uid="uid://dsl1gslmck5qe"]
 
 [ext_resource type="Script" uid="uid://07ew5v3khpsn" path="res://Autoloads/Resources/Plays/plays.gd" id="1_ksfct"]
 [ext_resource type="Resource" uid="uid://b7uo748wguuah" path="res://Autoloads/Resources/Trait/unpredictable.tres" id="2_6eo7l"]
@@ -33,12 +33,11 @@ internal_name = "tricky1"
 beastiepedia_id = 48
 is_nfe = true
 bar_color = Color(0.75686276, 0.56078434, 0.54509807, 1)
-body_base_pow = 40
-spirit_base_pow = 28
-mind_base_pow = 73
-body_base_def = 35
-spirit_base_def = 45
-mind_base_def = 57
+spirit_base_pow = 33
+mind_base_pow = 78
+body_base_def = 40
+spirit_base_def = 50
+mind_base_def = 62
 plays_string_array = Array[String](["slice", "role reverse", "twist", "sidewinder", "reach shot", "zinger", "cornershot", "freezeray", "lure shot", "dump", "net rush", "cover", "refresh", "telekinesis", "teleport", "provoke", "whistle", "lock target", "juggle", "tough front", "rocket", "shield", "frazzle", "dive", "nice shot", "trait dance", "rattle", "dig", "ricochet", "stinger", "clear field", "zigzag", "trickspin"])
 traits_string_array = Array[String](["unpredictable", "rogue"])
 possible_plays = Array[ExtResource("1_ksfct")]([ExtResource("3_bg0uo"), ExtResource("5_1odmh"), ExtResource("6_fmk77"), ExtResource("7_a6vds"), ExtResource("8_74lgp"), ExtResource("9_cnas0"), ExtResource("10_nc3jf"), ExtResource("11_exlah"), ExtResource("12_55bhy"), ExtResource("23_5abdr"), ExtResource("26_oe6s3"), ExtResource("27_sdf2i"), ExtResource("29_2177k"), ExtResource("31_wu874"), ExtResource("32_xcgq4"), ExtResource("34_4nn1a"), ExtResource("35_3ht15")])

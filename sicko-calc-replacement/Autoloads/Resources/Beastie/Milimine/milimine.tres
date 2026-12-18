@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="Beastie" load_steps=15 format=3 uid="uid://cjjcww8htw7g4"]
+[gd_resource type="Resource" script_class="Beastie" load_steps=15 format=3 uid="uid://d3c36rvt13aym"]
 
 [ext_resource type="Script" uid="uid://07ew5v3khpsn" path="res://Autoloads/Resources/Plays/plays.gd" id="1_ciy44"]
 [ext_resource type="Script" uid="uid://bslfuaragw1g7" path="res://Autoloads/Resources/Trait/trait.gd" id="2_ck4qy"]
@@ -10,7 +10,7 @@
 [ext_resource type="Resource" uid="uid://c81nspw48g4nv" path="res://Autoloads/Resources/Plays/Attack/Body/rocket.tres" id="6_ffwf1"]
 [ext_resource type="Resource" uid="uid://dvcccgl73ar4r" path="res://Autoloads/Resources/Plays/Attack/Body/high_slam.tres" id="7_r6n7b"]
 [ext_resource type="Resource" uid="uid://clbiv5d3ryvv" path="res://Autoloads/Resources/Plays/Attack/Body/thump.tres" id="8_d1puv"]
-[ext_resource type="Resource" uid="uid://dm7kvoffputoc" path="res://Autoloads/Resources/Plays/Attack/Body/overpower.tres" id="9_old23"]
+[ext_resource type="Resource" uid="uid://bxnnscsfrl564" path="res://Autoloads/Resources/Plays/Attack/Body/overpower.tres" id="9_old23"]
 [ext_resource type="Texture2D" uid="uid://c1s1ho1b6dgs1" path="res://Autoloads/Resources/Beastie/Milimine/icon_milimine.png" id="11_wabw1"]
 [ext_resource type="Resource" uid="uid://cavm6w3nphq5x" path="res://Autoloads/Resources/Plays/Attack/Body/demolish.tres" id="19_8e8dy"]
 [ext_resource type="Resource" uid="uid://cnuhl6sca4x2n" path="res://Autoloads/Resources/Trait/wallbreaker.tres" id="25_k5adq"]
@@ -24,12 +24,12 @@ internal_name = "millipede1"
 beastiepedia_id = 78
 is_nfe = true
 bar_color = Color(1, 0.6784314, 0.15686275, 1)
-body_base_pow = 73
-spirit_base_pow = 25
-mind_base_pow = 30
-body_base_def = 64
-spirit_base_def = 44
-mind_base_def = 81
+body_base_pow = 78
+spirit_base_pow = 30
+mind_base_pow = 35
+body_base_def = 69
+spirit_base_def = 49
+mind_base_def = 86
 plays_string_array = Array[String](["basic hit", "sidewinder", "breaker", "rocket", "high slam", "thump", "overpower", "lock target", "rumble", "jeer", "exhaust", "patience", "shield", "mind read", "heart harden", "frazzle", "demolish", "dig", "forward pass", "clear field", "mark"])
 traits_string_array = Array[String](["watchtower", "wallbreaker"])
 possible_plays = Array[ExtResource("1_ciy44")]([ExtResource("3_dy135"), ExtResource("4_al0ox"), ExtResource("5_xyimr"), ExtResource("6_ffwf1"), ExtResource("7_r6n7b"), ExtResource("8_d1puv"), ExtResource("9_old23"), ExtResource("19_8e8dy")])

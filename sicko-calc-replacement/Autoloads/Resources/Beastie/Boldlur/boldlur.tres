@@ -1,7 +1,7 @@
-[gd_resource type="Resource" script_class="Beastie" load_steps=21 format=3 uid="uid://civ5dcxje1mq"]
+[gd_resource type="Resource" script_class="Beastie" load_steps=21 format=3 uid="uid://dwr5ar2dwkj71"]
 
 [ext_resource type="Script" uid="uid://07ew5v3khpsn" path="res://Autoloads/Resources/Plays/plays.gd" id="1_63de5"]
-[ext_resource type="Resource" uid="uid://dm1rusd7rm2xl" path="res://Autoloads/Resources/Trait/decoy.tres" id="2_1mwk4"]
+[ext_resource type="Resource" uid="uid://c0pkagkklcmpr" path="res://Autoloads/Resources/Trait/decoy.tres" id="2_1mwk4"]
 [ext_resource type="Script" uid="uid://bslfuaragw1g7" path="res://Autoloads/Resources/Trait/trait.gd" id="2_rysq2"]
 [ext_resource type="Script" uid="uid://ehabj4qsgxpl" path="res://Autoloads/Resources/Beastie/beastie.gd" id="3_mjom6"]
 [ext_resource type="Resource" uid="uid://b3u25d7p8nlhi" path="res://Autoloads/Resources/Plays/Attack/Body/bump.tres" id="3_ot52c"]
@@ -29,12 +29,13 @@ specie_name = "Boldlur"
 internal_name = "rocklizard"
 beastiepedia_id = 77
 bar_color = Color(0.54901963, 0.4117647, 0.41960785, 1)
-body_base_pow = 86
-spirit_base_pow = 22
-mind_base_pow = 75
-body_base_def = 125
-spirit_base_def = 82
-plays_string_array = Array[String](["bump", "breaker", "shove", "rocket", "high slam", "stomp", "thump", "tracker", "lure shot", "ricochet", "cold calculation", "prepared attack", "dig", "forward pass", "deep breath", "feint", "provoke", "flex", "tough front", "hunker", "body ready", "distraction", "quick breath", "exhaust", "shield", "pump up", "menace", "shake off", "basic hit", "rumble", "boom"])
+body_base_pow = 91
+spirit_base_pow = 27
+mind_base_pow = 80
+body_base_def = 130
+spirit_base_def = 87
+mind_base_def = 60
+plays_string_array = Array[String](["bump", "breaker", "shove", "rocket", "high slam", "stomp", "thump", "tracker", "lure shot", "ricochet", "cold calculation", "prepared attack", "dig", "forward pass", "deep breath", "provoke", "flex", "tough front", "hunker", "body ready", "distraction", "quick breath", "exhaust", "shield", "pump up", "menace", "shake off", "basic hit", "rumble", "boom"])
 traits_string_array = Array[String](["decoy", "super armor"])
 possible_plays = Array[ExtResource("1_63de5")]([ExtResource("3_ot52c"), ExtResource("7_oc5g4"), ExtResource("5_vfdvl"), ExtResource("6_y4fcu"), ExtResource("7_nmwn7"), ExtResource("8_dac4p"), ExtResource("9_ii1u2"), ExtResource("10_5o0b4"), ExtResource("22_wh02g"), ExtResource("12_d5ak6"), ExtResource("13_er1e4"), ExtResource("14_22ovd"), ExtResource("31_h72k7"), ExtResource("17_3ph32")])
 possible_traits = Array[ExtResource("2_rysq2")]([ExtResource("2_1mwk4"), ExtResource("35_quao2")])

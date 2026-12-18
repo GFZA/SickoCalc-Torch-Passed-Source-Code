@@ -161,7 +161,7 @@ func get_damage(attacker : Beastie, defender : Beastie, attack : Attack, \
 	if attack_name in LOWEST_DEF_TARGETING_ATTACKS:
 		stats_type_defense = _get_highest_or_lowest_def_stat(false, attacker, defender, attack, jazzed, defender_weepy, tender)
 
-	var total_attack_stat : int = attacker.get_total_stats_value(stats_type_attack) # Will get +5 from being lv.50 in calculation
+	var total_attack_stat : int = attacker.get_total_stats_value(stats_type_attack)
 	var total_defense_stat : int = defender.get_total_stats_value(stats_type_defense)
 	var attack_boosts : int = attacker.get_boosts(stats_type_attack)
 	var defense_boosts : int = defender.get_boosts(stats_type_defense)

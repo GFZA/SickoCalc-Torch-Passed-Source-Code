@@ -50,6 +50,12 @@ current_boosts = Dictionary[int, int]({
 })
 is_nfe = true
 bar_color = Color(0.68235296, 0.92941177, 0.5764706, 1)
+body_base_pow = 50
+spirit_base_pow = 48
+mind_base_pow = 47
+body_base_def = 55
+spirit_base_def = 72
+mind_base_def = 60
 plays_string_array = Array[String](["careful shot", "boom", "lure shot", "breaker", "relaxed hit", "power sap", "dig", "pipe", "forward pass", "refresh", "shield", "exhaust", "clear field", "hunker", "tough front", "mark", "torch pass", "call out", "chill out", "heat up", "toppler", "demolish", "snipe"])
 traits_string_array = Array[String](["scavenger", "cleanup"])
 possible_plays = Array[ExtResource("2_vcchh")]([ExtResource("5_gvagf"), ExtResource("12_8eejc"), ExtResource("6_ta5ev"), ExtResource("7_rr5fh"), ExtResource("13_tt5s3"), ExtResource("11_fakko"), ExtResource("8_blo7e"), ExtResource("10_3h7xc"), ExtResource("9_sfsmm")])
@@ -80,6 +86,7 @@ theme_override_constants/margin_top = 100
 theme_override_constants/margin_right = 100
 theme_override_constants/margin_bottom = 100
 script = ExtResource("1_nvjsa")
+beastie = SubResource("Resource_gl0d7")
 
 [node name="BGRec" type="TextureRect" parent="."]
 layout_mode = 2

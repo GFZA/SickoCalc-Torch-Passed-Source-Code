@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="Beastie" load_steps=19 format=3 uid="uid://bvto7rsciq0is"]
+[gd_resource type="Resource" script_class="Beastie" load_steps=19 format=3 uid="uid://r5mffkiq0tq6"]
 
 [ext_resource type="Script" uid="uid://07ew5v3khpsn" path="res://Autoloads/Resources/Plays/plays.gd" id="1_q3d1b"]
 [ext_resource type="Script" uid="uid://bslfuaragw1g7" path="res://Autoloads/Resources/Trait/trait.gd" id="2_alwt5"]
@@ -8,7 +8,7 @@
 [ext_resource type="Resource" uid="uid://b3fafiiiohfee" path="res://Autoloads/Resources/Plays/Attack/Spirit/careful_shot.tres" id="4_q1ghf"]
 [ext_resource type="Resource" uid="uid://kgmhp21oxv4j" path="res://Autoloads/Resources/Plays/Attack/Spirit/relentless.tres" id="5_qrfn8"]
 [ext_resource type="Resource" uid="uid://do2ea4s61g6cl" path="res://Autoloads/Resources/Plays/Attack/Spirit/thriller.tres" id="6_g1l7w"]
-[ext_resource type="Resource" uid="uid://qfxv11mpmmrd" path="res://Autoloads/Resources/Plays/Attack/Spirit/raw_fury.tres" id="7_4d40d"]
+[ext_resource type="Resource" uid="uid://beu1a5lfm5wds" path="res://Autoloads/Resources/Plays/Attack/Spirit/raw_fury.tres" id="7_4d40d"]
 [ext_resource type="Resource" uid="uid://jh6i5gw62j55" path="res://Autoloads/Resources/Plays/Attack/Spirit/bring_the_heat.tres" id="8_ams18"]
 [ext_resource type="Resource" uid="uid://bjcli6tikgdm3" path="res://Autoloads/Resources/Plays/Attack/Body/power_sap.tres" id="9_nujgk"]
 [ext_resource type="Resource" uid="uid://dvcccgl73ar4r" path="res://Autoloads/Resources/Plays/Attack/Body/high_slam.tres" id="10_eatb0"]
@@ -28,12 +28,13 @@ internal_name = "bat1"
 beastiepedia_id = 86
 is_nfe = true
 bar_color = Color(1, 0.8117647, 0.03529412, 1)
-body_base_pow = 72
-spirit_base_pow = 76
-mind_base_pow = 29
-body_base_def = 28
-spirit_base_def = 68
-plays_string_array = Array[String](["beginner effort", "careful shot", "relentless", "thriller", "raw fury", "bring the heat", "power sap", "high slam", "dive", "refresh", "daring pass", "set", "forward pass", "call out", "calming aura", "battle cry", "exhaust", "quick tag", "shield", "high five", "steal", "flight", "scream", "cook", "goo-goo eyes", "swarm", "whistle", "squeeze"])
+body_base_pow = 77
+spirit_base_pow = 81
+mind_base_pow = 34
+body_base_def = 33
+spirit_base_def = 73
+mind_base_def = 60
+plays_string_array = Array[String](["beginner effort", "careful shot", "relentless", "thriller", "raw fury", "bring the heat", "power sap", "high slam", "dive", "refresh", "set", "forward pass", "call out", "calming aura", "battle cry", "exhaust", "quick tag", "shield", "high five", "steal", "flight", "scream", "cook", "goo-goo eyes", "swarm", "whistle", "squeeze"])
 traits_string_array = Array[String](["scavenger"])
 possible_plays = Array[ExtResource("1_q3d1b")]([ExtResource("3_hon8k"), ExtResource("4_q1ghf"), ExtResource("5_qrfn8"), ExtResource("6_g1l7w"), ExtResource("7_4d40d"), ExtResource("8_ams18"), ExtResource("9_nujgk"), ExtResource("10_eatb0"), ExtResource("11_43h5r"), ExtResource("24_rd7x5"), ExtResource("25_8y31x"), ExtResource("26_etw4f"), ExtResource("28_uqhu6")])
 possible_traits = Array[ExtResource("2_alwt5")]([ExtResource("2_xe5rl")])

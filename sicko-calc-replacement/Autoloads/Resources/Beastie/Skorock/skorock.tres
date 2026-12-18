@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="Beastie" load_steps=20 format=3 uid="uid://ksi2pafkcai"]
+[gd_resource type="Resource" script_class="Beastie" load_steps=20 format=3 uid="uid://bx7a2smovudci"]
 
 [ext_resource type="Script" uid="uid://07ew5v3khpsn" path="res://Autoloads/Resources/Plays/plays.gd" id="1_cm0ii"]
 [ext_resource type="Script" uid="uid://bslfuaragw1g7" path="res://Autoloads/Resources/Trait/trait.gd" id="2_082da"]
@@ -29,13 +29,13 @@ internal_name = "rocklizard2"
 beastiepedia_id = 76
 is_nfe = true
 bar_color = Color(0.39607844, 0.49803922, 0.59607846, 1)
-body_base_pow = 78
-spirit_base_pow = 20
-mind_base_pow = 57
-body_base_def = 95
-spirit_base_def = 66
-mind_base_def = 35
-plays_string_array = Array[String](["bump", "breaker", "shove", "rocket", "high slam", "stomp", "thump", "tracker", "lure shot", "ricochet", "cold calculation", "prepared attack", "dig", "forward pass", "deep breath", "feint", "provoke", "flex", "tough front", "hunker", "body ready", "distraction", "quick breath", "exhaust", "shield", "pump up", "menace", "shake off", "basic hit"])
+body_base_pow = 83
+spirit_base_pow = 25
+mind_base_pow = 62
+body_base_def = 100
+spirit_base_def = 71
+mind_base_def = 40
+plays_string_array = Array[String](["bump", "breaker", "shove", "rocket", "high slam", "stomp", "thump", "tracker", "lure shot", "ricochet", "cold calculation", "prepared attack", "dig", "forward pass", "deep breath", "provoke", "flex", "tough front", "hunker", "body ready", "distraction", "quick breath", "exhaust", "shield", "pump up", "menace", "shake off", "basic hit"])
 traits_string_array = Array[String](["steadfast", "armored"])
 possible_plays = Array[ExtResource("1_cm0ii")]([ExtResource("3_ktbeu"), ExtResource("4_1xsxg"), ExtResource("5_2c76o"), ExtResource("6_vpomd"), ExtResource("7_rt2w0"), ExtResource("8_y53wb"), ExtResource("9_16pbr"), ExtResource("10_elvvc"), ExtResource("11_bvg08"), ExtResource("12_hxis0"), ExtResource("13_m5yjf"), ExtResource("14_ulrgr"), ExtResource("31_qf5sg")])
 possible_traits = Array[ExtResource("2_082da")]([ExtResource("2_u86yl"), ExtResource("33_np4cx")])

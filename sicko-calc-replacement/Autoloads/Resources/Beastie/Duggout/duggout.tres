@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="Beastie" load_steps=18 format=3 uid="uid://c8wliurlid8h8"]
+[gd_resource type="Resource" script_class="Beastie" load_steps=18 format=3 uid="uid://iuls8k8rta1i"]
 
 [ext_resource type="Script" uid="uid://07ew5v3khpsn" path="res://Autoloads/Resources/Plays/plays.gd" id="1_hpxhf"]
 [ext_resource type="Resource" uid="uid://cwbpoxdyhsded" path="res://Autoloads/Resources/Trait/unflappable.tres" id="2_h3r0u"]
@@ -14,9 +14,9 @@
 [ext_resource type="Resource" uid="uid://b4lsgcxi4wnpo" path="res://Autoloads/Resources/Plays/Attack/Spirit/cook.tres" id="24_huumu"]
 [ext_resource type="Script" uid="uid://bslfuaragw1g7" path="res://Autoloads/Resources/Trait/trait.gd" id="27_d2ypt"]
 [ext_resource type="Script" uid="uid://ehabj4qsgxpl" path="res://Autoloads/Resources/Beastie/beastie.gd" id="28_fuqgc"]
-[ext_resource type="Resource" uid="uid://qfxv11mpmmrd" path="res://Autoloads/Resources/Plays/Attack/Spirit/raw_fury.tres" id="30_nxeup"]
+[ext_resource type="Resource" uid="uid://beu1a5lfm5wds" path="res://Autoloads/Resources/Plays/Attack/Spirit/raw_fury.tres" id="30_nxeup"]
 [ext_resource type="Resource" uid="uid://k4cycu6o4ffn" path="res://Autoloads/Resources/Plays/Attack/Spirit/counter.tres" id="31_xngbf"]
-[ext_resource type="Resource" uid="uid://cdkt3d3bdwopf" path="res://Autoloads/Resources/Trait/overwork.tres" id="33_1m6hc"]
+[ext_resource type="Resource" uid="uid://bw2mtr4rykxuu" path="res://Autoloads/Resources/Trait/overwork.tres" id="33_1m6hc"]
 
 [resource]
 script = ExtResource("28_fuqgc")
@@ -26,12 +26,12 @@ specie_name = "Duggout"
 internal_name = "bestiemon"
 beastiepedia_id = 102
 bar_color = Color(0.9882353, 0.76862746, 0.6117647, 1)
-body_base_pow = 50
-spirit_base_pow = 100
-mind_base_pow = 25
-body_base_def = 90
-spirit_base_def = 60
-mind_base_def = 75
+body_base_pow = 55
+spirit_base_pow = 105
+mind_base_pow = 30
+body_base_def = 95
+spirit_base_def = 65
+mind_base_def = 80
 plays_string_array = Array[String](["quick set", "calming aura", "pepshot", "bring the heat", "call out", "supercommit", "floater", "dig", "grit", "desperate force", "precision strike", "refresh", "forward pass", "chant", "whistle", "quick breath", "hawkeye", "torch pass", "goo-goo eyes", "shield", "set", "cook", "lure shot", "squeeze", "share snack", "fortify", "build", "raw fury", "counter"])
 traits_string_array = Array[String](["unflappable", "overwork"])
 possible_plays = Array[ExtResource("1_hpxhf")]([ExtResource("5_h3r0u"), ExtResource("6_rujeu"), ExtResource("8_d6vsb"), ExtResource("9_h0gpr"), ExtResource("11_060bl"), ExtResource("12_l4smm"), ExtResource("13_u8pbk"), ExtResource("24_huumu"), ExtResource("13_5ygm3"), ExtResource("30_nxeup"), ExtResource("31_xngbf")])

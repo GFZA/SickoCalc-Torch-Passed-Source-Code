@@ -1,22 +1,22 @@
-[gd_resource type="Resource" script_class="Beastie" load_steps=19 format=3 uid="uid://btw0ogxpvpjia"]
+[gd_resource type="Resource" script_class="Beastie" load_steps=19 format=3 uid="uid://v3lwcay2sepk"]
 
 [ext_resource type="Script" uid="uid://07ew5v3khpsn" path="res://Autoloads/Resources/Plays/plays.gd" id="1_qjkwr"]
 [ext_resource type="Script" uid="uid://bslfuaragw1g7" path="res://Autoloads/Resources/Trait/trait.gd" id="2_m228b"]
 [ext_resource type="Resource" uid="uid://cxew47lphrodh" path="res://Autoloads/Resources/Trait/power_up.tres" id="2_x6tql"]
 [ext_resource type="Script" uid="uid://ehabj4qsgxpl" path="res://Autoloads/Resources/Beastie/beastie.gd" id="3_lr7ij"]
 [ext_resource type="Resource" uid="uid://b3u25d7p8nlhi" path="res://Autoloads/Resources/Plays/Attack/Body/bump.tres" id="3_ojipd"]
-[ext_resource type="Resource" uid="uid://bw6f8btbb43q" path="res://Autoloads/Resources/Plays/Attack/Body/muscle_memory.tres" id="5_cs6qj"]
+[ext_resource type="Resource" uid="uid://bw6f8btbb43q" path="res://Autoloads/Resources/Plays/Attack/Body/muscle_memory.tres" id="6_ojipd"]
 [ext_resource type="Resource" uid="uid://cmh1bw4nmxyfi" path="res://Autoloads/Resources/Plays/Attack/Body/shove.tres" id="8_0efgj"]
 [ext_resource type="Resource" uid="uid://bwt0un7f6ln11" path="res://Autoloads/Resources/Plays/Attack/Spirit/desperate_force.tres" id="13_ukjse"]
 [ext_resource type="Resource" uid="uid://cavm6w3nphq5x" path="res://Autoloads/Resources/Plays/Attack/Body/demolish.tres" id="16_78428"]
 [ext_resource type="Resource" uid="uid://sjm5j6045dgt" path="res://Autoloads/Resources/Plays/Attack/Body/breaker.tres" id="17_0viyx"]
 [ext_resource type="Resource" uid="uid://b153wak5pgbil" path="res://Autoloads/Resources/Plays/Attack/Body/stomp.tres" id="17_sst55"]
 [ext_resource type="Resource" uid="uid://chimd5aoryek2" path="res://Autoloads/Resources/Plays/Attack/Body/relaxed_hit.tres" id="18_ygqyf"]
-[ext_resource type="Resource" uid="uid://48aoek5bqh4d" path="res://Autoloads/Resources/Plays/Attack/Body/kick.tres" id="24_jn0xr"]
+[ext_resource type="Resource" uid="uid://fm04qraev4mu" path="res://Autoloads/Resources/Plays/Attack/Body/kick.tres" id="24_jn0xr"]
 [ext_resource type="Resource" uid="uid://d21bxfdn2ron1" path="res://Autoloads/Resources/Plays/Attack/Body/flying_kick.tres" id="25_q4q2o"]
 [ext_resource type="Resource" uid="uid://bul5jwe1qisst" path="res://Autoloads/Resources/Plays/Attack/Body/vigor_beam.tres" id="25_qoqv2"]
 [ext_resource type="Resource" uid="uid://d1l5unu2xxfdh" path="res://Autoloads/Resources/Plays/Attack/Body/basic_hit.tres" id="27_p3h7v"]
-[ext_resource type="Resource" uid="uid://cdkt3d3bdwopf" path="res://Autoloads/Resources/Trait/overwork.tres" id="30_f7t5k"]
+[ext_resource type="Resource" uid="uid://bw2mtr4rykxuu" path="res://Autoloads/Resources/Trait/overwork.tres" id="30_f7t5k"]
 [ext_resource type="Texture2D" uid="uid://cxl87fpubpji" path="res://Autoloads/Resources/Beastie/Kasaleet/icon_kasaleet.png" id="32_c7s6e"]
 
 [resource]
@@ -27,15 +27,15 @@ specie_name = "Kasaleet"
 internal_name = "cassowary"
 beastiepedia_id = 7
 bar_color = Color(0.36078432, 0.5686275, 0.7882353, 1)
-body_base_pow = 115
-spirit_base_pow = 60
-mind_base_pow = 35
-body_base_def = 105
-spirit_base_def = 45
-mind_base_def = 80
+body_base_pow = 120
+spirit_base_pow = 65
+mind_base_pow = 40
+body_base_def = 110
+spirit_base_def = 50
+mind_base_def = 85
 plays_string_array = Array[String](["bump", "relaxed hit", "net rush", "muscle memory", "shove", "deep breath", "stretch", "quick breath", "hunker", "desperate force", "cover", "call out", "body ready", "stomp", "shield", "hawkeye", "breaker", "reposition", "mark", "smack", "demolish", "kick", "flying kick", "tough front", "vigor beam", "basic hit"])
 traits_string_array = Array[String](["power up", "overwork"])
-possible_plays = Array[ExtResource("1_qjkwr")]([ExtResource("3_ojipd"), ExtResource("18_ygqyf"), ExtResource("5_cs6qj"), ExtResource("8_0efgj"), ExtResource("13_ukjse"), ExtResource("17_sst55"), ExtResource("17_0viyx"), ExtResource("16_78428"), ExtResource("24_jn0xr"), ExtResource("25_q4q2o"), ExtResource("25_qoqv2"), ExtResource("27_p3h7v")])
+possible_plays = Array[ExtResource("1_qjkwr")]([ExtResource("3_ojipd"), ExtResource("18_ygqyf"), ExtResource("6_ojipd"), ExtResource("8_0efgj"), ExtResource("13_ukjse"), ExtResource("17_sst55"), ExtResource("17_0viyx"), ExtResource("16_78428"), ExtResource("24_jn0xr"), ExtResource("25_q4q2o"), ExtResource("25_qoqv2"), ExtResource("27_p3h7v")])
 possible_traits = Array[ExtResource("2_m228b")]([ExtResource("2_x6tql"), ExtResource("30_f7t5k")])
 sprites = Dictionary[int, Texture2D]({
 6: ExtResource("32_c7s6e")

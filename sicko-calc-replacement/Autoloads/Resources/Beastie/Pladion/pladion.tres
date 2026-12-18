@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="Beastie" load_steps=20 format=3 uid="uid://cfifccnbfmo8e"]
+[gd_resource type="Resource" script_class="Beastie" load_steps=20 format=3 uid="uid://b8lpwqk4ytx1p"]
 
 [ext_resource type="Script" uid="uid://07ew5v3khpsn" path="res://Autoloads/Resources/Plays/plays.gd" id="1_he5uj"]
 [ext_resource type="Resource" uid="uid://dc45gmv3q1bg7" path="res://Autoloads/Resources/Trait/charge.tres" id="2_7q6vv"]
@@ -28,12 +28,11 @@ specie_name = "Pladion"
 internal_name = "platypus"
 beastiepedia_id = 101
 bar_color = Color(0.5568628, 0.52156866, 0.8784314, 1)
-body_base_pow = 40
-spirit_base_pow = 50
-mind_base_pow = 78
-body_base_def = 81
-spirit_base_def = 70
-mind_base_def = 108
+spirit_base_pow = 55
+mind_base_pow = 83
+body_base_def = 86
+spirit_base_def = 75
+mind_base_def = 113
 plays_string_array = Array[String](["tracker", "practice shot", "cornershot", "freezeray", "nerve strike", "floater", "stinger", "dump", "tactical pass", "cover", "pipe", "forward pass", "meditate", "telekinesis", "assess", "overthink", "lock target", "mark", "lay trap", "smack", "mind read", "shield", "staredown", "frazzle", "pierce", "snipe", "heat up", "echo strike", "zigzag", "intimidate", "ricochet"])
 traits_string_array = Array[String](["charge", "vicious"])
 possible_plays = Array[ExtResource("1_he5uj")]([ExtResource("3_mi5rp"), ExtResource("4_eegox"), ExtResource("5_tsqgx"), ExtResource("6_6rhyp"), ExtResource("7_uyjg2"), ExtResource("8_8ux05"), ExtResource("9_a4qx1"), ExtResource("10_djabu"), ExtResource("27_8snmd"), ExtResource("11_bum0c"), ExtResource("30_5juw1"), ExtResource("31_k73ev"), ExtResource("33_g6ldr")])

@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="Beastie" load_steps=20 format=3 uid="uid://cq7kbq683dhlg"]
+[gd_resource type="Resource" script_class="Beastie" load_steps=21 format=3 uid="uid://b7tem8g8fnns4"]
 
 [ext_resource type="Script" uid="uid://07ew5v3khpsn" path="res://Autoloads/Resources/Plays/plays.gd" id="1_amqg4"]
 [ext_resource type="Script" uid="uid://bslfuaragw1g7" path="res://Autoloads/Resources/Trait/trait.gd" id="2_3jf0w"]
@@ -6,9 +6,10 @@
 [ext_resource type="Script" uid="uid://ehabj4qsgxpl" path="res://Autoloads/Resources/Beastie/beastie.gd" id="3_lntyd"]
 [ext_resource type="Resource" uid="uid://cm70uava1yg8o" path="res://Autoloads/Resources/Plays/Attack/Spirit/beginner_effort.tres" id="3_oksdb"]
 [ext_resource type="Resource" uid="uid://bw6f8btbb43q" path="res://Autoloads/Resources/Plays/Attack/Body/muscle_memory.tres" id="5_e76ab"]
+[ext_resource type="Resource" uid="uid://kgmhp21oxv4j" path="res://Autoloads/Resources/Plays/Attack/Spirit/relentless.tres" id="6_e76ab"]
 [ext_resource type="Resource" uid="uid://chimd5aoryek2" path="res://Autoloads/Resources/Plays/Attack/Body/relaxed_hit.tres" id="6_h3n6e"]
 [ext_resource type="Resource" uid="uid://bvconqtxqmogy" path="res://Autoloads/Resources/Plays/Attack/Body/energized.tres" id="11_p1wlu"]
-[ext_resource type="Resource" uid="uid://qfxv11mpmmrd" path="res://Autoloads/Resources/Plays/Attack/Spirit/raw_fury.tres" id="14_t4sj7"]
+[ext_resource type="Resource" uid="uid://beu1a5lfm5wds" path="res://Autoloads/Resources/Plays/Attack/Spirit/raw_fury.tres" id="14_t4sj7"]
 [ext_resource type="Resource" uid="uid://bthchfd4wjutk" path="res://Autoloads/Resources/Plays/Attack/Spirit/comeback.tres" id="15_gmmcx"]
 [ext_resource type="Resource" uid="uid://b21yp6ypxihut" path="res://Autoloads/Resources/Plays/Attack/Body/boom.tres" id="15_y3aso"]
 [ext_resource type="Resource" uid="uid://b2kpbvkxp4t8l" path="res://Autoloads/Resources/Plays/Attack/Spirit/swarm.tres" id="21_jm8a4"]
@@ -28,15 +29,14 @@ specie_name = "Heliath"
 internal_name = "spirit"
 beastiepedia_id = 97
 bar_color = Color(1, 0.69803923, 0.0627451, 1)
-body_base_pow = 55
-spirit_base_pow = 110
-mind_base_pow = 45
-body_base_def = 45
-spirit_base_def = 105
-mind_base_def = 75
-plays_string_array = Array[String](["beginner effort", "relaxed hit", "muscle memory", "daring pass", "net rush", "forward pass", "cheer", "heart harden", "energized", "boom", "tough front", "raw fury", "comeback", "shield", "dramatic exit", "exhaust", "heat up", "hum", "swarm", "rally", "turnabout", "thriller", "eruption", "heat wave", "cook"])
+body_base_pow = 60
+spirit_base_pow = 115
+mind_base_pow = 50
+spirit_base_def = 110
+mind_base_def = 80
+plays_string_array = Array[String](["beginner effort", "relaxed hit", "muscle memory", "relentless", "daring pass", "net rush", "forward pass", "cheer", "heart harden", "energized", "boom", "tough front", "raw fury", "comeback", "shield", "dramatic exit", "exhaust", "heat up", "hum", "swarm", "rally", "turnabout", "thriller", "eruption", "heat wave", "cook"])
 traits_string_array = Array[String](["avenger", "determination"])
-possible_plays = Array[ExtResource("1_amqg4")]([ExtResource("3_oksdb"), ExtResource("6_h3n6e"), ExtResource("5_e76ab"), ExtResource("11_p1wlu"), ExtResource("15_y3aso"), ExtResource("14_t4sj7"), ExtResource("15_gmmcx"), ExtResource("21_jm8a4"), ExtResource("23_0ntwa"), ExtResource("24_hsjo7"), ExtResource("25_kyltt"), ExtResource("26_65hn0"), ExtResource("27_uv56y")])
+possible_plays = Array[ExtResource("1_amqg4")]([ExtResource("3_oksdb"), ExtResource("6_h3n6e"), ExtResource("5_e76ab"), ExtResource("6_e76ab"), ExtResource("11_p1wlu"), ExtResource("15_y3aso"), ExtResource("14_t4sj7"), ExtResource("15_gmmcx"), ExtResource("21_jm8a4"), ExtResource("23_0ntwa"), ExtResource("24_hsjo7"), ExtResource("25_kyltt"), ExtResource("26_65hn0"), ExtResource("27_uv56y")])
 possible_traits = Array[ExtResource("2_3jf0w")]([ExtResource("2_lntyd"), ExtResource("29_2ru24")])
 sprites = Dictionary[int, Texture2D]({
 6: ExtResource("31_tsaht")

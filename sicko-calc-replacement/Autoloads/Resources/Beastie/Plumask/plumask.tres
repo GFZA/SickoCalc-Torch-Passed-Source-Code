@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="Beastie" load_steps=21 format=3 uid="uid://cdwgsis3j7g1g"]
+[gd_resource type="Resource" script_class="Beastie" load_steps=21 format=3 uid="uid://b424cbjwblgdi"]
 
 [ext_resource type="Script" uid="uid://07ew5v3khpsn" path="res://Autoloads/Resources/Plays/plays.gd" id="1_fo56u"]
 [ext_resource type="Script" uid="uid://bslfuaragw1g7" path="res://Autoloads/Resources/Trait/trait.gd" id="2_73rju"]
@@ -8,7 +8,7 @@
 [ext_resource type="Resource" uid="uid://bthchfd4wjutk" path="res://Autoloads/Resources/Plays/Attack/Spirit/comeback.tres" id="4_k3j4q"]
 [ext_resource type="Resource" uid="uid://6f6c3ccy6jht" path="res://Autoloads/Resources/Plays/Attack/Mind/perfect_shot.tres" id="6_qg7y4"]
 [ext_resource type="Resource" uid="uid://drqv7x0y1410r" path="res://Autoloads/Resources/Plays/Attack/Spirit/explosive_spirit.tres" id="7_11e1k"]
-[ext_resource type="Resource" uid="uid://qfxv11mpmmrd" path="res://Autoloads/Resources/Plays/Attack/Spirit/raw_fury.tres" id="14_cfmue"]
+[ext_resource type="Resource" uid="uid://beu1a5lfm5wds" path="res://Autoloads/Resources/Plays/Attack/Spirit/raw_fury.tres" id="14_cfmue"]
 [ext_resource type="Resource" uid="uid://c2axghfrxu6m5" path="res://Autoloads/Resources/Plays/Attack/Mind/nerve_strike.tres" id="19_b1j58"]
 [ext_resource type="Texture2D" uid="uid://b6m6pdk4ik857" path="res://Autoloads/Resources/Beastie/Plumask/icon_plumask.png" id="20_m3gke"]
 [ext_resource type="Resource" uid="uid://b2ui5rl5w2grw" path="res://Autoloads/Resources/Plays/Attack/Mind/ego_blast.tres" id="22_u23ft"]
@@ -29,12 +29,12 @@ specie_name = "Plumask"
 internal_name = "moth"
 beastiepedia_id = 16
 bar_color = Color(0.92156863, 0.64705884, 0.40392157, 1)
-body_base_pow = 20
-spirit_base_pow = 105
-mind_base_pow = 95
-body_base_def = 30
-spirit_base_def = 90
-mind_base_def = 75
+body_base_pow = 25
+spirit_base_pow = 110
+mind_base_pow = 100
+body_base_def = 35
+spirit_base_def = 95
+mind_base_def = 80
 plays_string_array = Array[String](["grit", "comeback", "tough front", "perfect shot", "explosive spirit", "overthink", "hunker", "daring pass", "blaze", "shield", "heart harden", "raw fury", "dramatic exit", "frazzle", "provoke", "chill out", "nerve strike", "heat up", "dreadful mist", "ego blast", "splinter", "rattle", "cold calculation", "gloom", "soliloquy", "echo strike", "exhaust", "chant", "practice shot", "rally", "scream", "passion strike"])
 traits_string_array = Array[String](["stirring", "stagecraft"])
 possible_plays = Array[ExtResource("1_fo56u")]([ExtResource("3_yxwjv"), ExtResource("4_k3j4q"), ExtResource("6_qg7y4"), ExtResource("7_11e1k"), ExtResource("14_cfmue"), ExtResource("19_b1j58"), ExtResource("22_u23ft"), ExtResource("23_ubsek"), ExtResource("24_m1fba"), ExtResource("25_ivrcr"), ExtResource("28_0uxma"), ExtResource("31_r8pis"), ExtResource("33_6w4m5"), ExtResource("34_gp3hb")])

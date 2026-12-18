@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="Beastie" load_steps=15 format=3 uid="uid://bbiocdta2wxmv"]
+[gd_resource type="Resource" script_class="Beastie" load_steps=15 format=3 uid="uid://dr7r00rxkdt35"]
 
 [ext_resource type="Script" uid="uid://07ew5v3khpsn" path="res://Autoloads/Resources/Plays/plays.gd" id="1_qfmtq"]
 [ext_resource type="Resource" uid="uid://dwqt1jhpqsqeq" path="res://Autoloads/Resources/Trait/launcher.tres" id="2_78gsq"]
@@ -24,12 +24,12 @@ internal_name = "shark1"
 beastiepedia_id = 58
 is_nfe = true
 bar_color = Color(1, 0.2627451, 0.12156863, 1)
-body_base_pow = 70
-spirit_base_pow = 25
-mind_base_pow = 35
-body_base_def = 40
-spirit_base_def = 65
-mind_base_def = 75
+body_base_pow = 75
+spirit_base_pow = 30
+mind_base_pow = 40
+body_base_def = 45
+spirit_base_def = 70
+mind_base_def = 80
 plays_string_array = Array[String](["thump", "breaker", "rocket", "hyperspike", "launch", "muscle memory", "shove", "exhaust", "trait dance", "flex", "quick breath", "hunker", "body ready", "shield", "dig", "pump up", "cyclone", "high five", "smack", "jeer", "shake off", "basic hit"])
 traits_string_array = Array[String](["launcher", "steadfast"])
 possible_plays = Array[ExtResource("1_qfmtq")]([ExtResource("3_kx75n"), ExtResource("4_4njm1"), ExtResource("5_xo4u2"), ExtResource("6_y165n"), ExtResource("7_o8cqp"), ExtResource("8_mwysh"), ExtResource("9_ug26c"), ExtResource("24_abj3l")])

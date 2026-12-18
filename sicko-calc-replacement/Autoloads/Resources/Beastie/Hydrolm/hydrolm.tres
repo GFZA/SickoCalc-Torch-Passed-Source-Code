@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="Beastie" load_steps=21 format=3 uid="uid://catrtnav8uv5a"]
+[gd_resource type="Resource" script_class="Beastie" load_steps=21 format=3 uid="uid://bya4wsynw23we"]
 
 [ext_resource type="Script" uid="uid://07ew5v3khpsn" path="res://Autoloads/Resources/Plays/plays.gd" id="1_sp66t"]
 [ext_resource type="Script" uid="uid://bslfuaragw1g7" path="res://Autoloads/Resources/Trait/trait.gd" id="2_86y82"]
@@ -18,7 +18,7 @@
 [ext_resource type="Resource" uid="uid://c81nspw48g4nv" path="res://Autoloads/Resources/Plays/Attack/Body/rocket.tres" id="26_ix0oj"]
 [ext_resource type="Resource" uid="uid://b2ui5rl5w2grw" path="res://Autoloads/Resources/Plays/Attack/Mind/ego_blast.tres" id="28_62sue"]
 [ext_resource type="Resource" uid="uid://bscetg05fetwr" path="res://Autoloads/Resources/Plays/Attack/Body/true_strike.tres" id="29_2gb1h"]
-[ext_resource type="Resource" uid="uid://b4npttbg8ic61" path="res://Autoloads/Resources/Trait/torpor.tres" id="32_8x0us"]
+[ext_resource type="Resource" uid="uid://ddl6vska4cnyk" path="res://Autoloads/Resources/Trait/torpor.tres" id="32_8x0us"]
 [ext_resource type="Texture2D" uid="uid://5qwkxais1pym" path="res://Autoloads/Resources/Beastie/Hydrolm/icon_hydrolm.png" id="34_5pbry"]
 
 [resource]
@@ -29,19 +29,19 @@ specie_name = "Hydrolm"
 internal_name = "olm"
 beastiepedia_id = 93
 bar_color = Color(0.28235295, 0.5058824, 0.7921569, 1)
-body_base_pow = 90
-spirit_base_pow = 25
-mind_base_pow = 95
-body_base_def = 60
-spirit_base_def = 80
-mind_base_def = 100
-plays_string_array = Array[String](["practice shot", "shield", "relaxed hit", "precision strike", "stinger", "assess", "power sap", "cover", "rainbow", "meditate", "vigor beam", "spike", "high slam", "prepared attack", "mindfield", "tactical pass", "deep breath", "stretch", "telekinesis", "patience", "cyclone", "exhaust", "fall back", "rocket", "menace", "ego blast", "true strike", "squeeze", "chill out"])
+body_base_pow = 95
+spirit_base_pow = 30
+mind_base_pow = 100
+body_base_def = 65
+spirit_base_def = 85
+mind_base_def = 105
+plays_string_array = Array[String](["practice shot", "shield", "relaxed hit", "precision strike", "stinger", "assess", "power sap", "cover", "rainbow", "meditate", "vigor beam", "spike", "high slam", "prepared attack", "mindfield", "tactical pass", "deep breath", "stretch", "flex", "patience", "cyclone", "exhaust", "fall back", "rocket", "menace", "ego blast", "true strike", "squeeze", "chill out"])
 traits_string_array = Array[String](["restoration", "torpor"])
 possible_plays = Array[ExtResource("1_sp66t")]([ExtResource("3_msy52"), ExtResource("6_mr5xt"), ExtResource("6_opri8"), ExtResource("7_asptf"), ExtResource("11_afi2k"), ExtResource("11_438w8"), ExtResource("13_8jni3"), ExtResource("14_afi2k"), ExtResource("15_7ws76"), ExtResource("16_8u33q"), ExtResource("17_hlkmd"), ExtResource("26_ix0oj"), ExtResource("28_62sue"), ExtResource("29_2gb1h")])
 possible_traits = Array[ExtResource("2_86y82")]([ExtResource("2_ri7ad"), ExtResource("32_8x0us")])
 sprites = Dictionary[int, Texture2D]({
 6: ExtResource("34_5pbry")
 })
-ball_anchor_position_receive = Vector2(30, -140)
-ball_anchor_position_ready = Vector2(120, -120)
+ball_anchor_position_receive = Vector2(45, -130)
+ball_anchor_position_ready = Vector2(110, -75)
 metadata/_custom_type_script = "uid://ehabj4qsgxpl"

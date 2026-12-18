@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="Beastie" load_steps=18 format=3 uid="uid://i0u6cvsrx2th"]
+[gd_resource type="Resource" script_class="Beastie" load_steps=18 format=3 uid="uid://bwm838xrk1jt6"]
 
 [ext_resource type="Script" uid="uid://07ew5v3khpsn" path="res://Autoloads/Resources/Plays/plays.gd" id="1_cj2tx"]
 [ext_resource type="Resource" uid="uid://d4neeunc6wgad" path="res://Autoloads/Resources/Trait/cryptic.tres" id="2_2dtr3"]
@@ -26,12 +26,12 @@ specie_name = "Conjarr"
 internal_name = "wizard"
 beastiepedia_id = 74
 bar_color = Color(0.66266364, 0.31024918, 0.46285915, 1)
-body_base_pow = 60
-spirit_base_pow = 80
-mind_base_pow = 36
-body_base_def = 110
-spirit_base_def = 85
-mind_base_def = 63
+body_base_pow = 65
+spirit_base_pow = 85
+mind_base_pow = 41
+body_base_def = 115
+spirit_base_def = 90
+mind_base_def = 68
 plays_string_array = Array[String](["cut shot", "high slam", "net rush", "staredown", "jammer", "kneebender", "confident pass", "set", "stinky", "feint", "mighty yell", "jeer", "upsetting comment", "mark", "toppler", "intimidate", "clear field", "shield", "frazzle", "dispel", "provoke", "trait dance", "dreadful mist", "eruption", "mind read", "flight", "cook", "soliloquy", "chant", "true strike", "hum", "tornadoball", "distraction", "beginner effort"])
 traits_string_array = Array[String](["cryptic", "enchanter"])
 possible_plays = Array[ExtResource("1_cj2tx")]([ExtResource("3_p783k"), ExtResource("4_11t61"), ExtResource("7_63nne"), ExtResource("8_rxi7h"), ExtResource("6_dga2y"), ExtResource("26_jy71f"), ExtResource("28_gghuv"), ExtResource("29_7bqt0"), ExtResource("32_np0q4"), ExtResource("34_3p18a"), ExtResource("36_fao0l")])

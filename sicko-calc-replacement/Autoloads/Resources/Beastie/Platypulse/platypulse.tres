@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="Beastie" load_steps=18 format=3 uid="uid://cnpfj6u80ggpo"]
+[gd_resource type="Resource" script_class="Beastie" load_steps=18 format=3 uid="uid://ry6aye6tle4m"]
 
 [ext_resource type="Script" uid="uid://07ew5v3khpsn" path="res://Autoloads/Resources/Plays/plays.gd" id="1_q2b64"]
 [ext_resource type="Resource" uid="uid://cug8lvl3nafkb" path="res://Autoloads/Resources/Trait/neural_net.tres" id="2_f806a"]
@@ -26,12 +26,12 @@ specie_name = "Platypulse"
 internal_name = "platypus2"
 beastiepedia_id = 28
 bar_color = Color(0.9882353, 0.85882354, 0.40392157, 1)
-body_base_pow = 26
-spirit_base_pow = 51
-mind_base_pow = 99
-body_base_def = 46
-spirit_base_def = 90
-mind_base_def = 115
+body_base_pow = 31
+spirit_base_pow = 56
+mind_base_pow = 104
+body_base_def = 51
+spirit_base_def = 95
+mind_base_def = 120
 plays_string_array = Array[String](["tracker", "practice shot", "cornershot", "freezeray", "nerve strike", "floater", "stinger", "dump", "tactical pass", "cover", "pipe", "forward pass", "meditate", "telekinesis", "assess", "overthink", "lock target", "mark", "lay trap", "smack", "mind read", "shield", "staredown", "frazzle", "pierce", "snipe", "heat up", "echo strike", "zigzag"])
 traits_string_array = Array[String](["neural net"])
 possible_plays = Array[ExtResource("1_q2b64")]([ExtResource("3_6boed"), ExtResource("4_wf15q"), ExtResource("5_nu00v"), ExtResource("6_jdm1t"), ExtResource("7_i4j0s"), ExtResource("8_bntr3"), ExtResource("9_0vn3a"), ExtResource("10_ouox0"), ExtResource("27_7bt6e"), ExtResource("9_x0tb2"), ExtResource("30_kb2ht"), ExtResource("31_o6pg4")])

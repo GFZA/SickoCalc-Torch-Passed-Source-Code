@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="Beastie" load_steps=17 format=3 uid="uid://dnt7lmxtw3jws"]
+[gd_resource type="Resource" script_class="Beastie" load_steps=17 format=3 uid="uid://c81vmvdxeng5d"]
 
 [ext_resource type="Script" uid="uid://07ew5v3khpsn" path="res://Autoloads/Resources/Plays/plays.gd" id="1_vu622"]
 [ext_resource type="Resource" uid="uid://6w7rqkv1fe6m" path="res://Autoloads/Resources/Trait/nimble.tres" id="2_mjt10"]
@@ -8,7 +8,7 @@
 [ext_resource type="Resource" uid="uid://8irsgl20f2ew" path="res://Autoloads/Resources/Plays/Attack/Spirit/pepshot.tres" id="3_b7gtx"]
 [ext_resource type="Resource" uid="uid://b2kpbvkxp4t8l" path="res://Autoloads/Resources/Plays/Attack/Spirit/swarm.tres" id="4_68bjc"]
 [ext_resource type="Resource" uid="uid://cg6adjirx66yj" path="res://Autoloads/Resources/Plays/Attack/Spirit/tornadoball.tres" id="7_4ya3n"]
-[ext_resource type="Resource" uid="uid://qfxv11mpmmrd" path="res://Autoloads/Resources/Plays/Attack/Spirit/raw_fury.tres" id="8_sl67f"]
+[ext_resource type="Resource" uid="uid://beu1a5lfm5wds" path="res://Autoloads/Resources/Plays/Attack/Spirit/raw_fury.tres" id="8_sl67f"]
 [ext_resource type="Resource" uid="uid://k4cycu6o4ffn" path="res://Autoloads/Resources/Plays/Attack/Spirit/counter.tres" id="9_5cyx7"]
 [ext_resource type="Resource" uid="uid://cpdvsedakhf2s" path="res://Autoloads/Resources/Plays/Attack/Spirit/cut_shot.tres" id="10_goi26"]
 [ext_resource type="Resource" uid="uid://m72wab08pnvy" path="res://Autoloads/Resources/Plays/Attack/Spirit/turnabout.tres" id="11_fql15"]
@@ -25,12 +25,12 @@ specie_name = "Kaleidarn"
 internal_name = "dragonfly"
 beastiepedia_id = 26
 bar_color = Color(0.8901961, 0.3372549, 0.99607843, 1)
-body_base_pow = 28
-spirit_base_pow = 74
-mind_base_pow = 59
-body_base_def = 57
-spirit_base_def = 84
-mind_base_def = 74
+body_base_pow = 33
+spirit_base_pow = 79
+mind_base_pow = 64
+body_base_def = 62
+spirit_base_def = 89
+mind_base_def = 79
 plays_string_array = Array[String](["pepshot", "swarm", "careful shot", "toppler", "tornadoball", "raw fury", "counter", "cut shot", "turnabout", "zigzag", "slice", "daring pass", "excited pass", "cover", "net rush", "forward pass", "tactical pass", "blaze", "battle cry", "cyclone", "shield", "hum", "updraft", "whistle"])
 traits_string_array = Array[String](["nimble"])
 possible_plays = Array[ExtResource("1_vu622")]([ExtResource("3_b7gtx"), ExtResource("4_68bjc"), ExtResource("3_87xwc"), ExtResource("15_fpgnj"), ExtResource("7_4ya3n"), ExtResource("8_sl67f"), ExtResource("9_5cyx7"), ExtResource("10_goi26"), ExtResource("11_fql15"), ExtResource("12_cqvrc"), ExtResource("13_d3vuj")])

@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="Beastie" load_steps=15 format=3 uid="uid://djuqjvfh35eqa"]
+[gd_resource type="Resource" script_class="Beastie" load_steps=15 format=3 uid="uid://dfldisf58etay"]
 
 [ext_resource type="Script" uid="uid://07ew5v3khpsn" path="res://Autoloads/Resources/Plays/plays.gd" id="1_1w5of"]
 [ext_resource type="Resource" uid="uid://2ce6pr0q3wsk" path="res://Autoloads/Resources/Trait/friendship.tres" id="2_6pvvg"]
@@ -23,12 +23,12 @@ specie_name = "Diggum"
 internal_name = "bestie"
 beastiepedia_id = 34
 bar_color = Color(0.9882353, 0.76862746, 0.6117647, 1)
-body_base_pow = 25
-spirit_base_pow = 60
-mind_base_pow = 50
-body_base_def = 90
-spirit_base_def = 100
-mind_base_def = 75
+body_base_pow = 30
+spirit_base_pow = 65
+mind_base_pow = 55
+body_base_def = 95
+spirit_base_def = 105
+mind_base_def = 80
 plays_string_array = Array[String](["quick set", "calming aura", "pepshot", "bring the heat", "call out", "supercommit", "floater", "dig", "grit", "desperate force", "precision strike", "refresh", "forward pass", "chant", "whistle", "quick breath", "hawkeye", "torch pass", "goo-goo eyes", "shield", "set", "cook", "lure shot", "squeeze", "share snack", "fortify", "build"])
 traits_string_array = Array[String](["friendship"])
 possible_plays = Array[ExtResource("1_1w5of")]([ExtResource("5_jdit4"), ExtResource("6_2lu54"), ExtResource("8_qn003"), ExtResource("9_rw4pg"), ExtResource("11_iwg3v"), ExtResource("12_w020y"), ExtResource("13_v2jny"), ExtResource("24_xp2ni"), ExtResource("11_4mwo1")])

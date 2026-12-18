@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="Beastie" load_steps=18 format=3 uid="uid://umfkwxtot0uf"]
+[gd_resource type="Resource" script_class="Beastie" load_steps=18 format=3 uid="uid://cuyawtoqixsrl"]
 
 [ext_resource type="Script" uid="uid://07ew5v3khpsn" path="res://Autoloads/Resources/Plays/plays.gd" id="1_tpug0"]
 [ext_resource type="Script" uid="uid://bslfuaragw1g7" path="res://Autoloads/Resources/Trait/trait.gd" id="2_3kmtp"]
@@ -26,12 +26,12 @@ specie_name = "Psylusc"
 internal_name = "psychic"
 beastiepedia_id = 73
 bar_color = Color(0.64705884, 0.4392157, 1, 1)
-body_base_pow = 30
-spirit_base_pow = 50
-mind_base_pow = 120
-body_base_def = 30
-spirit_base_def = 70
-mind_base_def = 100
+body_base_pow = 35
+spirit_base_pow = 55
+mind_base_pow = 125
+body_base_def = 35
+spirit_base_def = 75
+mind_base_def = 105
 plays_string_array = Array[String](["heat up", "practice shot", "rainbow", "telekinesis", "tracker", "teleport", "prepared attack", "cold calculation", "heartbreaker", "perfect shot", "jammer", "tactical pass", "meditate", "provoke", "lock target", "mind read", "tough front", "cover", "precision strike", "shield", "exhaust", "fall back", "nerve strike", "freezeray", "reign", "chill out"])
 traits_string_array = Array[String](["galaxy brain", "anticipation"])
 possible_plays = Array[ExtResource("1_tpug0")]([ExtResource("4_e5vnc"), ExtResource("5_bkcgd"), ExtResource("7_3bi4f"), ExtResource("9_q3f31"), ExtResource("10_4dwr7"), ExtResource("11_to2cs"), ExtResource("12_5a7u2"), ExtResource("13_5pshs"), ExtResource("21_b2ph8"), ExtResource("25_nmxjn"), ExtResource("26_3hlk5")])

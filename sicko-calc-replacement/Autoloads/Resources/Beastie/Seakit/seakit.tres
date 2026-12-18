@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="Beastie" load_steps=15 format=3 uid="uid://c4m4ynn3s8yyc"]
+[gd_resource type="Resource" script_class="Beastie" load_steps=15 format=3 uid="uid://hsthuqcafrtk"]
 
 [ext_resource type="Script" uid="uid://07ew5v3khpsn" path="res://Autoloads/Resources/Plays/plays.gd" id="1_qwrbq"]
 [ext_resource type="Resource" uid="uid://bcvdytg1o5fsh" path="res://Autoloads/Resources/Trait/hunter.tres" id="2_2qalg"]
@@ -24,12 +24,12 @@ internal_name = "fox1"
 beastiepedia_id = 53
 is_nfe = true
 bar_color = Color(0.87058824, 1, 0.98039216, 1)
-body_base_pow = 21
-spirit_base_pow = 44
-mind_base_pow = 83
-body_base_def = 67
-spirit_base_def = 79
-mind_base_def = 40
+body_base_pow = 26
+spirit_base_pow = 49
+mind_base_pow = 88
+body_base_def = 72
+spirit_base_def = 84
+mind_base_def = 45
 plays_string_array = Array[String](["practice shot", "roll shot", "nerve strike", "floater", "tracker", "stinger", "sneak attack", "soulcrusher", "telekinesis", "tactical pass", "exhaust", "lock target", "cover", "net rush", "feint", "deep breath", "assess", "jeer", "nettle", "quick breath", "mark", "sting", "hawkeye", "shield"])
 traits_string_array = Array[String](["hunter", "absorption"])
 possible_plays = Array[ExtResource("1_qwrbq")]([ExtResource("3_8h4ru"), ExtResource("4_dqylr"), ExtResource("5_w1tb1"), ExtResource("6_jdbkq"), ExtResource("7_xmbo4"), ExtResource("8_fx1oa"), ExtResource("9_8xe6c"), ExtResource("10_eoqt7")])

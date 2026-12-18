@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="Beastie" load_steps=19 format=3 uid="uid://bbtrupuq87qrf"]
+[gd_resource type="Resource" script_class="Beastie" load_steps=19 format=3 uid="uid://bpyexngrua0nt"]
 
 [ext_resource type="Script" uid="uid://07ew5v3khpsn" path="res://Autoloads/Resources/Plays/plays.gd" id="1_bdkx8"]
 [ext_resource type="Script" uid="uid://bslfuaragw1g7" path="res://Autoloads/Resources/Trait/trait.gd" id="2_81byg"]
@@ -27,12 +27,12 @@ specie_name = "Crabaret"
 internal_name = "crab"
 beastiepedia_id = 66
 bar_color = Color(0.8509804, 0.77254903, 0.65882355, 1)
-body_base_pow = 108
-spirit_base_pow = 90
-mind_base_pow = 20
-body_base_def = 91
-spirit_base_def = 42
-mind_base_def = 74
+body_base_pow = 113
+spirit_base_pow = 95
+mind_base_pow = 25
+body_base_def = 96
+spirit_base_def = 47
+mind_base_def = 79
 plays_string_array = Array[String](["basic hit", "zinger", "breaker", "dive", "stomp", "toppler", "counter", "contest", "juggle", "net rush", "cover", "reposition", "cheer", "provoke", "whistle", "steal", "trait dance", "drum", "role reverse", "body ready", "dramatic exit", "shield", "exhaust", "demolish", "hum", "high five", "rousing strike", "slide", "passion strike", "daring pass"])
 traits_string_array = Array[String](["groove", "synchronize"])
 possible_plays = Array[ExtResource("1_bdkx8")]([ExtResource("3_is2km"), ExtResource("4_34j5v"), ExtResource("15_2trai"), ExtResource("6_c16vj"), ExtResource("7_x7vag"), ExtResource("17_w8epe"), ExtResource("9_2wuoq"), ExtResource("10_i0fg3"), ExtResource("14_i0fg3"), ExtResource("29_64s0i"), ExtResource("30_j3s5p"), ExtResource("31_bxfm8")])
@@ -40,6 +40,6 @@ possible_traits = Array[ExtResource("2_81byg")]([ExtResource("4_y1bsu"), ExtReso
 sprites = Dictionary[int, Texture2D]({
 6: ExtResource("18_s0fqc")
 })
-ball_anchor_position_receive = Vector2(0, -165)
-ball_anchor_position_ready = Vector2(55, -146)
+ball_anchor_position_receive = Vector2(128, -125)
+ball_anchor_position_ready = Vector2(50, -150)
 metadata/_custom_type_script = "uid://ehabj4qsgxpl"

@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="Beastie" load_steps=15 format=3 uid="uid://cybu461nmvk1u"]
+[gd_resource type="Resource" script_class="Beastie" load_steps=15 format=3 uid="uid://eri7g4alnr78"]
 
 [ext_resource type="Script" uid="uid://07ew5v3khpsn" path="res://Autoloads/Resources/Plays/plays.gd" id="1_lotr1"]
 [ext_resource type="Resource" uid="uid://bs1lvkn6bbv7u" path="res://Autoloads/Resources/Trait/venom_touch.tres" id="2_er023"]
@@ -23,12 +23,12 @@ specie_name = "Vultoxin"
 internal_name = "fox"
 beastiepedia_id = 54
 bar_color = Color(0.6666667, 0.9490196, 1, 1)
-body_base_pow = 30
-spirit_base_pow = 58
-mind_base_pow = 97
-body_base_def = 85
-spirit_base_def = 98
-mind_base_def = 59
+body_base_pow = 35
+spirit_base_pow = 63
+mind_base_pow = 102
+body_base_def = 90
+spirit_base_def = 103
+mind_base_def = 64
 plays_string_array = Array[String](["practice shot", "roll shot", "nerve strike", "floater", "tracker", "stinger", "sneak attack", "soulcrusher", "telekinesis", "tactical pass", "exhaust", "lock target", "cover", "net rush", "feint", "deep breath", "assess", "jeer", "nettle", "quick breath", "mark", "sting", "hawkeye", "shield"])
 traits_string_array = Array[String](["venom touch", "absorption"])
 possible_plays = Array[ExtResource("1_lotr1")]([ExtResource("3_1oimd"), ExtResource("4_juce1"), ExtResource("5_2uou3"), ExtResource("6_4qfb3"), ExtResource("7_corh1"), ExtResource("8_xa3bq"), ExtResource("9_s0hsy"), ExtResource("10_7v6ff")])

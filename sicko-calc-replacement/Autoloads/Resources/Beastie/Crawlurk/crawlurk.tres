@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="Beastie" load_steps=24 format=3 uid="uid://cf8td7oso2e6u"]
+[gd_resource type="Resource" script_class="Beastie" load_steps=24 format=3 uid="uid://cbolkg8r05ip8"]
 
 [ext_resource type="Script" uid="uid://07ew5v3khpsn" path="res://Autoloads/Resources/Plays/plays.gd" id="1_br6ue"]
 [ext_resource type="Script" uid="uid://bslfuaragw1g7" path="res://Autoloads/Resources/Trait/trait.gd" id="2_0a61l"]
@@ -32,12 +32,12 @@ specie_name = "Crawlurk"
 internal_name = "croc"
 beastiepedia_id = 70
 bar_color = Color(0.30980393, 0.6431373, 0.6509804, 1)
-body_base_pow = 80
-spirit_base_pow = 30
-mind_base_pow = 90
-body_base_def = 90
-spirit_base_def = 80
-mind_base_def = 60
+body_base_pow = 85
+spirit_base_pow = 35
+mind_base_pow = 95
+body_base_def = 95
+spirit_base_def = 85
+mind_base_def = 65
 plays_string_array = Array[String](["lock target", "jeer", "pierce", "finisher", "feint", "pressure", "muscle memory", "intimidate", "snipe", "launch", "energized", "breaker", "relaxed hit", "power sap", "rocket", "tracker", "stinger", "cover", "nettle", "provoke", "mark", "assess", "pump up", "shield", "splinter", "rattle", "menace", "lay trap", "sweep", "sneak attack"])
 traits_string_array = Array[String](["ambush", "hunter"])
 possible_plays = Array[ExtResource("1_br6ue")]([ExtResource("5_j80pd"), ExtResource("6_ruiq0"), ExtResource("8_4bobh"), ExtResource("9_5lpci"), ExtResource("20_4kd8h"), ExtResource("12_l1sv0"), ExtResource("13_xriuu"), ExtResource("17_8yyne"), ExtResource("18_ssijx"), ExtResource("15_e4uui"), ExtResource("17_e4uui"), ExtResource("18_vj6pb"), ExtResource("19_8yyne"), ExtResource("27_fwgns"), ExtResource("28_vf50s"), ExtResource("31_028u1"), ExtResource("32_6l8fy")])

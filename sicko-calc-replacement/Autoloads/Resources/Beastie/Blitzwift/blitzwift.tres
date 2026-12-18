@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="Beastie" load_steps=22 format=3 uid="uid://drtcmiuognf1j"]
+[gd_resource type="Resource" script_class="Beastie" load_steps=22 format=3 uid="uid://roif3bkewi4e"]
 
 [ext_resource type="Script" uid="uid://07ew5v3khpsn" path="res://Autoloads/Resources/Plays/plays.gd" id="1_h4dkf"]
 [ext_resource type="Resource" uid="uid://bqdlk3m06quc7" path="res://Autoloads/Resources/Trait/jet.tres" id="2_6b3hr"]
@@ -30,12 +30,12 @@ specie_name = "Blitzwift"
 internal_name = "swift"
 beastiepedia_id = 91
 bar_color = Color(0.23363489, 0.44301748, 0.6884974, 1)
-body_base_pow = 94
-spirit_base_pow = 76
-mind_base_pow = 45
-body_base_def = 62
-spirit_base_def = 82
-mind_base_def = 47
+body_base_pow = 99
+spirit_base_pow = 81
+mind_base_pow = 50
+body_base_def = 67
+spirit_base_def = 87
+mind_base_def = 52
 plays_string_array = Array[String](["basic hit", "energized", "bump", "finisher", "rocket", "dive", "high slam", "spike", "launch", "jammer", "counter", "thriller", "net rush", "cover", "refresh", "updraft", "confident pass", "feint", "pump up", "whistle", "whoosh", "mark", "teleport", "reposition", "hawkeye", "role reverse", "high five", "distraction", "shield", "quick set", "quick tag", "fall back", "slide", "flight", "swarm"])
 traits_string_array = Array[String](["jet", "momentum"])
 possible_plays = Array[ExtResource("1_h4dkf")]([ExtResource("3_rgle1"), ExtResource("4_apcjy"), ExtResource("5_pdpxs"), ExtResource("6_elm6r"), ExtResource("7_5fuao"), ExtResource("8_rrcee"), ExtResource("9_eb133"), ExtResource("10_jd4o5"), ExtResource("11_nyg76"), ExtResource("12_c6ij8"), ExtResource("13_ncw4h"), ExtResource("14_774fn"), ExtResource("35_4xfbw"), ExtResource("36_622wp"), ExtResource("37_5mbgy")])
@@ -43,6 +43,6 @@ possible_traits = Array[ExtResource("2_as5ux")]([ExtResource("2_6b3hr"), ExtReso
 sprites = Dictionary[int, Texture2D]({
 6: ExtResource("40_ih1la")
 })
-ball_anchor_position_receive = Vector2(77, -191)
-ball_anchor_position_ready = Vector2(50, -170)
+ball_anchor_position_receive = Vector2(40, -185)
+ball_anchor_position_ready = Vector2(33, -165)
 metadata/_custom_type_script = "uid://ehabj4qsgxpl"

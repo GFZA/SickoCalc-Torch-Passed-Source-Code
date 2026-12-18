@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="Beastie" load_steps=21 format=3 uid="uid://dnyi1e22743m5"]
+[gd_resource type="Resource" script_class="Beastie" load_steps=22 format=3 uid="uid://cdsr6ykgmvtys"]
 
 [ext_resource type="Script" uid="uid://07ew5v3khpsn" path="res://Autoloads/Resources/Plays/plays.gd" id="1_l35fy"]
 [ext_resource type="Script" uid="uid://bslfuaragw1g7" path="res://Autoloads/Resources/Trait/trait.gd" id="2_6vqow"]
@@ -19,6 +19,7 @@
 [ext_resource type="Resource" uid="uid://cpw1r5p6a1bd8" path="res://Autoloads/Resources/Plays/Attack/Spirit/flight.tres" id="25_hi1qc"]
 [ext_resource type="Resource" uid="uid://jbjvwf7ty48l" path="res://Autoloads/Resources/Plays/Attack/Spirit/scream.tres" id="26_3kx1f"]
 [ext_resource type="Resource" uid="uid://cg6adjirx66yj" path="res://Autoloads/Resources/Plays/Attack/Spirit/tornadoball.tres" id="28_pc24j"]
+[ext_resource type="Resource" uid="uid://dingt6rkixc2p" path="res://Autoloads/Resources/Plays/Attack/Mind/spitball.tres" id="29_jcgdg"]
 [ext_resource type="Resource" uid="uid://bjjuyqix2o70f" path="res://Autoloads/Resources/Trait/power_forward.tres" id="31_muobx"]
 
 [resource]
@@ -30,15 +31,15 @@ internal_name = "seabird1"
 beastiepedia_id = 60
 is_nfe = true
 bar_color = Color(0.44705883, 0.5686275, 0.6901961, 1)
-body_base_pow = 19
-spirit_base_pow = 59
-mind_base_pow = 65
-body_base_def = 75
-spirit_base_def = 61
-mind_base_def = 40
-plays_string_array = Array[String](["practice shot", "precision strike", "tracker", "floater", "zigzag", "roll shot", "dump", "bump", "grit", "counter", "bring the heat", "net rush", "cover", "call out", "exhaust", "provoke", "tough front", "jeer", "mark", "quick breath", "cyclone", "shield", "flight", "scream", "chant", "tornadoball", "whistle"])
+body_base_pow = 24
+spirit_base_pow = 64
+mind_base_pow = 70
+body_base_def = 80
+spirit_base_def = 66
+mind_base_def = 45
+plays_string_array = Array[String](["practice shot", "precision strike", "tracker", "floater", "zigzag", "roll shot", "dump", "bump", "grit", "counter", "bring the heat", "net rush", "cover", "call out", "exhaust", "provoke", "tough front", "jeer", "mark", "quick breath", "cyclone", "shield", "flight", "scream", "chant", "tornadoball", "spitball", "whistle"])
 traits_string_array = Array[String](["bouncy", "power forward"])
-possible_plays = Array[ExtResource("1_l35fy")]([ExtResource("3_n05qk"), ExtResource("4_jcgdg"), ExtResource("5_un6gl"), ExtResource("6_efal2"), ExtResource("7_tfpb1"), ExtResource("8_13ucb"), ExtResource("9_bmf18"), ExtResource("10_xkvcs"), ExtResource("11_ibqwd"), ExtResource("12_vgqvr"), ExtResource("13_y0eyy"), ExtResource("25_hi1qc"), ExtResource("26_3kx1f"), ExtResource("28_pc24j")])
+possible_plays = Array[ExtResource("1_l35fy")]([ExtResource("3_n05qk"), ExtResource("4_jcgdg"), ExtResource("5_un6gl"), ExtResource("6_efal2"), ExtResource("7_tfpb1"), ExtResource("8_13ucb"), ExtResource("9_bmf18"), ExtResource("10_xkvcs"), ExtResource("11_ibqwd"), ExtResource("12_vgqvr"), ExtResource("13_y0eyy"), ExtResource("25_hi1qc"), ExtResource("26_3kx1f"), ExtResource("28_pc24j"), ExtResource("29_jcgdg")])
 possible_traits = Array[ExtResource("2_6vqow")]([ExtResource("2_sjefo"), ExtResource("31_muobx")])
 sprites = Dictionary[int, Texture2D]({
 6: ExtResource("11_hns3h")

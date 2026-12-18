@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="Beastie" load_steps=15 format=3 uid="uid://bd33a6uj6uxc7"]
+[gd_resource type="Resource" script_class="Beastie" load_steps=15 format=3 uid="uid://cd63lirys853c"]
 
 [ext_resource type="Script" uid="uid://07ew5v3khpsn" path="res://Autoloads/Resources/Plays/plays.gd" id="1_ncnhv"]
 [ext_resource type="Resource" uid="uid://dsawlbfcgtm0e" path="res://Autoloads/Resources/Trait/scary_face.tres" id="2_dv7o2"]
@@ -6,7 +6,7 @@
 [ext_resource type="Resource" uid="uid://cm70uava1yg8o" path="res://Autoloads/Resources/Plays/Attack/Spirit/beginner_effort.tres" id="3_42ray"]
 [ext_resource type="Script" uid="uid://ehabj4qsgxpl" path="res://Autoloads/Resources/Beastie/beastie.gd" id="3_yr6yw"]
 [ext_resource type="Resource" uid="uid://b3fafiiiohfee" path="res://Autoloads/Resources/Plays/Attack/Spirit/careful_shot.tres" id="5_ygyas"]
-[ext_resource type="Resource" uid="uid://qfxv11mpmmrd" path="res://Autoloads/Resources/Plays/Attack/Spirit/raw_fury.tres" id="8_l5osa"]
+[ext_resource type="Resource" uid="uid://beu1a5lfm5wds" path="res://Autoloads/Resources/Plays/Attack/Spirit/raw_fury.tres" id="8_l5osa"]
 [ext_resource type="Resource" uid="uid://dfq6t4eiyi64b" path="res://Autoloads/Resources/Plays/Attack/Spirit/grit.tres" id="11_kvq25"]
 [ext_resource type="Texture2D" uid="uid://cchcj86ry4ycf" path="res://Autoloads/Resources/Beastie/Grazada/icon_grazada.png" id="14_kjm1s"]
 [ext_resource type="Resource" uid="uid://do2ea4s61g6cl" path="res://Autoloads/Resources/Plays/Attack/Spirit/thriller.tres" id="15_qtyf5"]
@@ -23,12 +23,12 @@ specie_name = "Grazada"
 internal_name = "monkey"
 beastiepedia_id = 52
 bar_color = Color(0.68235296, 0.7372549, 0.2627451, 1)
-body_base_pow = 55
-spirit_base_pow = 95
-mind_base_pow = 25
-body_base_def = 105
-spirit_base_def = 85
-mind_base_def = 65
+body_base_pow = 60
+spirit_base_pow = 100
+mind_base_pow = 30
+body_base_def = 110
+spirit_base_def = 90
+mind_base_def = 70
 plays_string_array = Array[String](["beginner effort", "excited pass", "careful shot", "stinky", "cheer", "raw fury", "staredown", "rally", "grit", "mighty yell", "tough front", "battle cry", "thriller", "jammer", "refresh", "set", "call out", "exhaust", "hunker", "provoke", "dramatic exit", "high five", "shield", "upsetting comment", "scream", "pepshot", "challenge", "chant", "pipe", "wink", "chill out", "distraction"])
 traits_string_array = Array[String](["scary face"])
 possible_plays = Array[ExtResource("1_ncnhv")]([ExtResource("3_42ray"), ExtResource("5_ygyas"), ExtResource("8_l5osa"), ExtResource("11_kvq25"), ExtResource("15_qtyf5"), ExtResource("16_0clt4"), ExtResource("27_32x0o"), ExtResource("28_gcx7p"), ExtResource("29_yke4s")])

@@ -45,7 +45,7 @@ signal level_updated(level : int)
 		my_trait = value
 		if my_trait and my_trait.name.to_lower() == "haunted":
 			current_feelings.clear()
-			current_feelings.get_or_add(Feelings.TRIED, 3)
+			current_feelings.get_or_add(Feelings.TRIED, 4)
 		my_trait_updated.emit(my_trait)
 
 @export var current_boosts : Dictionary[Stats, int] = {} :
@@ -150,7 +150,7 @@ var is_really_at_bench : bool = false
 
 
 func calc_stat_for_level(base_stat : int, invest_point : int) -> int:
-	return 5 + ceili(((base_stat + invest_point) * float(level) / 50.0))
+	return 5 + ceili((float((base_stat + invest_point - 5)) * float(level) / 50.0))
 
 
 func get_total_stats_value(stats_type : Stats) -> int:
@@ -230,24 +230,19 @@ static func get_empty_trait_array() -> Array[Trait]:
 
 func get_stats_to_display(stat : Stats) -> int:
 	var base_stat : int = get_total_stats_value(stat)
-	var is_def : bool = false
 	var total_boost : int = 0
 	var boosts_to_add : int = get_boosts(stat)
-	var is_weepy : bool = get_feeling_stack(Feelings.WEEPY) > 0
-	var is_tender : bool = get_feeling_stack(Feelings.TENDER) > 0
-	if is_weepy:
+	if get_feeling_stack(Feelings.WEEPY) > 0:
 		boosts_to_add = min(0, boosts_to_add) # so it counts deboosts
 	total_boost += boosts_to_add
 
 	match stat:
 		Stats.B_POW, Stats.S_POW, Stats.M_POW:
-			is_def = false
 			if my_trait.name.to_lower() == "shy":
 				total_boost += int(not check_if_net())
 			else:
 				total_boost += int(check_if_net())
 		Stats.B_DEF, Stats.S_DEF, Stats.M_DEF:
-			is_def = true
 			if my_trait.name.to_lower() == "shy":
 				total_boost += int(check_if_net())
 			else:
@@ -259,8 +254,5 @@ func get_stats_to_display(stat : Stats) -> int:
 			final_stat += floori(final_stat * float(total_boost) / 2.0)
 		-1:
 			final_stat = floori(final_stat * 2.0 / (absf(float(total_boost)) + 2.0))
-
-	if is_def and is_tender:
-		final_stat = floori(float(final_stat) / DamageCalculator.TENDER_DIV)
 
 	return floori(final_stat)

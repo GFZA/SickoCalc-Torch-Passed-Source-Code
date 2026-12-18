@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="Beastie" load_steps=19 format=3 uid="uid://cl2ei0co31p1k"]
+[gd_resource type="Resource" script_class="Beastie" load_steps=20 format=3 uid="uid://yut5rtqp5604"]
 
 [ext_resource type="Script" uid="uid://07ew5v3khpsn" path="res://Autoloads/Resources/Plays/plays.gd" id="1_73p0a"]
 [ext_resource type="Script" uid="uid://bslfuaragw1g7" path="res://Autoloads/Resources/Trait/trait.gd" id="2_7ssa4"]
@@ -8,14 +8,15 @@
 [ext_resource type="Resource" uid="uid://bdot4pkjyhu00" path="res://Autoloads/Resources/Plays/Attack/Mind/dump.tres" id="6_q5oll"]
 [ext_resource type="Resource" uid="uid://dbd6qo66gc80b" path="res://Autoloads/Resources/Plays/Attack/Mind/stinger.tres" id="7_o7p4y"]
 [ext_resource type="Resource" uid="uid://d164pvvi00o7h" path="res://Autoloads/Resources/Plays/Attack/Mind/floater.tres" id="8_svk8n"]
-[ext_resource type="Resource" uid="uid://4e2cogpnl0nc" path="res://Autoloads/Resources/Plays/Attack/Mind/slice.tres" id="9_qnhsq"]
 [ext_resource type="Resource" uid="uid://fx8g253e6v0h" path="res://Autoloads/Resources/Plays/Attack/Mind/cornershot.tres" id="10_fbtka"]
 [ext_resource type="Resource" uid="uid://bwt0un7f6ln11" path="res://Autoloads/Resources/Plays/Attack/Spirit/desperate_force.tres" id="11_s2ee5"]
 [ext_resource type="Resource" uid="uid://bxndwbax7qt22" path="res://Autoloads/Resources/Plays/Attack/Spirit/toppler.tres" id="15_l61lq"]
 [ext_resource type="Texture2D" uid="uid://bih1v7srk7dxs" path="res://Autoloads/Resources/Beastie/Noizard/icon_noizard.png" id="18_4di78"]
-[ext_resource type="Resource" uid="uid://qfxv11mpmmrd" path="res://Autoloads/Resources/Plays/Attack/Spirit/raw_fury.tres" id="21_44gkt"]
+[ext_resource type="Resource" uid="uid://bw6o2bqu5uma7" path="res://Autoloads/Resources/Plays/Attack/Spirit/jammer.tres" id="19_setp5"]
+[ext_resource type="Resource" uid="uid://beu1a5lfm5wds" path="res://Autoloads/Resources/Plays/Attack/Spirit/raw_fury.tres" id="21_44gkt"]
 [ext_resource type="Resource" uid="uid://codc6ffohaua5" path="res://Autoloads/Resources/Plays/Attack/Mind/pierce.tres" id="27_5uds7"]
 [ext_resource type="Resource" uid="uid://dookpnoe5jjdo" path="res://Autoloads/Resources/Plays/Attack/Mind/rattle.tres" id="28_a02me"]
+[ext_resource type="Resource" uid="uid://cxavlxbnqpmy4" path="res://Autoloads/Resources/Plays/Attack/Mind/snipe.tres" id="28_qbcws"]
 [ext_resource type="Resource" uid="uid://jbjvwf7ty48l" path="res://Autoloads/Resources/Plays/Attack/Spirit/scream.tres" id="29_xkbn2"]
 [ext_resource type="Resource" uid="uid://n0vwwipnasig" path="res://Autoloads/Resources/Trait/annoying.tres" id="31_e24fe"]
 
@@ -27,14 +28,14 @@ specie_name = "Noizard"
 internal_name = "disruptor"
 beastiepedia_id = 33
 bar_color = Color(0.45490196, 0.64705884, 1, 1)
-body_base_pow = 40
-spirit_base_pow = 63
-mind_base_pow = 73
-spirit_base_def = 100
-mind_base_def = 80
-plays_string_array = Array[String](["lock target", "stinky", "precision strike", "dump", "stinger", "floater", "slice", "cornershot", "desperate force", "net rush", "distraction", "mighty yell", "staredown", "jeer", "mark", "whistle", "hawkeye", "toppler", "raw fury", "rally", "shield", "provoke", "drum", "frazzle", "pierce", "rattle", "scream"])
+spirit_base_pow = 68
+mind_base_pow = 78
+body_base_def = 55
+spirit_base_def = 105
+mind_base_def = 85
+plays_string_array = Array[String](["lock target", "stinky", "precision strike", "dump", "floater", "cornershot", "desperate force", "net rush", "distraction", "mighty yell", "staredown", "jeer", "mark", "hawkeye", "toppler", "raw fury", "jammer", "rally", "shield", "provoke", "drum", "frazzle", "pierce", "rattle", "stinger", "snipe", "scream"])
 traits_string_array = Array[String](["clamor", "annoying"])
-possible_plays = Array[ExtResource("1_73p0a")]([ExtResource("5_3x5ds"), ExtResource("6_q5oll"), ExtResource("7_o7p4y"), ExtResource("8_svk8n"), ExtResource("9_qnhsq"), ExtResource("10_fbtka"), ExtResource("11_s2ee5"), ExtResource("15_l61lq"), ExtResource("21_44gkt"), ExtResource("27_5uds7"), ExtResource("28_a02me"), ExtResource("29_xkbn2")])
+possible_plays = Array[ExtResource("1_73p0a")]([ExtResource("5_3x5ds"), ExtResource("6_q5oll"), ExtResource("8_svk8n"), ExtResource("10_fbtka"), ExtResource("11_s2ee5"), ExtResource("15_l61lq"), ExtResource("21_44gkt"), ExtResource("19_setp5"), ExtResource("27_5uds7"), ExtResource("28_a02me"), ExtResource("7_o7p4y"), ExtResource("28_qbcws"), ExtResource("29_xkbn2")])
 possible_traits = Array[ExtResource("2_7ssa4")]([ExtResource("2_x54fp"), ExtResource("31_e24fe")])
 sprites = Dictionary[int, Texture2D]({
 6: ExtResource("18_4di78")
