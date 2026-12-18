@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="Beastie" load_steps=18 format=3 uid="uid://cxmvmpgeuwyus"]
+[gd_resource type="Resource" script_class="Beastie" load_steps=18 format=3 uid="uid://cgjvgtu8h6gjq"]
 
 [ext_resource type="Script" uid="uid://07ew5v3khpsn" path="res://Autoloads/Resources/Plays/plays.gd" id="1_us05o"]
 [ext_resource type="Resource" uid="uid://dc8h0xylisprh" path="res://Autoloads/Resources/Trait/helmet.tres" id="2_5dd6k"]
@@ -7,7 +7,7 @@
 [ext_resource type="Resource" uid="uid://b3u25d7p8nlhi" path="res://Autoloads/Resources/Plays/Attack/Body/bump.tres" id="3_gj6cl"]
 [ext_resource type="Resource" uid="uid://sjm5j6045dgt" path="res://Autoloads/Resources/Plays/Attack/Body/breaker.tres" id="3_pxp5a"]
 [ext_resource type="Resource" uid="uid://c81nspw48g4nv" path="res://Autoloads/Resources/Plays/Attack/Body/rocket.tres" id="8_bveq5"]
-[ext_resource type="Resource" uid="uid://dm7kvoffputoc" path="res://Autoloads/Resources/Plays/Attack/Body/overpower.tres" id="9_hgx1x"]
+[ext_resource type="Resource" uid="uid://bxnnscsfrl564" path="res://Autoloads/Resources/Plays/Attack/Body/overpower.tres" id="9_hgx1x"]
 [ext_resource type="Resource" uid="uid://bxkqqg076x8wt" path="res://Autoloads/Resources/Plays/Attack/Body/hyperspike.tres" id="11_qlryx"]
 [ext_resource type="Resource" uid="uid://dja4k3j6xenmf" path="res://Autoloads/Resources/Plays/Attack/Mind/rainbow.tres" id="12_xhehu"]
 [ext_resource type="Resource" uid="uid://cjo7j376iosld" path="res://Autoloads/Resources/Plays/Attack/Mind/precision_strike.tres" id="13_qvhvx"]
@@ -26,12 +26,11 @@ specie_name = "Beetlback"
 internal_name = "football"
 beastiepedia_id = 41
 bar_color = Color(0.5803922, 0.9843137, 0.5019608, 1)
-body_base_pow = 70
-spirit_base_pow = 28
-mind_base_pow = 60
-body_base_def = 112
-spirit_base_def = 62
-mind_base_def = 104
+body_base_pow = 75
+spirit_base_pow = 33
+mind_base_pow = 65
+body_base_def = 117
+mind_base_def = 109
 plays_string_array = Array[String](["bump", "breaker", "pipe", "forward pass", "smack", "rocket", "overpower", "dig", "hyperspike", "rainbow", "precision strike", "set", "hunker", "shake off", "fall back", "hawkeye", "juggle", "pressure", "mighty yell", "shield", "battle cry", "clear field", "call out", "whoosh", "dive", "mark", "confident pass", "tactical pass", "cold calculation", "updraft", "perfect shot", "lock target"])
 traits_string_array = Array[String](["helmet", "captain"])
 possible_plays = Array[ExtResource("1_us05o")]([ExtResource("3_gj6cl"), ExtResource("3_pxp5a"), ExtResource("8_bveq5"), ExtResource("9_hgx1x"), ExtResource("11_qlryx"), ExtResource("12_xhehu"), ExtResource("13_qvhvx"), ExtResource("20_p2whr"), ExtResource("27_vynre"), ExtResource("31_40msx"), ExtResource("33_fwqds")])

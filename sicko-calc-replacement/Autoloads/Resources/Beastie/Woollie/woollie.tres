@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="Beastie" load_steps=22 format=3 uid="uid://82dfx4bg2aja"]
+[gd_resource type="Resource" script_class="Beastie" load_steps=22 format=3 uid="uid://cbyldf2m8bxp8"]
 
 [ext_resource type="Script" uid="uid://07ew5v3khpsn" path="res://Autoloads/Resources/Plays/plays.gd" id="1_h8tfn"]
 [ext_resource type="Script" uid="uid://bslfuaragw1g7" path="res://Autoloads/Resources/Trait/trait.gd" id="2_dchmj"]
@@ -31,12 +31,12 @@ internal_name = "dog1"
 beastiepedia_id = 22
 is_nfe = true
 bar_color = Color(0.8039216, 0.34117648, 0.23529412, 1)
-body_base_pow = 53
-spirit_base_pow = 59
-mind_base_pow = 21
-body_base_def = 68
-spirit_base_def = 75
-mind_base_def = 42
+body_base_pow = 58
+spirit_base_pow = 64
+mind_base_pow = 26
+body_base_def = 73
+spirit_base_def = 80
+mind_base_def = 47
 plays_string_array = Array[String](["bump", "hawkeye", "dig", "relentless", "desperate force", "counter", "launch", "pepshot", "net rush", "cover", "juggle", "mark", "shield", "quick tag", "energized", "vigor beam", "goo-goo eyes", "whistle", "explosive spirit", "role reverse", "thriller", "dive", "spitball", "steal", "shake off", "thrash", "excited pass", "forward pass", "true strike", "comeback"])
 traits_string_array = Array[String](["fetch", "watchtower"])
 possible_plays = Array[ExtResource("1_h8tfn")]([ExtResource("3_8gvyy"), ExtResource("6_ybg3m"), ExtResource("7_acwd5"), ExtResource("8_rbb4o"), ExtResource("9_rxjq8"), ExtResource("10_tq7xy"), ExtResource("17_cxs6n"), ExtResource("18_584es"), ExtResource("21_xfl7n"), ExtResource("23_0kbiu"), ExtResource("24_3m8lx"), ExtResource("25_hqaiu"), ExtResource("28_1kxpq"), ExtResource("31_bfxgd"), ExtResource("32_85ll5")])

@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="Beastie" load_steps=17 format=3 uid="uid://ddfmauj0tr1ru"]
+[gd_resource type="Resource" script_class="Beastie" load_steps=17 format=3 uid="uid://byeejnox17da7"]
 
 [ext_resource type="Script" uid="uid://07ew5v3khpsn" path="res://Autoloads/Resources/Plays/plays.gd" id="1_eeoda"]
 [ext_resource type="Resource" uid="uid://hcyncgdujghb" path="res://Autoloads/Resources/Trait/musclebrain.tres" id="2_4s8pt"]
@@ -13,7 +13,7 @@
 [ext_resource type="Resource" uid="uid://dingt6rkixc2p" path="res://Autoloads/Resources/Plays/Attack/Mind/spitball.tres" id="9_nu8ks"]
 [ext_resource type="Resource" uid="uid://dlfsovfwiwxg4" path="res://Autoloads/Resources/Plays/Attack/Mind/roll_shot.tres" id="10_caays"]
 [ext_resource type="Resource" uid="uid://clbiv5d3ryvv" path="res://Autoloads/Resources/Plays/Attack/Body/thump.tres" id="11_va51i"]
-[ext_resource type="Resource" uid="uid://dm7kvoffputoc" path="res://Autoloads/Resources/Plays/Attack/Body/overpower.tres" id="12_phy40"]
+[ext_resource type="Resource" uid="uid://bxnnscsfrl564" path="res://Autoloads/Resources/Plays/Attack/Body/overpower.tres" id="12_phy40"]
 [ext_resource type="Resource" uid="uid://dfq6t4eiyi64b" path="res://Autoloads/Resources/Plays/Attack/Spirit/grit.tres" id="25_5tbax"]
 [ext_resource type="Texture2D" uid="uid://ca6vfogwbwv1d" path="res://Autoloads/Resources/Beastie/Musselbound/icon_musselbound.png" id="28_pum3o"]
 
@@ -25,12 +25,12 @@ specie_name = "Musselbound"
 internal_name = "clam"
 beastiepedia_id = 71
 bar_color = Color(1, 0.3647059, 0.34509805, 1)
-body_base_pow = 96
-spirit_base_pow = 60
-mind_base_pow = 36
-body_base_def = 120
-spirit_base_def = 68
-mind_base_def = 38
+body_base_pow = 106
+spirit_base_pow = 65
+mind_base_pow = 41
+body_base_def = 125
+spirit_base_def = 73
+mind_base_def = 43
 plays_string_array = Array[String](["bump", "zigzag", "relentless", "dive", "muscle memory", "sneak attack", "spitball", "roll shot", "thump", "overpower", "dig", "juggle", "net rush", "confident pass", "flex", "hunker", "tough front", "body ready", "smack", "shield", "exhaust", "patience", "grit", "stretch"])
 traits_string_array = Array[String](["musclebrain"])
 possible_plays = Array[ExtResource("1_eeoda")]([ExtResource("3_ffki4"), ExtResource("4_lh252"), ExtResource("5_pg5xa"), ExtResource("6_l5jyv"), ExtResource("7_txfmq"), ExtResource("8_tc1kg"), ExtResource("9_nu8ks"), ExtResource("10_caays"), ExtResource("11_va51i"), ExtResource("12_phy40"), ExtResource("25_5tbax")])

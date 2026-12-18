@@ -168,6 +168,10 @@ func update_beastie() -> void:
 	_update_trait_button()
 	_update_trait_condition_button()
 
+	force_press_trait_one() # beastie_updated.emit() in here
+
+
+func force_press_trait_one() -> void:
 	trait_one_button.button_pressed = true
 	_on_trait_button_pressed(1) # beastie_updated.emit() in here
 

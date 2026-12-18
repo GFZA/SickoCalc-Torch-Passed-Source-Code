@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="Beastie" load_steps=25 format=3 uid="uid://cx46fiug8kwoo"]
+[gd_resource type="Resource" script_class="Beastie" load_steps=25 format=3 uid="uid://cxbl66tyycekd"]
 
 [ext_resource type="Script" uid="uid://07ew5v3khpsn" path="res://Autoloads/Resources/Plays/plays.gd" id="1_dlrtg"]
 [ext_resource type="Script" uid="uid://bslfuaragw1g7" path="res://Autoloads/Resources/Trait/trait.gd" id="2_ft3xs"]
@@ -20,7 +20,7 @@
 [ext_resource type="Resource" uid="uid://dfq6t4eiyi64b" path="res://Autoloads/Resources/Plays/Attack/Spirit/grit.tres" id="22_nwfgd"]
 [ext_resource type="Resource" uid="uid://x7j08lyjrr1v" path="res://Autoloads/Resources/Plays/Attack/Body/launch.tres" id="23_a4gtw"]
 [ext_resource type="Resource" uid="uid://m72wab08pnvy" path="res://Autoloads/Resources/Plays/Attack/Spirit/turnabout.tres" id="24_rfwn7"]
-[ext_resource type="Resource" uid="uid://dm7kvoffputoc" path="res://Autoloads/Resources/Plays/Attack/Body/overpower.tres" id="26_dva76"]
+[ext_resource type="Resource" uid="uid://bxnnscsfrl564" path="res://Autoloads/Resources/Plays/Attack/Body/overpower.tres" id="26_dva76"]
 [ext_resource type="Resource" uid="uid://b2kpbvkxp4t8l" path="res://Autoloads/Resources/Plays/Attack/Spirit/swarm.tres" id="29_8wr1c"]
 [ext_resource type="Resource" uid="uid://cm70uava1yg8o" path="res://Autoloads/Resources/Plays/Attack/Spirit/beginner_effort.tres" id="34_f6ubb"]
 [ext_resource type="Resource" uid="uid://dns0uktb8kjc0" path="res://Autoloads/Resources/Trait/fearless.tres" id="36_omxnm"]
@@ -34,12 +34,12 @@ internal_name = "daredevil1"
 beastiepedia_id = 31
 is_nfe = true
 bar_color = Color(0.92156863, 0.19215687, 0.17254902, 1)
-body_base_pow = 68
-spirit_base_pow = 75
-mind_base_pow = 21
-body_base_def = 71
-spirit_base_def = 25
-mind_base_def = 38
+body_base_pow = 73
+spirit_base_pow = 80
+mind_base_pow = 26
+body_base_def = 76
+spirit_base_def = 30
+mind_base_def = 43
 plays_string_array = Array[String](["challenge", "contest", "counter", "confident pass", "spike", "slide", "dive", "hyperspike", "relentless", "desperate force", "burnout", "toppler", "net rush", "pipe", "dig", "tough front", "quick tag", "shield", "rocket", "grit", "launch", "turnabout", "dramatic exit", "overpower", "whoosh", "exhaust", "swarm", "daring pass", "dodge roll", "role reverse", "provoke", "beginner effort"])
 traits_string_array = Array[String](["acrobat", "fearless"])
 possible_plays = Array[ExtResource("1_dlrtg")]([ExtResource("3_3y0u4"), ExtResource("4_omxnm"), ExtResource("5_qg74u"), ExtResource("7_35f78"), ExtResource("8_pdfyo"), ExtResource("9_8wrst"), ExtResource("10_h5dx8"), ExtResource("11_bs23h"), ExtResource("12_1sdl0"), ExtResource("13_3y0u4"), ExtResource("14_20gyr"), ExtResource("21_qybn6"), ExtResource("22_nwfgd"), ExtResource("23_a4gtw"), ExtResource("24_rfwn7"), ExtResource("26_dva76"), ExtResource("29_8wr1c"), ExtResource("34_f6ubb")])

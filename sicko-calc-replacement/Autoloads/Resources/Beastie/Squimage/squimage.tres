@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="Beastie" load_steps=23 format=3 uid="uid://bedowfja0x4iq"]
+[gd_resource type="Resource" script_class="Beastie" load_steps=23 format=3 uid="uid://du2ldlb88ffuk"]
 
 [ext_resource type="Script" uid="uid://07ew5v3khpsn" path="res://Autoloads/Resources/Plays/plays.gd" id="1_ml67k"]
 [ext_resource type="Resource" uid="uid://dlp6xhxlrhi1x" path="res://Autoloads/Resources/Trait/protean.tres" id="2_6kp4b"]
@@ -13,7 +13,7 @@
 [ext_resource type="Resource" uid="uid://bxkqqg076x8wt" path="res://Autoloads/Resources/Plays/Attack/Body/hyperspike.tres" id="10_6p5si"]
 [ext_resource type="Resource" uid="uid://6f6c3ccy6jht" path="res://Autoloads/Resources/Plays/Attack/Mind/perfect_shot.tres" id="11_j7web"]
 [ext_resource type="Resource" uid="uid://bvconqtxqmogy" path="res://Autoloads/Resources/Plays/Attack/Body/energized.tres" id="21_6tyul"]
-[ext_resource type="Resource" uid="uid://dm7kvoffputoc" path="res://Autoloads/Resources/Plays/Attack/Body/overpower.tres" id="22_it5fn"]
+[ext_resource type="Resource" uid="uid://bxnnscsfrl564" path="res://Autoloads/Resources/Plays/Attack/Body/overpower.tres" id="22_it5fn"]
 [ext_resource type="Texture2D" uid="uid://csld2qq6ur5hu" path="res://Autoloads/Resources/Beastie/Squimage/icon_squimage.png" id="23_x5alr"]
 [ext_resource type="Resource" uid="uid://gnwaw4wjofmu" path="res://Autoloads/Resources/Plays/Attack/Body/kneebender.tres" id="24_f7osw"]
 [ext_resource type="Resource" uid="uid://tnf87fyswfah" path="res://Autoloads/Resources/Plays/Attack/Spirit/steamer.tres" id="25_nsxub"]
@@ -31,12 +31,12 @@ specie_name = "Squimage"
 internal_name = "rainbow"
 beastiepedia_id = 65
 bar_color = Color(0.37254903, 1, 0.62352943, 1)
-body_base_pow = 89
-spirit_base_pow = 91
-mind_base_pow = 90
-body_base_def = 65
-spirit_base_def = 46
-mind_base_def = 69
+body_base_pow = 94
+spirit_base_pow = 96
+mind_base_pow = 95
+body_base_def = 70
+spirit_base_def = 51
+mind_base_def = 74
 plays_string_array = Array[String](["pepshot", "rainbow", "shield", "contest", "spitball", "jammer", "prepared attack", "hyperspike", "perfect shot", "excited pass", "forward pass", "hawkeye", "goo-goo eyes", "cyclone", "mark", "exhaust", "call out", "overthink", "energized", "overpower", "distraction", "kneebender", "steamer", "rally", "dramatic exit", "thriller", "trait dance", "juggle", "heart harden", "cook", "gloom", "passion strike", "challenge", "pump up", "mimic"])
 traits_string_array = Array[String](["mimicry", "protean"])
 possible_plays = Array[ExtResource("1_ml67k")]([ExtResource("3_hju26"), ExtResource("4_ug523"), ExtResource("6_pck11"), ExtResource("7_litni"), ExtResource("8_o5aqs"), ExtResource("9_gdcjb"), ExtResource("10_6p5si"), ExtResource("11_j7web"), ExtResource("21_6tyul"), ExtResource("22_it5fn"), ExtResource("24_f7osw"), ExtResource("25_nsxub"), ExtResource("28_sn6a7"), ExtResource("32_mt5rc"), ExtResource("34_ksd4k"), ExtResource("35_6en2p")])

@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="Beastie" load_steps=17 format=3 uid="uid://4rgre6xtnj5b"]
+[gd_resource type="Resource" script_class="Beastie" load_steps=17 format=3 uid="uid://b43dehmjcjjjq"]
 
 [ext_resource type="Script" uid="uid://07ew5v3khpsn" path="res://Autoloads/Resources/Plays/plays.gd" id="1_tadrq"]
 [ext_resource type="Script" uid="uid://bslfuaragw1g7" path="res://Autoloads/Resources/Trait/trait.gd" id="2_oul1c"]
@@ -8,7 +8,7 @@
 [ext_resource type="Resource" uid="uid://bw6f8btbb43q" path="res://Autoloads/Resources/Plays/Attack/Body/muscle_memory.tres" id="5_xixf5"]
 [ext_resource type="Resource" uid="uid://bdot4pkjyhu00" path="res://Autoloads/Resources/Plays/Attack/Mind/dump.tres" id="6_3unq0"]
 [ext_resource type="Resource" uid="uid://chimd5aoryek2" path="res://Autoloads/Resources/Plays/Attack/Body/relaxed_hit.tres" id="7_7aofm"]
-[ext_resource type="Resource" uid="uid://dm7kvoffputoc" path="res://Autoloads/Resources/Plays/Attack/Body/overpower.tres" id="9_7aofm"]
+[ext_resource type="Resource" uid="uid://bxnnscsfrl564" path="res://Autoloads/Resources/Plays/Attack/Body/overpower.tres" id="9_7aofm"]
 [ext_resource type="Resource" uid="uid://bxkqqg076x8wt" path="res://Autoloads/Resources/Plays/Attack/Body/hyperspike.tres" id="10_0iu57"]
 [ext_resource type="Resource" uid="uid://dingt6rkixc2p" path="res://Autoloads/Resources/Plays/Attack/Mind/spitball.tres" id="24_k6srt"]
 [ext_resource type="Resource" uid="uid://gy6jlwyvuitk" path="res://Autoloads/Resources/Plays/Attack/Body/nice_shot.tres" id="25_6qct1"]
@@ -25,12 +25,12 @@ specie_name = "Broslidon"
 internal_name = "seal"
 beastiepedia_id = 68
 bar_color = Color(1, 0.61960787, 0.047058824, 1)
-body_base_pow = 100
-spirit_base_pow = 50
-mind_base_pow = 69
-body_base_def = 93
-spirit_base_def = 58
-mind_base_def = 75
+body_base_pow = 105
+spirit_base_pow = 55
+mind_base_pow = 74
+body_base_def = 98
+spirit_base_def = 63
+mind_base_def = 80
 plays_string_array = Array[String](["bump", "relaxed hit", "muscle memory", "dump", "forward pass", "high five", "overpower", "hyperspike", "set", "dig", "quick set", "confident pass", "deep breath", "hawkeye", "body ready", "call out", "meditate", "flex", "tough front", "pump up", "shield", "spitball", "nice shot", "trait dance", "slide", "wall", "stretch", "basic hit", "whoosh"])
 traits_string_array = Array[String](["smooth", "miracle play"])
 possible_plays = Array[ExtResource("1_tadrq")]([ExtResource("3_siwng"), ExtResource("7_7aofm"), ExtResource("5_xixf5"), ExtResource("6_3unq0"), ExtResource("9_7aofm"), ExtResource("10_0iu57"), ExtResource("24_k6srt"), ExtResource("25_6qct1"), ExtResource("27_gdgxa"), ExtResource("29_52375")])

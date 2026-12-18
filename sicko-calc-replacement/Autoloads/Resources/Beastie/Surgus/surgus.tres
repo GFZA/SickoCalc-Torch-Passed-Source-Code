@@ -1,7 +1,7 @@
-[gd_resource type="Resource" script_class="Beastie" load_steps=21 format=3 uid="uid://dhq77phrvxftd"]
+[gd_resource type="Resource" script_class="Beastie" load_steps=21 format=3 uid="uid://cm1fftdthrxo3"]
 
 [ext_resource type="Script" uid="uid://07ew5v3khpsn" path="res://Autoloads/Resources/Plays/plays.gd" id="1_ou104"]
-[ext_resource type="Resource" uid="uid://hdsycpmjucc1" path="res://Autoloads/Resources/Trait/performer.tres" id="2_5tssy"]
+[ext_resource type="Resource" uid="uid://hdsycpmjucc1" path="res://Autoloads/Resources/Trait/performer.tres" id="2_2kd7i"]
 [ext_resource type="Script" uid="uid://bslfuaragw1g7" path="res://Autoloads/Resources/Trait/trait.gd" id="2_wllxg"]
 [ext_resource type="Script" uid="uid://ehabj4qsgxpl" path="res://Autoloads/Resources/Beastie/beastie.gd" id="3_d8coo"]
 [ext_resource type="Resource" uid="uid://bxndwbax7qt22" path="res://Autoloads/Resources/Plays/Attack/Spirit/toppler.tres" id="10_cwcx7"]
@@ -19,26 +19,25 @@
 [ext_resource type="Resource" uid="uid://cpdvsedakhf2s" path="res://Autoloads/Resources/Plays/Attack/Spirit/cut_shot.tres" id="29_ggp8q"]
 [ext_resource type="Resource" uid="uid://kgmhp21oxv4j" path="res://Autoloads/Resources/Plays/Attack/Spirit/relentless.tres" id="30_yntfi"]
 [ext_resource type="Resource" uid="uid://dorvedod5sekr" path="res://Autoloads/Resources/Plays/Attack/Spirit/contest.tres" id="33_cwcx7"]
-[ext_resource type="Resource" uid="uid://bxdr7ucwofnjp" path="res://Autoloads/Resources/Trait/defiant.tres" id="35_u8rdo"]
+[ext_resource type="Resource" uid="uid://dcysr3k71dd0r" path="res://Autoloads/Resources/Trait/tidal.tres" id="35_2kd7i"]
 
 [resource]
 script = ExtResource("3_d8coo")
 my_plays = Array[ExtResource("1_ou104")]([null, null, null])
-my_trait = ExtResource("2_5tssy")
+my_trait = ExtResource("2_2kd7i")
 specie_name = "Surgus"
 internal_name = "shroom_s"
 beastiepedia_id = 3
 bar_color = Color(0.34509805, 1, 0.8392157, 1)
-body_base_pow = 60
-spirit_base_pow = 110
-mind_base_pow = 75
-body_base_def = 45
-spirit_base_def = 90
-mind_base_def = 65
+body_base_pow = 65
+spirit_base_pow = 115
+mind_base_pow = 80
+spirit_base_def = 95
+mind_base_def = 70
 plays_string_array = Array[String](["careful shot", "boom", "lure shot", "breaker", "relaxed hit", "power sap", "dig", "pipe", "forward pass", "refresh", "shield", "exhaust", "clear field", "hunker", "tough front", "mark", "torch pass", "call out", "chill out", "heat up", "toppler", "demolish", "snipe", "rally", "bring the heat", "jammer", "cut shot", "relentless", "provoke", "high five", "contest"])
-traits_string_array = Array[String](["performer", "defiant"])
+traits_string_array = Array[String](["performer", "tidal"])
 possible_plays = Array[ExtResource("1_ou104")]([ExtResource("22_3jyjm"), ExtResource("18_3yq7g"), ExtResource("24_0h0qo"), ExtResource("19_3286q"), ExtResource("20_b43ty"), ExtResource("17_lisqn"), ExtResource("10_cwcx7"), ExtResource("16_u2smr"), ExtResource("23_b73kg"), ExtResource("27_d7knn"), ExtResource("28_n23k6"), ExtResource("29_ggp8q"), ExtResource("30_yntfi"), ExtResource("33_cwcx7")])
-possible_traits = Array[ExtResource("2_wllxg")]([ExtResource("2_5tssy"), ExtResource("35_u8rdo")])
+possible_traits = Array[ExtResource("2_wllxg")]([ExtResource("2_2kd7i"), ExtResource("35_2kd7i")])
 sprites = Dictionary[int, Texture2D]({
 6: ExtResource("20_8jics")
 })

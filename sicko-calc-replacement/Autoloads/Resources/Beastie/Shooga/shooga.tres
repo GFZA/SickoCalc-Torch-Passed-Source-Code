@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="Beastie" load_steps=15 format=3 uid="uid://cx766lm52mlex"]
+[gd_resource type="Resource" script_class="Beastie" load_steps=15 format=3 uid="uid://0tq5nev4yrt3"]
 
 [ext_resource type="Script" uid="uid://07ew5v3khpsn" path="res://Autoloads/Resources/Plays/plays.gd" id="1_yfpjk"]
 [ext_resource type="Script" uid="uid://bslfuaragw1g7" path="res://Autoloads/Resources/Trait/trait.gd" id="2_hecqd"]
@@ -13,7 +13,7 @@
 [ext_resource type="Resource" uid="uid://bscetg05fetwr" path="res://Autoloads/Resources/Plays/Attack/Body/true_strike.tres" id="21_641nl"]
 [ext_resource type="Resource" uid="uid://clbiv5d3ryvv" path="res://Autoloads/Resources/Plays/Attack/Body/thump.tres" id="22_bvxwb"]
 [ext_resource type="Resource" uid="uid://c330d4p6h5uke" path="res://Autoloads/Resources/Plays/Attack/Body/dive.tres" id="24_oqcat"]
-[ext_resource type="Resource" uid="uid://c8xo4ymrin8am" path="res://Autoloads/Resources/Trait/flee.tres" id="26_qxrc4"]
+[ext_resource type="Resource" uid="uid://ovgmnbk6iar2" path="res://Autoloads/Resources/Trait/flee.tres" id="26_qxrc4"]
 
 [resource]
 script = ExtResource("3_pqwsh")
@@ -24,11 +24,12 @@ internal_name = "possum1"
 beastiepedia_id = 17
 is_nfe = true
 bar_color = Color(0.9882353, 0.4, 0.30980393, 1)
-spirit_base_pow = 18
-mind_base_pow = 22
-body_base_def = 65
-spirit_base_def = 25
-mind_base_def = 57
+body_base_pow = 50
+spirit_base_pow = 23
+mind_base_pow = 27
+body_base_def = 70
+spirit_base_def = 30
+mind_base_def = 62
 plays_string_array = Array[String](["bump", "breaker", "demolish", "dig", "vigor beam", "juggle", "flex", "shake off", "hawkeye", "forward pass", "cover", "lock target", "mark", "shield", "quick tag", "patience", "thunder", "true strike", "thump", "quick breath", "build", "dive"])
 traits_string_array = Array[String](["scavenger", "flee"])
 possible_plays = Array[ExtResource("1_yfpjk")]([ExtResource("3_r1p1e"), ExtResource("4_5exp5"), ExtResource("5_oq6ki"), ExtResource("7_y12nb"), ExtResource("20_6oipj"), ExtResource("21_641nl"), ExtResource("22_bvxwb"), ExtResource("24_oqcat")])

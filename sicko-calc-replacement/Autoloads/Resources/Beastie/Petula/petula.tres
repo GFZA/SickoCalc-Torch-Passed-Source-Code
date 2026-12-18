@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="Beastie" load_steps=16 format=3 uid="uid://b5sb5s5upgke"]
+[gd_resource type="Resource" script_class="Beastie" load_steps=16 format=3 uid="uid://ddbi3a3brwxxl"]
 
 [ext_resource type="Script" uid="uid://07ew5v3khpsn" path="res://Autoloads/Resources/Plays/plays.gd" id="1_3ogjx"]
 [ext_resource type="Script" uid="uid://bslfuaragw1g7" path="res://Autoloads/Resources/Trait/trait.gd" id="2_80n5h"]
@@ -9,7 +9,7 @@
 [ext_resource type="Resource" uid="uid://dfq6t4eiyi64b" path="res://Autoloads/Resources/Plays/Attack/Spirit/grit.tres" id="5_0tjcy"]
 [ext_resource type="Resource" uid="uid://cpdvsedakhf2s" path="res://Autoloads/Resources/Plays/Attack/Spirit/cut_shot.tres" id="6_0anvd"]
 [ext_resource type="Resource" uid="uid://m72wab08pnvy" path="res://Autoloads/Resources/Plays/Attack/Spirit/turnabout.tres" id="7_fxs3e"]
-[ext_resource type="Resource" uid="uid://qfxv11mpmmrd" path="res://Autoloads/Resources/Plays/Attack/Spirit/raw_fury.tres" id="8_pla1q"]
+[ext_resource type="Resource" uid="uid://beu1a5lfm5wds" path="res://Autoloads/Resources/Plays/Attack/Spirit/raw_fury.tres" id="8_pla1q"]
 [ext_resource type="Resource" uid="uid://kgmhp21oxv4j" path="res://Autoloads/Resources/Plays/Attack/Spirit/relentless.tres" id="10_3lxts"]
 [ext_resource type="Texture2D" uid="uid://cepwbdpk4inh6" path="res://Autoloads/Resources/Beastie/Petula/icon_petula.png" id="11_mmjbl"]
 [ext_resource type="Resource" uid="uid://bw6o2bqu5uma7" path="res://Autoloads/Resources/Plays/Attack/Spirit/jammer.tres" id="23_k8xdb"]
@@ -25,12 +25,12 @@ internal_name = "jellyfish1"
 beastiepedia_id = 62
 is_nfe = true
 bar_color = Color(1, 0.09803922, 0.42352942, 1)
-body_base_pow = 14
-spirit_base_pow = 74
-mind_base_pow = 35
-body_base_def = 64
-spirit_base_def = 73
-mind_base_def = 52
+body_base_pow = 19
+spirit_base_pow = 79
+mind_base_pow = 40
+body_base_def = 69
+spirit_base_def = 78
+mind_base_def = 57
 plays_string_array = Array[String](["beginner effort", "careful shot", "grit", "cut shot", "turnabout", "raw fury", "net rush", "relentless", "cover", "refresh", "excited pass", "hunker", "dispel", "blaze", "lay trap", "shake off", "patience", "nettle", "sting", "shield", "jammer", "teleport", "gloom", "swarm", "passion strike"])
 traits_string_array = Array[String](["primitive"])
 possible_plays = Array[ExtResource("1_3ogjx")]([ExtResource("3_40fl7"), ExtResource("4_650uw"), ExtResource("5_0tjcy"), ExtResource("6_0anvd"), ExtResource("7_fxs3e"), ExtResource("8_pla1q"), ExtResource("10_3lxts"), ExtResource("23_k8xdb"), ExtResource("26_8ig8f"), ExtResource("27_4ufxc")])

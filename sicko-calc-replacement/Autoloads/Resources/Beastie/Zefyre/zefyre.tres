@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="Beastie" load_steps=15 format=3 uid="uid://cjhpxxvxyjv0"]
+[gd_resource type="Resource" script_class="Beastie" load_steps=15 format=3 uid="uid://blntibls6lxwv"]
 
 [ext_resource type="Script" uid="uid://07ew5v3khpsn" path="res://Autoloads/Resources/Plays/plays.gd" id="1_t21mn"]
 [ext_resource type="Resource" uid="uid://0j5ts0arwgm0" path="res://Autoloads/Resources/Trait/maverick.tres" id="2_icirc"]
@@ -23,12 +23,11 @@ specie_name = "Zefyre"
 internal_name = "lyrebird"
 beastiepedia_id = 21
 bar_color = Color(0.90588236, 0.20392157, 0.54901963, 1)
-body_base_pow = 40
-spirit_base_pow = 89
-mind_base_pow = 55
-body_base_def = 44
-spirit_base_def = 110
-mind_base_def = 85
+spirit_base_pow = 94
+mind_base_pow = 60
+body_base_def = 49
+spirit_base_def = 115
+mind_base_def = 90
 plays_string_array = Array[String](["flight", "airblast", "whoosh", "bring the heat", "desperate force", "explosive spirit", "net rush", "daring pass", "reposition", "quick tag", "clear field", "blaze", "shield", "cyclone", "cover", "fall back", "role reverse", "tornadoball", "dramatic exit", "swarm", "beginner effort"])
 traits_string_array = Array[String](["maverick", "flitting"])
 possible_plays = Array[ExtResource("1_t21mn")]([ExtResource("3_t21mn"), ExtResource("4_icirc"), ExtResource("6_nd01w"), ExtResource("7_x2ss1"), ExtResource("8_pn0in"), ExtResource("20_booys"), ExtResource("22_1mr5q"), ExtResource("23_gi3sd")])

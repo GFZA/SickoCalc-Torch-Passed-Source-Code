@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="Beastie" load_steps=22 format=3 uid="uid://co6eob52xyvxd"]
+[gd_resource type="Resource" script_class="Beastie" load_steps=22 format=3 uid="uid://dyxtbd24caux2"]
 
 [ext_resource type="Script" uid="uid://07ew5v3khpsn" path="res://Autoloads/Resources/Plays/plays.gd" id="1_tyxuk"]
 [ext_resource type="Resource" uid="uid://c5yv8oocaaaio" path="res://Autoloads/Resources/Trait/monster_block.tres" id="2_30qc7"]
@@ -30,12 +30,12 @@ specie_name = "Armantis"
 internal_name = "mantis"
 beastiepedia_id = 51
 bar_color = Color(0.94509804, 0.6901961, 0, 1)
-body_base_pow = 75
-spirit_base_pow = 23
-mind_base_pow = 80
-body_base_def = 80
-spirit_base_def = 70
-mind_base_def = 105
+body_base_pow = 80
+spirit_base_pow = 28
+mind_base_pow = 85
+body_base_def = 85
+spirit_base_def = 75
+mind_base_def = 110
 plays_string_array = Array[String](["high slam", "net rush", "floater", "heartbreaker", "cornershot", "stomp", "kneebender", "reposition", "distraction", "provoke", "jeer", "staredown", "shield", "mind read", "mark", "hawkeye", "power sap", "steal", "set", "spike", "wall", "perfect shot", "splinter", "true strike", "sweep", "fortify", "ricochet", "deep breath", "sneak attack", "pierce"])
 traits_string_array = Array[String](["monster block", "fortress"])
 possible_plays = Array[ExtResource("1_tyxuk")]([ExtResource("3_ouequ"), ExtResource("5_2p20i"), ExtResource("6_iapun"), ExtResource("7_1s2nu"), ExtResource("8_xvh0x"), ExtResource("9_783dg"), ExtResource("18_oeqm4"), ExtResource("22_e4nda"), ExtResource("24_hcsdh"), ExtResource("25_ny681"), ExtResource("26_0q20g"), ExtResource("27_kh4sp"), ExtResource("29_pb50g"), ExtResource("31_oeqn3"), ExtResource("32_bv7ns")])

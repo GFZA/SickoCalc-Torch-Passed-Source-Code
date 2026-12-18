@@ -9,8 +9,8 @@ const MUSCLEBRAIN_MULT : float = 1.2
 
 const FRIENDSHIP_MULT : float = 0.75
 const RALLY_MIND_MULT : float = 0.75
-const TENDER_MULT : float = 2.0
 const TOUGH_MULT : float = 0.25
+const TENDER_DIV : float = 2.0
 
 const RALLY_FLAT : int = 20
 const CHEERLEADER_FLAT : int = 10
@@ -157,11 +157,11 @@ func get_damage(attacker : Beastie, defender : Beastie, attack : Attack, \
 	# 4 == Beastie.Stats.S_DEF
 	# 5 == Beastie.Stats.M_DEF
 	if attack_name in HIGHEST_DEF_TARGETING_ATTACKS:
-		stats_type_defense = _get_highest_or_lowest_def_stat(true, attacker, defender, attack, jazzed, defender_weepy)
+		stats_type_defense = _get_highest_or_lowest_def_stat(true, attacker, defender, attack, jazzed, defender_weepy, tender)
 	if attack_name in LOWEST_DEF_TARGETING_ATTACKS:
-		stats_type_defense = _get_highest_or_lowest_def_stat(false, attacker, defender, attack, jazzed, defender_weepy)
+		stats_type_defense = _get_highest_or_lowest_def_stat(false, attacker, defender, attack, jazzed, defender_weepy, tender)
 
-	var total_attack_stat : int = attacker.get_total_stats_value(stats_type_attack) # Will get +5 from being lv.50 in calculation
+	var total_attack_stat : int = attacker.get_total_stats_value(stats_type_attack)
 	var total_defense_stat : int = defender.get_total_stats_value(stats_type_defense)
 	var attack_boosts : int = attacker.get_boosts(stats_type_attack)
 	var defense_boosts : int = defender.get_boosts(stats_type_defense)
@@ -230,8 +230,6 @@ func get_damage(attacker : Beastie, defender : Beastie, attack : Attack, \
 
 	var mimic_mult : float = MIMIC_MULT if attack.is_mimicked else 1.0
 
-	var tender_mult : float = TENDER_MULT if tender else 1.0
-
 	var rally_mind_mult : float = RALLY_MIND_MULT if stats_type_attack == int(Plays.Type.ATTACK_MIND) and attacker_team_controller and \
 							(attacker_team_controller.get_field_effect_stack(FieldEffect.Type.RALLY) > 0) and not attack_name in RALLY_BOOST_EXCEPTION_ATTACKS \
 							and not attacker_trait in RALLY_BOOST_EXCEPTION_TRAITS and not attack_name in FIELD_IGNORING_ATTACKS \
@@ -242,8 +240,8 @@ func get_damage(attacker : Beastie, defender : Beastie, attack : Attack, \
 							not ignore_trait \
 							else 1.0
 
-	var all_damage_mults : float = (attacker_trait_mult / defender_trait_mult) * mimic_mult \
-									* tender_mult * rally_mind_mult * friendship_mult
+	var all_damage_mults : float = (attacker_trait_mult / defender_trait_mult) \
+									* mimic_mult * rally_mind_mult * friendship_mult
 	#endregion
 
 	#region Get final stats for calculation
@@ -260,6 +258,8 @@ func get_damage(attacker : Beastie, defender : Beastie, attack : Attack, \
 			final_def += floori(final_def * float(total_defense_boost) / 2.0)
 		-1:
 			final_def = floori(final_def * 2.0 / (absf(float(total_defense_boost)) + 2.0))
+	if tender:
+		final_def = floori(float(final_def) / TENDER_DIV)
 	#endregion
 
 	#region Calculate the damage + board states
@@ -304,12 +304,12 @@ func get_damage(attacker : Beastie, defender : Beastie, attack : Attack, \
 
 
 # Early calculating def stat just to pick stats for Contest or Snipe to calc actual damage again later
-func _get_highest_or_lowest_def_stat(get_highest : bool, attacker : Beastie, defender : Beastie, attack : Attack, jazzed : bool, defender_weepy : bool) -> Beastie.Stats:
+func _get_highest_or_lowest_def_stat(get_highest : bool, attacker : Beastie, defender : Beastie, attack : Attack, jazzed : bool, defender_weepy : bool, defender_tender : bool) -> Beastie.Stats:
 	var def_dict : Dictionary[Beastie.Stats, int] = {}
 
 	var attack_name : String = attack.name.to_lower()
 	for stat : Beastie.Stats in [Beastie.Stats.B_DEF, Beastie.Stats.S_DEF, Beastie.Stats.M_DEF]:
-		var result : int = _pre_calc_def_stat(stat, attacker, defender, attack_name, jazzed, defender_weepy)
+		var result : int = _pre_calc_def_stat(stat, attacker, defender, attack_name, jazzed, defender_weepy, defender_tender)
 		def_dict.get_or_add(stat, result)
 
 	var values_array : Array[int] = def_dict.values()
@@ -318,7 +318,7 @@ func _get_highest_or_lowest_def_stat(get_highest : bool, attacker : Beastie, def
 	return def_dict.find_key(highest_or_lowest_def)
 
 
-func _pre_calc_def_stat(stat : Beastie.Stats, attacker : Beastie, defender : Beastie, attack_name : String, jazzed : bool, defender_weepy : bool) -> int:
+func _pre_calc_def_stat(stat : Beastie.Stats, attacker : Beastie, defender : Beastie, attack_name : String, jazzed : bool, defender_weepy : bool, defender_tender : bool) -> int:
 	var def_stat : int = defender.get_total_stats_value(stat)
 	var total_defense_boost : int = 0
 	var def_boosts_to_add : int = defender.get_boosts(stat)
@@ -338,5 +338,6 @@ func _pre_calc_def_stat(stat : Beastie.Stats, attacker : Beastie, defender : Bea
 			final_def += floori(final_def * float(total_defense_boost) / 2.0)
 		-1:
 			final_def = floori(final_def * 2.0 / (absf(float(total_defense_boost)) + 2.0))
-
+	if defender_tender:
+		final_def = floori(float(final_def) / TENDER_DIV)
 	return floori(final_def)

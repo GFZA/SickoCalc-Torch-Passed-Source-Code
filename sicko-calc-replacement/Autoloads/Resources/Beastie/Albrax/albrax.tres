@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="Beastie" load_steps=15 format=3 uid="uid://cmss8k2l5t6vk"]
+[gd_resource type="Resource" script_class="Beastie" load_steps=15 format=3 uid="uid://ciwq7p6xj5xfl"]
 
 [ext_resource type="Script" uid="uid://07ew5v3khpsn" path="res://Autoloads/Resources/Plays/plays.gd" id="1_pfaa0"]
 [ext_resource type="Script" uid="uid://bslfuaragw1g7" path="res://Autoloads/Resources/Trait/trait.gd" id="2_lv4pa"]
@@ -23,12 +23,12 @@ specie_name = "Albrax"
 internal_name = "alien"
 beastiepedia_id = 38
 bar_color = Color(0.46666667, 0.80784315, 0.24705882, 1)
-body_base_pow = 33
-spirit_base_pow = 52
-mind_base_pow = 88
-body_base_def = 73
-spirit_base_def = 113
-mind_base_def = 46
+body_base_pow = 38
+spirit_base_pow = 57
+mind_base_pow = 93
+body_base_def = 78
+spirit_base_def = 118
+mind_base_def = 51
 plays_string_array = Array[String](["lock target", "freezeray", "tracker", "mindfield", "lure shot", "cold calculation", "floater", "tool", "rainbow", "updraft", "refresh", "teleport", "meditate", "chill out", "provoke", "mark", "call out", "staredown", "shield", "exhaust", "rattle", "assess"])
 traits_string_array = Array[String](["tractor beam"])
 possible_plays = Array[ExtResource("1_pfaa0")]([ExtResource("4_tug8r"), ExtResource("5_ms1j6"), ExtResource("6_b2oh6"), ExtResource("6_nyird"), ExtResource("8_h4al0"), ExtResource("9_bfabr"), ExtResource("10_bvl7a"), ExtResource("11_h3q8r"), ExtResource("23_0v63k")])

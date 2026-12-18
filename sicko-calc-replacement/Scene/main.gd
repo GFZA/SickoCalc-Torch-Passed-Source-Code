@@ -47,6 +47,7 @@ func _ready() -> void:
 	right_beastie_column.trait_select_ui_requested.connect(select_uis.show_trait_select_ui.bind(Global.MySide.RIGHT))
 	select_uis.trait_selected.connect(_on_trait_selected)
 
+	select_uis.force_closed.connect(_on_select_uis_force_closed)
 	left_beastie_column.rally_requested.connect(_on_rally_requested)
 
 	cheerleader_button.toggled.connect(func(toggle_on : bool):
@@ -108,6 +109,12 @@ func _on_trait_selected(new_trait : Trait, side : Global.MySide) -> void:
 	var old_trait : Trait = column.beastie.my_trait
 	column.beastie.my_trait = new_trait
 	column.update_custom_trait_button(old_trait)
+
+
+func _on_select_uis_force_closed(mode : SelectUIs.Mode, side : Global.MySide) -> void:
+	if mode == SelectUIs.Mode.TRAIT: # Reset trait button when force quit from custom trait selection
+		var column : BeastieColumn = left_beastie_column if side == Global.MySide.LEFT else right_beastie_column
+		column.force_press_trait_one()
 
 
 func _update() -> void:

@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="Beastie" load_steps=20 format=3 uid="uid://cp26f12d8mii2"]
+[gd_resource type="Resource" script_class="Beastie" load_steps=20 format=3 uid="uid://bfajxcmrt24ur"]
 
 [ext_resource type="Script" uid="uid://07ew5v3khpsn" path="res://Autoloads/Resources/Plays/plays.gd" id="1_tlkox"]
 [ext_resource type="Resource" uid="uid://di6muhxm1gjvt" path="res://Autoloads/Resources/Trait/spiker.tres" id="2_1oycw"]
@@ -28,12 +28,12 @@ specie_name = "Servace"
 internal_name = "serval"
 beastiepedia_id = 30
 bar_color = Color(0.9843137, 0.52156866, 0.09411765, 1)
-body_base_pow = 100
-spirit_base_pow = 88
-mind_base_pow = 45
-body_base_def = 64
-spirit_base_def = 99
-mind_base_def = 30
+body_base_pow = 105
+spirit_base_pow = 93
+mind_base_pow = 50
+body_base_def = 69
+spirit_base_def = 104
+mind_base_def = 35
 plays_string_array = Array[String](["bump", "spike", "net rush", "feint", "hyperspike", "dive", "cut shot", "pepshot", "desperate force", "counter", "cover", "reposition", "distraction", "mark", "role reverse", "high five", "tough front", "blaze", "energized", "launch", "turnabout", "shield", "dramatic exit", "vigor beam", "contest", "fall back", "wall", "stretch", "catwalk", "inspiring defense", "shove"])
 traits_string_array = Array[String](["spiker"])
 possible_plays = Array[ExtResource("1_tlkox")]([ExtResource("3_bew1i"), ExtResource("4_vh6dl"), ExtResource("7_ga2s2"), ExtResource("8_fknqp"), ExtResource("9_hxq3l"), ExtResource("10_41jn1"), ExtResource("11_5se37"), ExtResource("12_h4eyj"), ExtResource("21_6qato"), ExtResource("22_5p56k"), ExtResource("23_r4odn"), ExtResource("26_ll2xd"), ExtResource("27_4xdrh"), ExtResource("31_ky3v2")])

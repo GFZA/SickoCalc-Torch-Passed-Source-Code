@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="Beastie" load_steps=21 format=3 uid="uid://c766usbvpsgr1"]
+[gd_resource type="Resource" script_class="Beastie" load_steps=21 format=3 uid="uid://cyhspgbpcp7yy"]
 
 [ext_resource type="Script" uid="uid://07ew5v3khpsn" path="res://Autoloads/Resources/Plays/plays.gd" id="1_mp8di"]
 [ext_resource type="Script" uid="uid://bslfuaragw1g7" path="res://Autoloads/Resources/Trait/trait.gd" id="2_q0etv"]
@@ -19,7 +19,7 @@
 [ext_resource type="Resource" uid="uid://c81nspw48g4nv" path="res://Autoloads/Resources/Plays/Attack/Body/rocket.tres" id="26_4t0e8"]
 [ext_resource type="Resource" uid="uid://b2ui5rl5w2grw" path="res://Autoloads/Resources/Plays/Attack/Mind/ego_blast.tres" id="28_if3y3"]
 [ext_resource type="Resource" uid="uid://bscetg05fetwr" path="res://Autoloads/Resources/Plays/Attack/Body/true_strike.tres" id="29_v06qr"]
-[ext_resource type="Resource" uid="uid://b4npttbg8ic61" path="res://Autoloads/Resources/Trait/torpor.tres" id="32_bj6ul"]
+[ext_resource type="Resource" uid="uid://ddl6vska4cnyk" path="res://Autoloads/Resources/Trait/torpor.tres" id="32_bj6ul"]
 
 [resource]
 script = ExtResource("3_ws7rh")
@@ -30,13 +30,13 @@ internal_name = "olm1"
 beastiepedia_id = 92
 is_nfe = true
 bar_color = Color(0.40392157, 0.78431374, 1, 1)
-body_base_pow = 50
-spirit_base_pow = 25
-mind_base_pow = 60
-body_base_def = 40
-spirit_base_def = 45
-mind_base_def = 70
-plays_string_array = Array[String](["practice shot", "shield", "relaxed hit", "precision strike", "stinger", "assess", "power sap", "cover", "rainbow", "meditate", "vigor beam", "spike", "high slam", "prepared attack", "mindfield", "tactical pass", "deep breath", "stretch", "telekinesis", "patience", "cyclone", "exhaust", "fall back", "rocket", "menace", "ego blast", "true strike", "squeeze", "chill out"])
+body_base_pow = 55
+spirit_base_pow = 30
+mind_base_pow = 65
+body_base_def = 45
+spirit_base_def = 50
+mind_base_def = 75
+plays_string_array = Array[String](["practice shot", "shield", "relaxed hit", "precision strike", "stinger", "assess", "power sap", "cover", "rainbow", "meditate", "vigor beam", "spike", "high slam", "prepared attack", "mindfield", "tactical pass", "deep breath", "stretch", "flex", "patience", "cyclone", "exhaust", "fall back", "rocket", "menace", "ego blast", "true strike", "squeeze", "chill out"])
 traits_string_array = Array[String](["restoration", "torpor"])
 possible_plays = Array[ExtResource("1_mp8di")]([ExtResource("3_q5wht"), ExtResource("5_xxx1q"), ExtResource("6_io7xw"), ExtResource("7_n5c78"), ExtResource("9_sp0te"), ExtResource("11_kyxxf"), ExtResource("13_imjgh"), ExtResource("14_h2mo6"), ExtResource("15_g4qjp"), ExtResource("16_tj7r3"), ExtResource("17_a3bbw"), ExtResource("26_4t0e8"), ExtResource("28_if3y3"), ExtResource("29_v06qr")])
 possible_traits = Array[ExtResource("2_q0etv")]([ExtResource("2_ws7rh"), ExtResource("32_bj6ul")])

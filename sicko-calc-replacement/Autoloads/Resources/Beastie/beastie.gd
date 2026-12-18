@@ -66,9 +66,9 @@ signal level_updated(level : int)
 		value = value.substr(0, MAX_NAME_LENGTH)
 		my_name = value
 		my_name_updated.emit(my_name)
-@export_range(0, 999) var sport_number : int = 0:
+@export_range(-1, 999) var sport_number : int = -1:
 	set(value):
-		clamp(value, 0, 999)
+		clamp(value, -1, 999)
 		sport_number = value
 		sport_number_updated.emit(sport_number)
 @export var invests : Dictionary[Stats, int] = {
@@ -150,7 +150,7 @@ var is_really_at_bench : bool = false
 
 
 func calc_stat_for_level(base_stat : int, invest_point : int) -> int:
-	return 5 + ceili(((base_stat + invest_point) * float(level) / 50.0))
+	return 5 + ceili((float((base_stat + invest_point - 5)) * float(level) / 50.0))
 
 
 func get_total_stats_value(stats_type : Stats) -> int:

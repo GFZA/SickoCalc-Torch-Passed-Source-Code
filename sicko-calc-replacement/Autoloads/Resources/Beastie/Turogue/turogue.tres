@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="Beastie" load_steps=18 format=3 uid="uid://c0uvf5uaqy8yo"]
+[gd_resource type="Resource" script_class="Beastie" load_steps=18 format=3 uid="uid://dqvabx7aa3sjs"]
 
 [ext_resource type="Script" uid="uid://07ew5v3khpsn" path="res://Autoloads/Resources/Plays/plays.gd" id="1_d38cg"]
 [ext_resource type="Resource" uid="uid://yv5adeob01nx" path="res://Autoloads/Resources/Trait/groove.tres" id="2_avi1j"]
@@ -15,7 +15,7 @@
 [ext_resource type="Resource" uid="uid://bul5jwe1qisst" path="res://Autoloads/Resources/Plays/Attack/Body/vigor_beam.tres" id="19_xiilh"]
 [ext_resource type="Resource" uid="uid://gy6jlwyvuitk" path="res://Autoloads/Resources/Plays/Attack/Body/nice_shot.tres" id="22_gsb8e"]
 [ext_resource type="Resource" uid="uid://bdot4pkjyhu00" path="res://Autoloads/Resources/Plays/Attack/Mind/dump.tres" id="30_3nel7"]
-[ext_resource type="Resource" uid="uid://c8xo4ymrin8am" path="res://Autoloads/Resources/Trait/flee.tres" id="32_n101t"]
+[ext_resource type="Resource" uid="uid://ovgmnbk6iar2" path="res://Autoloads/Resources/Trait/flee.tres" id="32_n101t"]
 [ext_resource type="Texture2D" uid="uid://xc5irei35pq7" path="res://Autoloads/Resources/Beastie/Turogue/icon_turogue.png" id="35_sk8i7"]
 
 [resource]
@@ -27,11 +27,12 @@ internal_name = "turtle1"
 beastiepedia_id = 55
 is_nfe = true
 bar_color = Color(0.35686275, 0.8627451, 0.6431373, 1)
-spirit_base_pow = 25
-mind_base_pow = 55
-body_base_def = 63
-spirit_base_def = 83
-mind_base_def = 40
+body_base_pow = 50
+spirit_base_pow = 30
+mind_base_pow = 60
+body_base_def = 68
+spirit_base_def = 88
+mind_base_def = 45
 plays_string_array = Array[String](["hunker", "deep breath", "prepared attack", "heartbreaker", "precision strike", "cornershot", "rainbow", "stomp", "relaxed hit", "cover", "refresh", "mighty yell", "drum", "call out", "quick breath", "provoke", "vigor beam", "shield", "set", "nice shot", "trait dance", "steal", "boom", "introduce", "menace", "chant", "daring pass", "patience", "dump"])
 traits_string_array = Array[String](["groove", "flee"])
 possible_plays = Array[ExtResource("1_d38cg")]([ExtResource("5_sdl2m"), ExtResource("6_022xe"), ExtResource("7_lqa8f"), ExtResource("8_i7qnd"), ExtResource("9_n2x31"), ExtResource("10_t6mul"), ExtResource("4_3rpwn"), ExtResource("19_xiilh"), ExtResource("22_gsb8e"), ExtResource("9_sdl2m"), ExtResource("30_3nel7")])

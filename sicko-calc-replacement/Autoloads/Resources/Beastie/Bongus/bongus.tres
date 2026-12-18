@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="Beastie" load_steps=20 format=3 uid="uid://3akb72bn6lj4"]
+[gd_resource type="Resource" script_class="Beastie" load_steps=20 format=3 uid="uid://drt3otkjf2wmw"]
 
 [ext_resource type="Script" uid="uid://07ew5v3khpsn" path="res://Autoloads/Resources/Plays/plays.gd" id="1_gb7fw"]
 [ext_resource type="Resource" uid="uid://cjp7sq4so0fhs" path="res://Autoloads/Resources/Trait/flow.tres" id="2_7aof5"]
@@ -28,12 +28,12 @@ specie_name = "Bongus"
 internal_name = "shroom_b"
 beastiepedia_id = 2
 bar_color = Color(0.8901961, 0.6901961, 0.26666668, 1)
-body_base_pow = 75
-spirit_base_pow = 60
-mind_base_pow = 45
-body_base_def = 110
-spirit_base_def = 90
-mind_base_def = 65
+body_base_pow = 80
+spirit_base_pow = 65
+mind_base_pow = 50
+body_base_def = 115
+spirit_base_def = 95
+mind_base_def = 70
 plays_string_array = Array[String](["careful shot", "boom", "lure shot", "breaker", "relaxed hit", "power sap", "dig", "pipe", "forward pass", "refresh", "shield", "exhaust", "clear field", "hunker", "tough front", "mark", "torch pass", "call out", "chill out", "heat up", "toppler", "demolish", "snipe", "drum", "high slam", "vigor beam", "stomp", "calming aura", "mighty yell", "bounce"])
 traits_string_array = Array[String](["flow", "welcoming"])
 possible_plays = Array[ExtResource("1_gb7fw")]([ExtResource("21_srui6"), ExtResource("18_rkh5k"), ExtResource("23_pewps"), ExtResource("3_5206m"), ExtResource("19_4hp7j"), ExtResource("7_f0o4x"), ExtResource("20_3b4wu"), ExtResource("16_vjqgk"), ExtResource("22_y5hrq"), ExtResource("27_f3f5b"), ExtResource("28_ejfg5"), ExtResource("29_a8x8x"), ExtResource("32_1ksj3")])

@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="Beastie" load_steps=24 format=3 uid="uid://dml8xxaxevlkk"]
+[gd_resource type="Resource" script_class="Beastie" load_steps=24 format=3 uid="uid://87f5ffseu55l"]
 
 [ext_resource type="Script" uid="uid://07ew5v3khpsn" path="res://Autoloads/Resources/Plays/plays.gd" id="1_q33om"]
 [ext_resource type="Script" uid="uid://bslfuaragw1g7" path="res://Autoloads/Resources/Trait/trait.gd" id="2_0u8y0"]
@@ -19,7 +19,7 @@
 [ext_resource type="Resource" uid="uid://bscetg05fetwr" path="res://Autoloads/Resources/Plays/Attack/Body/true_strike.tres" id="27_5kb81"]
 [ext_resource type="Resource" uid="uid://366o6eeo447v" path="res://Autoloads/Resources/Plays/Attack/Mind/sweep.tres" id="28_fxhlw"]
 [ext_resource type="Resource" uid="uid://bh7cvkyof83rj" path="res://Autoloads/Resources/Plays/Attack/Mind/practice_shot.tres" id="33_m426m"]
-[ext_resource type="Resource" uid="uid://48aoek5bqh4d" path="res://Autoloads/Resources/Plays/Attack/Body/kick.tres" id="33_v8gxa"]
+[ext_resource type="Resource" uid="uid://fm04qraev4mu" path="res://Autoloads/Resources/Plays/Attack/Body/kick.tres" id="33_v8gxa"]
 [ext_resource type="Resource" uid="uid://b153wak5pgbil" path="res://Autoloads/Resources/Plays/Attack/Body/stomp.tres" id="34_u8d8u"]
 [ext_resource type="Resource" uid="uid://djeo8o0og5w1c" path="res://Autoloads/Resources/Plays/Attack/Mind/tool.tres" id="36_u6uo5"]
 [ext_resource type="Resource" uid="uid://dj006acwiynre" path="res://Autoloads/Resources/Trait/rogue.tres" id="38_mh1tm"]
@@ -32,12 +32,12 @@ specie_name = "Maraptor"
 internal_name = "magpiemon"
 beastiepedia_id = 105
 bar_color = Color(0.30588236, 0.45490196, 0.5647059, 1)
-body_base_pow = 93
-spirit_base_pow = 21
-mind_base_pow = 87
-body_base_def = 91
-spirit_base_def = 58
-mind_base_def = 86
+body_base_pow = 98
+spirit_base_pow = 26
+mind_base_pow = 92
+body_base_def = 96
+spirit_base_def = 63
+mind_base_def = 91
 plays_string_array = Array[String](["call out", "high five", "relaxed hit", "power sap", "cold calculation", "breaker", "spike", "heartbreaker", "tactical pass", "assess", "deep breath", "tough front", "quick breath", "pierce", "pressure", "shield", "lay trap", "trait dance", "steal", "net rush", "snipe", "echo strike", "chant", "tracker", "true strike", "sweep", "daring pass", "pipe", "rally", "lock target", "kick", "practice shot", "stomp", "pump up", "tool"])
 traits_string_array = Array[String](["thrasher", "rogue"])
 possible_plays = Array[ExtResource("1_q33om")]([ExtResource("5_v8gxa"), ExtResource("15_cunlk"), ExtResource("7_v8gxa"), ExtResource("18_ft882"), ExtResource("9_lq40q"), ExtResource("10_vkq25"), ExtResource("16_1a7nl"), ExtResource("17_220iq"), ExtResource("20_3iesq"), ExtResource("24_ft882"), ExtResource("26_3iesq"), ExtResource("27_5kb81"), ExtResource("28_fxhlw"), ExtResource("33_v8gxa"), ExtResource("33_m426m"), ExtResource("34_u8d8u"), ExtResource("36_u6uo5")])

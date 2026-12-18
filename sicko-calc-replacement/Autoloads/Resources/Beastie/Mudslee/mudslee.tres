@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="Beastie" load_steps=14 format=3 uid="uid://dtdstg15hhfc4"]
+[gd_resource type="Resource" script_class="Beastie" load_steps=14 format=3 uid="uid://dqymj0bxnixsi"]
 
 [ext_resource type="Script" uid="uid://07ew5v3khpsn" path="res://Autoloads/Resources/Plays/plays.gd" id="1_glg3w"]
 [ext_resource type="Script" uid="uid://bslfuaragw1g7" path="res://Autoloads/Resources/Trait/trait.gd" id="2_i5pwg"]
@@ -22,12 +22,12 @@ specie_name = "Mudslee"
 internal_name = "mudskipper"
 beastiepedia_id = 69
 bar_color = Color(0.59607846, 0.76862746, 0.14901961, 1)
-body_base_pow = 35
-spirit_base_pow = 65
-mind_base_pow = 73
-body_base_def = 80
-spirit_base_def = 108
-mind_base_def = 62
+body_base_pow = 40
+spirit_base_pow = 70
+mind_base_pow = 78
+body_base_def = 85
+spirit_base_def = 113
+mind_base_def = 67
 plays_string_array = Array[String](["cornershot", "freezeray", "pressure", "nerve strike", "floater", "refresh", "dig", "forward pass", "pipe", "clear field", "hunker", "patience", "build", "calming aura", "deep breath", "meditate", "exhaust", "shield", "smack", "trait dance", "mighty yell", "spitball", "heat wave", "shake off", "wink", "squeeze", "chill out"])
 traits_string_array = Array[String](["chill", "moist"])
 possible_plays = Array[ExtResource("1_glg3w")]([ExtResource("3_8mcj0"), ExtResource("4_cy0it"), ExtResource("5_ivy58"), ExtResource("6_txlgq"), ExtResource("7_aylaf"), ExtResource("23_8wigi"), ExtResource("24_67td3")])
@@ -35,6 +35,6 @@ possible_traits = Array[ExtResource("2_i5pwg")]([ExtResource("2_l0vcl"), ExtReso
 sprites = Dictionary[int, Texture2D]({
 6: ExtResource("31_3c5a4")
 })
-ball_anchor_position_receive = Vector2(18, -90)
-ball_anchor_position_ready = Vector2(60, -105)
+ball_anchor_position_receive = Vector2(38, -85)
+ball_anchor_position_ready = Vector2(60, -110)
 metadata/_custom_type_script = "uid://ehabj4qsgxpl"

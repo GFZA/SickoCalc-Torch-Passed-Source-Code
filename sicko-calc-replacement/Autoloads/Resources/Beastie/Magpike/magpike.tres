@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="Beastie" load_steps=22 format=3 uid="uid://cmttouct1miq6"]
+[gd_resource type="Resource" script_class="Beastie" load_steps=22 format=3 uid="uid://gvjsufc6qo7f"]
 
 [ext_resource type="Script" uid="uid://07ew5v3khpsn" path="res://Autoloads/Resources/Plays/plays.gd" id="1_txruf"]
 [ext_resource type="Script" uid="uid://bslfuaragw1g7" path="res://Autoloads/Resources/Trait/trait.gd" id="2_au3xo"]
@@ -18,7 +18,7 @@
 [ext_resource type="Resource" uid="uid://bscetg05fetwr" path="res://Autoloads/Resources/Plays/Attack/Body/true_strike.tres" id="27_buq2f"]
 [ext_resource type="Resource" uid="uid://366o6eeo447v" path="res://Autoloads/Resources/Plays/Attack/Mind/sweep.tres" id="28_iik8h"]
 [ext_resource type="Resource" uid="uid://bh7cvkyof83rj" path="res://Autoloads/Resources/Plays/Attack/Mind/practice_shot.tres" id="33_lpnb1"]
-[ext_resource type="Resource" uid="uid://48aoek5bqh4d" path="res://Autoloads/Resources/Plays/Attack/Body/kick.tres" id="33_wbwhu"]
+[ext_resource type="Resource" uid="uid://fm04qraev4mu" path="res://Autoloads/Resources/Plays/Attack/Body/kick.tres" id="33_wbwhu"]
 [ext_resource type="Resource" uid="uid://r786b3smup51" path="res://Autoloads/Resources/Trait/extrovert.tres" id="35_4h0qs"]
 [ext_resource type="Texture2D" uid="uid://dfe7fkelgluui" path="res://Autoloads/Resources/Beastie/Magpike/icon_magpike.png" id="37_2uxix"]
 
@@ -30,11 +30,12 @@ specie_name = "Magpike"
 internal_name = "magpie"
 beastiepedia_id = 82
 bar_color = Color(0.36983588, 0.4149312, 0.6083199, 1)
-body_base_pow = 90
-spirit_base_pow = 21
-mind_base_pow = 105
-spirit_base_def = 69
-mind_base_def = 99
+body_base_pow = 95
+spirit_base_pow = 26
+mind_base_pow = 110
+body_base_def = 55
+spirit_base_def = 74
+mind_base_def = 104
 plays_string_array = Array[String](["call out", "high five", "relaxed hit", "power sap", "cold calculation", "breaker", "spike", "heartbreaker", "tactical pass", "assess", "deep breath", "tough front", "quick breath", "pierce", "pressure", "shield", "lay trap", "trait dance", "steal", "net rush", "snipe", "echo strike", "chant", "tracker", "true strike", "sweep", "daring pass", "pipe", "rally", "lock target", "kick", "practice shot"])
 traits_string_array = Array[String](["trusting", "extrovert"])
 possible_plays = Array[ExtResource("1_txruf")]([ExtResource("5_5liry"), ExtResource("15_x23mr"), ExtResource("7_y2aby"), ExtResource("18_ghe8o"), ExtResource("9_mmhlt"), ExtResource("10_3j7of"), ExtResource("16_ts6xc"), ExtResource("17_f1rix"), ExtResource("12_ev0nw"), ExtResource("24_s36o3"), ExtResource("26_soulb"), ExtResource("27_buq2f"), ExtResource("28_iik8h"), ExtResource("33_wbwhu"), ExtResource("33_lpnb1")])

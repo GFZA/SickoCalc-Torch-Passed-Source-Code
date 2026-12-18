@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="Beastie" load_steps=20 format=3 uid="uid://dv4iqul7a8pmu"]
+[gd_resource type="Resource" script_class="Beastie" load_steps=20 format=3 uid="uid://c44bfiarc518s"]
 
 [ext_resource type="Script" uid="uid://07ew5v3khpsn" path="res://Autoloads/Resources/Plays/plays.gd" id="1_2qbuk"]
 [ext_resource type="Resource" uid="uid://coo6bswb735gm" path="res://Autoloads/Resources/Trait/goofy.tres" id="2_4ts6g"]
@@ -16,7 +16,7 @@
 [ext_resource type="Texture2D" uid="uid://dswc4ilapbv43" path="res://Autoloads/Resources/Beastie/Goofsder/icon_goofsder.png" id="18_jtl26"]
 [ext_resource type="Resource" uid="uid://gxducrjenbep" path="res://Autoloads/Resources/Plays/Attack/Mind/ricochet.tres" id="21_hpkvw"]
 [ext_resource type="Resource" uid="uid://dm68qilbvqk0i" path="res://Autoloads/Resources/Plays/Attack/Mind/twist.tres" id="22_lng17"]
-[ext_resource type="Resource" uid="uid://48aoek5bqh4d" path="res://Autoloads/Resources/Plays/Attack/Body/kick.tres" id="23_hp8o7"]
+[ext_resource type="Resource" uid="uid://fm04qraev4mu" path="res://Autoloads/Resources/Plays/Attack/Body/kick.tres" id="23_hp8o7"]
 [ext_resource type="Resource" uid="uid://t617h8jy81r2" path="res://Autoloads/Resources/Plays/Attack/Mind/trickspin.tres" id="24_m3s3v"]
 [ext_resource type="Resource" uid="uid://cpjhci5qg0bc1" path="res://Autoloads/Resources/Trait/plucky.tres" id="26_hv37a"]
 
@@ -28,12 +28,12 @@ specie_name = "Goofsder"
 internal_name = "clown"
 beastiepedia_id = 43
 bar_color = Color(1, 0.8666667, 0.011764706, 1)
-body_base_pow = 80
-spirit_base_pow = 30
-mind_base_pow = 95
-body_base_def = 55
-spirit_base_def = 100
-mind_base_def = 85
+body_base_pow = 85
+spirit_base_pow = 35
+mind_base_pow = 100
+body_base_def = 60
+spirit_base_def = 105
+mind_base_def = 90
 plays_string_array = Array[String](["bounce", "rainbow", "juggle", "reach shot", "relaxed hit", "sidewinder", "slice", "cornershot", "zigzag", "confident pass", "set", "cheer", "exhaust", "stinky", "muscle memory", "shield", "trait dance", "shake off", "ricochet", "twist", "kick", "whistle", "trickspin"])
 traits_string_array = Array[String](["goofy", "plucky"])
 possible_plays = Array[ExtResource("1_2qbuk")]([ExtResource("3_r4dv2"), ExtResource("4_hp8o7"), ExtResource("6_kh8g1"), ExtResource("16_3mqxf"), ExtResource("8_jcfob"), ExtResource("9_aekrl"), ExtResource("10_gfmye"), ExtResource("11_fytvh"), ExtResource("17_3mqxf"), ExtResource("21_hpkvw"), ExtResource("22_lng17"), ExtResource("23_hp8o7"), ExtResource("24_m3s3v")])

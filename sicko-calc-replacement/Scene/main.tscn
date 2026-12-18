@@ -44,6 +44,12 @@ current_boosts = Dictionary[int, int]({
 })
 is_nfe = true
 bar_color = Color(0.68235296, 0.92941177, 0.5764706, 1)
+body_base_pow = 50
+spirit_base_pow = 48
+mind_base_pow = 47
+body_base_def = 55
+spirit_base_def = 72
+mind_base_def = 60
 plays_string_array = Array[String](["careful shot", "boom", "lure shot", "breaker", "relaxed hit", "power sap", "dig", "pipe", "forward pass", "refresh", "shield", "exhaust", "clear field", "hunker", "tough front", "mark", "torch pass", "call out", "chill out", "heat up", "toppler", "demolish", "snipe"])
 traits_string_array = Array[String](["scavenger", "cleanup"])
 possible_plays = Array[ExtResource("6_wimqa")]([ExtResource("9_m37ut"), ExtResource("10_yoaul"), ExtResource("11_mepbf"), ExtResource("12_dvq1j"), ExtResource("13_50v0s"), ExtResource("14_mu7ye"), ExtResource("15_2oiod"), ExtResource("16_8bkap"), ExtResource("17_b0nqf")])
@@ -71,6 +77,12 @@ current_boosts = Dictionary[int, int]({
 })
 is_nfe = true
 bar_color = Color(0.68235296, 0.92941177, 0.5764706, 1)
+body_base_pow = 50
+spirit_base_pow = 48
+mind_base_pow = 47
+body_base_def = 55
+spirit_base_def = 72
+mind_base_def = 60
 plays_string_array = Array[String](["careful shot", "boom", "lure shot", "breaker", "relaxed hit", "power sap", "dig", "pipe", "forward pass", "refresh", "shield", "exhaust", "clear field", "hunker", "tough front", "mark", "torch pass", "call out", "chill out", "heat up", "toppler", "demolish", "snipe"])
 traits_string_array = Array[String](["scavenger", "cleanup"])
 possible_plays = Array[ExtResource("6_wimqa")]([ExtResource("9_m37ut"), ExtResource("10_yoaul"), ExtResource("11_mepbf"), ExtResource("12_dvq1j"), ExtResource("13_50v0s"), ExtResource("14_mu7ye"), ExtResource("15_2oiod"), ExtResource("16_8bkap"), ExtResource("17_b0nqf")])
@@ -202,7 +214,7 @@ size_flags_horizontal = 4
 theme = ExtResource("24_xw8bv")
 theme_override_colors/font_color = Color(1, 1, 1, 1)
 theme_override_fonts/font = ExtResource("3_nyb1q")
-text = "Patch : Milestone 7 (Deep Sea Update)"
+text = "Patch : Milestone 8 (Alps Update)"
 horizontal_alignment = 1
 
 [node name="CreditTwoLabel" type="Label" parent="Overlay"]

@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="Beastie" load_steps=19 format=3 uid="uid://cx66t7ebdwf3t"]
+[gd_resource type="Resource" script_class="Beastie" load_steps=19 format=3 uid="uid://bva6qxiks8xtw"]
 
 [ext_resource type="Script" uid="uid://07ew5v3khpsn" path="res://Autoloads/Resources/Plays/plays.gd" id="1_ibste"]
 [ext_resource type="Resource" uid="uid://00hv21i50yue" path="res://Autoloads/Resources/Trait/full_focus.tres" id="2_8esjp"]
@@ -28,12 +28,12 @@ internal_name = "bilby2"
 beastiepedia_id = 12
 is_nfe = true
 bar_color = Color(0.43529412, 0.6156863, 0.9372549, 1)
-body_base_pow = 43
-spirit_base_pow = 20
-mind_base_pow = 75
-body_base_def = 52
-spirit_base_def = 70
-mind_base_def = 95
+body_base_pow = 48
+spirit_base_pow = 25
+mind_base_pow = 80
+body_base_def = 57
+spirit_base_def = 75
+mind_base_def = 100
 plays_string_array = Array[String](["bump", "set", "dump", "tool", "roll shot", "tracker", "prepared attack", "mindfield", "quick set", "pipe", "tactical pass", "net rush", "forward pass", "demanding set", "shield", "refresh", "muscle memory", "lay trap", "build", "nice shot", "shake off", "meditate", "wall", "rumble", "high five", "excited pass", "clear field", "sweep", "zigzag", "practice shot", "dig"])
 traits_string_array = Array[String](["full focus", "captain"])
 possible_plays = Array[ExtResource("1_ibste")]([ExtResource("3_ot33y"), ExtResource("5_7gyoy"), ExtResource("6_28ywt"), ExtResource("7_in2jc"), ExtResource("8_ryd4t"), ExtResource("9_p47n7"), ExtResource("10_0mj14"), ExtResource("19_5w702"), ExtResource("22_n6ia1"), ExtResource("30_5ykk6"), ExtResource("31_885hu"), ExtResource("32_r0ui1")])

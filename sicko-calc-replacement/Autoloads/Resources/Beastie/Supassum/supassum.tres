@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="Beastie" load_steps=15 format=3 uid="uid://bfagsld16iyia"]
+[gd_resource type="Resource" script_class="Beastie" load_steps=15 format=3 uid="uid://bssxg85luftyn"]
 
 [ext_resource type="Script" uid="uid://07ew5v3khpsn" path="res://Autoloads/Resources/Plays/plays.gd" id="1_0ibxb"]
 [ext_resource type="Script" uid="uid://bslfuaragw1g7" path="res://Autoloads/Resources/Trait/trait.gd" id="2_0cluf"]
@@ -13,7 +13,7 @@
 [ext_resource type="Resource" uid="uid://bscetg05fetwr" path="res://Autoloads/Resources/Plays/Attack/Body/true_strike.tres" id="21_jjil0"]
 [ext_resource type="Resource" uid="uid://clbiv5d3ryvv" path="res://Autoloads/Resources/Plays/Attack/Body/thump.tres" id="22_84e6j"]
 [ext_resource type="Resource" uid="uid://c330d4p6h5uke" path="res://Autoloads/Resources/Plays/Attack/Body/dive.tres" id="24_bti1g"]
-[ext_resource type="Resource" uid="uid://c8xo4ymrin8am" path="res://Autoloads/Resources/Trait/flee.tres" id="27_q4lpy"]
+[ext_resource type="Resource" uid="uid://ovgmnbk6iar2" path="res://Autoloads/Resources/Trait/flee.tres" id="27_q4lpy"]
 
 [resource]
 script = ExtResource("3_qcklx")
@@ -24,12 +24,12 @@ internal_name = "possum2"
 beastiepedia_id = 18
 is_nfe = true
 bar_color = Color(0.65882355, 0.48235294, 0.39215687, 1)
-body_base_pow = 55
-spirit_base_pow = 25
-mind_base_pow = 32
-body_base_def = 85
-spirit_base_def = 40
-mind_base_def = 75
+body_base_pow = 60
+spirit_base_pow = 30
+mind_base_pow = 37
+body_base_def = 90
+spirit_base_def = 45
+mind_base_def = 80
 plays_string_array = Array[String](["bump", "breaker", "demolish", "dig", "vigor beam", "juggle", "flex", "shake off", "hawkeye", "forward pass", "cover", "lock target", "mark", "shield", "quick tag", "patience", "thunder", "true strike", "thump", "quick breath", "build", "dive", "set"])
 traits_string_array = Array[String](["scavenger", "flee"])
 possible_plays = Array[ExtResource("1_0ibxb")]([ExtResource("3_abisf"), ExtResource("4_ifxo8"), ExtResource("5_gkwr2"), ExtResource("7_5r41r"), ExtResource("20_tnk2x"), ExtResource("21_jjil0"), ExtResource("22_84e6j"), ExtResource("24_bti1g")])

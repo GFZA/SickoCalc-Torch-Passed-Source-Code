@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="Beastie" load_steps=22 format=3 uid="uid://s3d86a7f8j7l"]
+[gd_resource type="Resource" script_class="Beastie" load_steps=22 format=3 uid="uid://bjry3c0eq51tw"]
 
 [ext_resource type="Script" uid="uid://07ew5v3khpsn" path="res://Autoloads/Resources/Plays/plays.gd" id="1_gkqgm"]
 [ext_resource type="Resource" uid="uid://b4nampfarocyo" path="res://Autoloads/Resources/Trait/hardy.tres" id="2_5vbmt"]
@@ -18,8 +18,8 @@
 [ext_resource type="Resource" uid="uid://dorvedod5sekr" path="res://Autoloads/Resources/Plays/Attack/Spirit/contest.tres" id="13_4cvwu"]
 [ext_resource type="Texture2D" uid="uid://c0m6dv8kh4yxe" path="res://Autoloads/Resources/Beastie/Opposur/icon_opposur.png" id="20_6adcs"]
 [ext_resource type="Resource" uid="uid://bul5jwe1qisst" path="res://Autoloads/Resources/Plays/Attack/Body/vigor_beam.tres" id="30_2iw46"]
-[ext_resource type="Resource" uid="uid://qfxv11mpmmrd" path="res://Autoloads/Resources/Plays/Attack/Spirit/raw_fury.tres" id="31_mr5a5"]
-[ext_resource type="Resource" uid="uid://48aoek5bqh4d" path="res://Autoloads/Resources/Plays/Attack/Body/kick.tres" id="34_1jn2b"]
+[ext_resource type="Resource" uid="uid://beu1a5lfm5wds" path="res://Autoloads/Resources/Plays/Attack/Spirit/raw_fury.tres" id="31_mr5a5"]
+[ext_resource type="Resource" uid="uid://fm04qraev4mu" path="res://Autoloads/Resources/Plays/Attack/Body/kick.tres" id="34_1jn2b"]
 [ext_resource type="Resource" uid="uid://k12qvex4ah6h" path="res://Autoloads/Resources/Trait/competitive.tres" id="35_xjyul"]
 
 [resource]
@@ -30,12 +30,12 @@ specie_name = "Opposur"
 internal_name = "opossum"
 beastiepedia_id = 90
 bar_color = Color(0.89411765, 0.48235294, 0.2627451, 1)
-body_base_pow = 95
-spirit_base_pow = 90
-mind_base_pow = 25
-body_base_def = 90
-spirit_base_def = 75
-mind_base_def = 60
+body_base_pow = 100
+spirit_base_pow = 95
+mind_base_pow = 30
+body_base_def = 95
+spirit_base_def = 80
+mind_base_def = 65
 plays_string_array = Array[String](["basic hit", "zinger", "finisher", "muscle memory", "thump", "relentless", "comeback", "grit", "challenge", "counter", "contest", "net rush", "dig", "tough front", "jeer", "provoke", "steal", "stinky", "intimidate", "staredown", "mighty yell", "shield", "exhaust", "flex", "toppler", "pump up", "shake off", "vigor beam", "raw fury", "wall", "daring pass", "kick"])
 traits_string_array = Array[String](["hardy", "competitive"])
 possible_plays = Array[ExtResource("1_gkqgm")]([ExtResource("3_ttahv"), ExtResource("4_1jn2b"), ExtResource("5_17r8v"), ExtResource("6_bmy1o"), ExtResource("7_66qor"), ExtResource("8_0i4r6"), ExtResource("9_o8iij"), ExtResource("10_4rl4u"), ExtResource("11_k62tl"), ExtResource("12_bn2y3"), ExtResource("13_4cvwu"), ExtResource("5_ci1fx"), ExtResource("30_2iw46"), ExtResource("31_mr5a5"), ExtResource("34_1jn2b")])

@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="Beastie" load_steps=21 format=3 uid="uid://daqcindjfi6qg"]
+[gd_resource type="Resource" script_class="Beastie" load_steps=21 format=3 uid="uid://enbyc8gwmq0h"]
 
 [ext_resource type="Script" uid="uid://07ew5v3khpsn" path="res://Autoloads/Resources/Plays/plays.gd" id="1_cyme1"]
 [ext_resource type="Script" uid="uid://ehabj4qsgxpl" path="res://Autoloads/Resources/Beastie/beastie.gd" id="2_kpbug"]
@@ -16,7 +16,7 @@
 [ext_resource type="Resource" uid="uid://dingt6rkixc2p" path="res://Autoloads/Resources/Plays/Attack/Mind/spitball.tres" id="29_rkuin"]
 [ext_resource type="Resource" uid="uid://dookpnoe5jjdo" path="res://Autoloads/Resources/Plays/Attack/Mind/rattle.tres" id="31_hdd7f"]
 [ext_resource type="Resource" uid="uid://dbd6qo66gc80b" path="res://Autoloads/Resources/Plays/Attack/Mind/stinger.tres" id="32_8b7j4"]
-[ext_resource type="Resource" uid="uid://48aoek5bqh4d" path="res://Autoloads/Resources/Plays/Attack/Body/kick.tres" id="32_c65nd"]
+[ext_resource type="Resource" uid="uid://fm04qraev4mu" path="res://Autoloads/Resources/Plays/Attack/Body/kick.tres" id="32_c65nd"]
 [ext_resource type="Resource" uid="uid://djeo8o0og5w1c" path="res://Autoloads/Resources/Plays/Attack/Mind/tool.tres" id="33_5inum"]
 [ext_resource type="Resource" uid="uid://h5n3q5v6eocq" path="res://Autoloads/Resources/Trait/crowing.tres" id="36_x4gi5"]
 [ext_resource type="Texture2D" uid="uid://cb0c0hp2m8ox7" path="res://Autoloads/Resources/Beastie/Garood/icon_garood.png" id="38_eta3o"]
@@ -29,12 +29,12 @@ specie_name = "Garood"
 internal_name = "kangaroo"
 beastiepedia_id = 25
 bar_color = Color(0.9529412, 0.9019608, 0.77254903, 1)
-body_base_pow = 88
-spirit_base_pow = 20
-mind_base_pow = 102
-body_base_def = 80
-spirit_base_def = 40
-mind_base_def = 90
+body_base_pow = 93
+spirit_base_pow = 25
+mind_base_pow = 107
+body_base_def = 85
+spirit_base_def = 45
+mind_base_def = 95
 plays_string_array = Array[String](["kneebender", "zinger", "prepared attack", "sneak attack", "lure shot", "roll shot", "pressure", "heartbreaker", "juggle", "forward pass", "exhaust", "stinky", "upsetting comment", "shield", "lay trap", "feint", "nettle", "deep breath", "provoke", "hunker", "whistle", "jeer", "intimidate", "frazzle", "nice shot", "spitball", "chill out", "rattle", "stinger", "kick", "tool"])
 traits_string_array = Array[String](["mischief", "crowing"])
 possible_plays = Array[ExtResource("1_cyme1")]([ExtResource("4_bf1pl"), ExtResource("5_hlqot"), ExtResource("6_pf102"), ExtResource("7_pvyco"), ExtResource("6_1e53r"), ExtResource("9_lkhgp"), ExtResource("10_8mnp6"), ExtResource("11_056n3"), ExtResource("28_re4o5"), ExtResource("29_rkuin"), ExtResource("31_hdd7f"), ExtResource("32_8b7j4"), ExtResource("32_c65nd"), ExtResource("33_5inum")])

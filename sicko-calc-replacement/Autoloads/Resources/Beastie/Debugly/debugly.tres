@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="Beastie" load_steps=16 format=3 uid="uid://5vrupibp862u"]
+[gd_resource type="Resource" script_class="Beastie" load_steps=16 format=3 uid="uid://cs8j2iyq687c0"]
 
 [ext_resource type="Script" uid="uid://07ew5v3khpsn" path="res://Autoloads/Resources/Plays/plays.gd" id="1_a7qem"]
 [ext_resource type="Resource" uid="uid://cqqqwhvet3aki" path="res://Autoloads/Resources/Trait/study.tres" id="2_m22yn"]
@@ -24,11 +24,12 @@ specie_name = "Debugly"
 internal_name = "nerd"
 beastiepedia_id = 84
 bar_color = Color(0.20784314, 0.6156863, 0.87058824, 1)
-spirit_base_pow = 20
-mind_base_pow = 110
-body_base_def = 79
-spirit_base_def = 65
-mind_base_def = 99
+body_base_pow = 50
+spirit_base_pow = 25
+mind_base_pow = 115
+body_base_def = 84
+spirit_base_def = 70
+mind_base_def = 104
 plays_string_array = Array[String](["practice shot", "tracker", "floater", "cold calculation", "prepared attack", "rainbow", "energized", "cover", "tactical pass", "call out", "meditate", "exhaust", "overthink", "mark", "lay trap", "hawkeye", "shield", "mind read", "telekinesis", "assess", "dispel", "stinger", "mindfield", "tool"])
 traits_string_array = Array[String](["study"])
 possible_plays = Array[ExtResource("1_a7qem")]([ExtResource("3_vvey4"), ExtResource("4_yqkmg"), ExtResource("5_rmsuf"), ExtResource("6_pnofk"), ExtResource("7_0ogja"), ExtResource("8_0t8vq"), ExtResource("9_j23nq"), ExtResource("24_0mwia"), ExtResource("25_drarx"), ExtResource("26_gnnjx")])

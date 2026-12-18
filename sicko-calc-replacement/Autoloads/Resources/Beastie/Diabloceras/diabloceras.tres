@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="Beastie" load_steps=22 format=3 uid="uid://bbyjpdibj3fqw"]
+[gd_resource type="Resource" script_class="Beastie" load_steps=22 format=3 uid="uid://c8micylmu6pnx"]
 
 [ext_resource type="Script" uid="uid://07ew5v3khpsn" path="res://Autoloads/Resources/Plays/plays.gd" id="1_7vuc1"]
 [ext_resource type="Resource" uid="uid://b3e16rckb5hn7" path="res://Autoloads/Resources/Trait/overwrite.tres" id="2_7fdah"]
@@ -13,7 +13,7 @@
 [ext_resource type="Resource" uid="uid://bxkqqg076x8wt" path="res://Autoloads/Resources/Plays/Attack/Body/hyperspike.tres" id="10_wa38k"]
 [ext_resource type="Resource" uid="uid://6f6c3ccy6jht" path="res://Autoloads/Resources/Plays/Attack/Mind/perfect_shot.tres" id="11_k5wqc"]
 [ext_resource type="Resource" uid="uid://bvconqtxqmogy" path="res://Autoloads/Resources/Plays/Attack/Body/energized.tres" id="21_ctvac"]
-[ext_resource type="Resource" uid="uid://dm7kvoffputoc" path="res://Autoloads/Resources/Plays/Attack/Body/overpower.tres" id="22_a4e10"]
+[ext_resource type="Resource" uid="uid://bxnnscsfrl564" path="res://Autoloads/Resources/Plays/Attack/Body/overpower.tres" id="22_a4e10"]
 [ext_resource type="Texture2D" uid="uid://dgw7fyeacdjcg" path="res://Autoloads/Resources/Beastie/Diabloceras/icon_diabloceras.png" id="22_qk1cp"]
 [ext_resource type="Resource" uid="uid://gnwaw4wjofmu" path="res://Autoloads/Resources/Plays/Attack/Body/kneebender.tres" id="24_p1frc"]
 [ext_resource type="Resource" uid="uid://tnf87fyswfah" path="res://Autoloads/Resources/Plays/Attack/Spirit/steamer.tres" id="25_dfl7h"]
@@ -30,12 +30,12 @@ specie_name = "Diabloceras"
 internal_name = "rainbowmon"
 beastiepedia_id = 104
 bar_color = Color(0.24313726, 1, 0.54509807, 1)
-body_base_pow = 66
-spirit_base_pow = 66
-mind_base_pow = 66
-body_base_def = 108
-spirit_base_def = 83
-mind_base_def = 68
+body_base_pow = 71
+spirit_base_pow = 71
+mind_base_pow = 71
+body_base_def = 113
+spirit_base_def = 88
+mind_base_def = 73
 plays_string_array = Array[String](["pepshot", "rainbow", "shield", "contest", "spitball", "jammer", "prepared attack", "hyperspike", "perfect shot", "excited pass", "forward pass", "hawkeye", "goo-goo eyes", "cyclone", "mark", "exhaust", "call out", "overthink", "energized", "overpower", "distraction", "kneebender", "steamer", "rally", "dramatic exit", "thriller", "trait dance", "juggle", "heart harden", "cook", "gloom", "passion strike", "challenge", "pump up", "mimic", "reign"])
 traits_string_array = Array[String](["overwrite"])
 possible_plays = Array[ExtResource("1_7vuc1")]([ExtResource("3_hejqy"), ExtResource("4_aogw2"), ExtResource("6_yle7y"), ExtResource("7_g1aol"), ExtResource("8_idgjv"), ExtResource("9_qk0wt"), ExtResource("10_wa38k"), ExtResource("11_k5wqc"), ExtResource("21_ctvac"), ExtResource("22_a4e10"), ExtResource("24_p1frc"), ExtResource("25_dfl7h"), ExtResource("28_ake0p"), ExtResource("32_0y0wo"), ExtResource("34_thxga"), ExtResource("35_w5i02")])

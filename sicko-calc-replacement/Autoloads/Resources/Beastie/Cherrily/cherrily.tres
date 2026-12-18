@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="Beastie" load_steps=13 format=3 uid="uid://dhpg8ndkhfkco"]
+[gd_resource type="Resource" script_class="Beastie" load_steps=13 format=3 uid="uid://7de31mhdavkr"]
 
 [ext_resource type="Script" uid="uid://07ew5v3khpsn" path="res://Autoloads/Resources/Plays/plays.gd" id="1_knhx4"]
 [ext_resource type="Resource" uid="uid://i5ysftg38v45" path="res://Autoloads/Resources/Trait/cheerleader.tres" id="2_fob6b"]
@@ -21,12 +21,12 @@ specie_name = "Cherrily"
 internal_name = "cheerleader"
 beastiepedia_id = 36
 bar_color = Color(0.98039216, 0.60784316, 0.6313726, 1)
-body_base_pow = 65
-spirit_base_pow = 55
-mind_base_pow = 40
-body_base_def = 75
-spirit_base_def = 88
-mind_base_def = 57
+body_base_pow = 70
+spirit_base_pow = 60
+mind_base_pow = 45
+body_base_def = 80
+spirit_base_def = 93
+mind_base_def = 62
 plays_string_array = Array[String](["introduce", "updraft", "cheer", "reach shot", "thunder", "relaxed hit", "kneebender", "set", "whistle", "whoosh", "pump up", "chant", "high five", "juggle", "vigor beam", "rally", "drum", "shield", "dispel", "excited pass", "swarm", "basic hit"])
 traits_string_array = Array[String](["cheerleader"])
 possible_plays = Array[ExtResource("1_knhx4")]([ExtResource("6_44gg3"), ExtResource("7_csys5"), ExtResource("15_yq3ji"), ExtResource("9_58ols"), ExtResource("17_yq3ji"), ExtResource("23_8qu55"), ExtResource("24_j08v7")])

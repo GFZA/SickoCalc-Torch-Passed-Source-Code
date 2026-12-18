@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="Beastie" load_steps=15 format=3 uid="uid://cfrg6puihvybk"]
+[gd_resource type="Resource" script_class="Beastie" load_steps=15 format=3 uid="uid://mqi5sewlmgwe"]
 
 [ext_resource type="Script" uid="uid://07ew5v3khpsn" path="res://Autoloads/Resources/Plays/plays.gd" id="1_aavhy"]
 [ext_resource type="Script" uid="uid://bslfuaragw1g7" path="res://Autoloads/Resources/Trait/trait.gd" id="2_5x0qa"]
@@ -23,12 +23,12 @@ specie_name = "Xiphosaur"
 internal_name = "horseshoe"
 beastiepedia_id = 72
 bar_color = Color(0.7137255, 0.3647059, 0.23137255, 1)
-body_base_pow = 20
-spirit_base_pow = 55
-mind_base_pow = 29
-body_base_def = 123
-spirit_base_def = 85
-mind_base_def = 107
+body_base_pow = 25
+spirit_base_pow = 60
+mind_base_pow = 34
+body_base_def = 128
+spirit_base_def = 90
+mind_base_def = 112
 plays_string_array = Array[String](["beginner effort", "steamer", "careful shot", "toppler", "comeback", "desperate force", "grit", "counter", "dig", "forward pass", "pipe", "exhaust", "tough front", "hunker", "nettle", "lay trap", "drum", "body ready", "torch pass", "shield", "cook", "shake off"])
 traits_string_array = Array[String](["armored"])
 possible_plays = Array[ExtResource("1_aavhy")]([ExtResource("3_5sg5e"), ExtResource("4_sf1s4"), ExtResource("9_x7rrh"), ExtResource("6_oy6fx"), ExtResource("7_oy6fx"), ExtResource("8_5u06q"), ExtResource("9_w60fm"), ExtResource("10_x7rrh"), ExtResource("23_mjp41")])

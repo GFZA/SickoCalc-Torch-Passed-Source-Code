@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="Beastie" load_steps=22 format=3 uid="uid://bklnlnqdfp42n"]
+[gd_resource type="Resource" script_class="Beastie" load_steps=22 format=3 uid="uid://bnmjfh4tbc2em"]
 
 [ext_resource type="Script" uid="uid://07ew5v3khpsn" path="res://Autoloads/Resources/Plays/plays.gd" id="1_ss2by"]
 [ext_resource type="Script" uid="uid://bslfuaragw1g7" path="res://Autoloads/Resources/Trait/trait.gd" id="2_4r0q5"]
@@ -19,7 +19,7 @@
 [ext_resource type="Resource" uid="uid://bscetg05fetwr" path="res://Autoloads/Resources/Plays/Attack/Body/true_strike.tres" id="27_gqej8"]
 [ext_resource type="Resource" uid="uid://366o6eeo447v" path="res://Autoloads/Resources/Plays/Attack/Mind/sweep.tres" id="28_2t6wt"]
 [ext_resource type="Resource" uid="uid://bh7cvkyof83rj" path="res://Autoloads/Resources/Plays/Attack/Mind/practice_shot.tres" id="33_op17a"]
-[ext_resource type="Resource" uid="uid://48aoek5bqh4d" path="res://Autoloads/Resources/Plays/Attack/Body/kick.tres" id="33_wnn0c"]
+[ext_resource type="Resource" uid="uid://fm04qraev4mu" path="res://Autoloads/Resources/Plays/Attack/Body/kick.tres" id="33_wnn0c"]
 [ext_resource type="Resource" uid="uid://r786b3smup51" path="res://Autoloads/Resources/Trait/extrovert.tres" id="35_bpo47"]
 
 [resource]
@@ -31,12 +31,12 @@ internal_name = "magpie1"
 beastiepedia_id = 81
 is_nfe = true
 bar_color = Color(0.4117647, 0.3647059, 0.6509804, 1)
-body_base_pow = 70
-spirit_base_pow = 20
-mind_base_pow = 74
-body_base_def = 29
-spirit_base_def = 48
-mind_base_def = 67
+body_base_pow = 75
+spirit_base_pow = 25
+mind_base_pow = 79
+body_base_def = 34
+spirit_base_def = 53
+mind_base_def = 72
 plays_string_array = Array[String](["call out", "high five", "relaxed hit", "power sap", "cold calculation", "breaker", "spike", "heartbreaker", "tactical pass", "assess", "deep breath", "tough front", "quick breath", "pierce", "pressure", "shield", "lay trap", "trait dance", "steal", "net rush", "snipe", "echo strike", "chant", "tracker", "true strike", "sweep", "daring pass", "pipe", "rally", "lock target", "kick", "practice shot"])
 traits_string_array = Array[String](["trusting", "extrovert"])
 possible_plays = Array[ExtResource("1_ss2by")]([ExtResource("5_jip5x"), ExtResource("6_8v3at"), ExtResource("7_xgikr"), ExtResource("8_i7lh4"), ExtResource("9_twn0i"), ExtResource("10_loaqo"), ExtResource("16_g1r3t"), ExtResource("17_6l377"), ExtResource("23_nfy35"), ExtResource("24_3ya14"), ExtResource("26_kr7ko"), ExtResource("27_gqej8"), ExtResource("28_2t6wt"), ExtResource("33_wnn0c"), ExtResource("33_op17a")])

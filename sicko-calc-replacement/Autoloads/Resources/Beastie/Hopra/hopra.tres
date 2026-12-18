@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="Beastie" load_steps=16 format=3 uid="uid://uvx4k3i0q3d2"]
+[gd_resource type="Resource" script_class="Beastie" load_steps=16 format=3 uid="uid://xjfy6hsp26h5"]
 
 [ext_resource type="Script" uid="uid://07ew5v3khpsn" path="res://Autoloads/Resources/Plays/plays.gd" id="1_5u6mg"]
 [ext_resource type="Script" uid="uid://bslfuaragw1g7" path="res://Autoloads/Resources/Trait/trait.gd" id="2_crcu8"]
@@ -14,7 +14,7 @@
 [ext_resource type="Resource" uid="uid://b153wak5pgbil" path="res://Autoloads/Resources/Plays/Attack/Body/stomp.tres" id="22_lr314"]
 [ext_resource type="Resource" uid="uid://do2ea4s61g6cl" path="res://Autoloads/Resources/Plays/Attack/Spirit/thriller.tres" id="24_jswyg"]
 [ext_resource type="Resource" uid="uid://c7gaka07n1twm" path="res://Autoloads/Resources/Plays/Attack/Spirit/rousing_strike.tres" id="25_urxnr"]
-[ext_resource type="Resource" uid="uid://dr32u1jygangk" path="res://Autoloads/Resources/Trait/rumpus.tres" id="28_mii4b"]
+[ext_resource type="Resource" uid="uid://dohtsqlvniqjq" path="res://Autoloads/Resources/Trait/rumpus.tres" id="28_mii4b"]
 
 [resource]
 script = ExtResource("3_i8e3u")
@@ -24,11 +24,12 @@ specie_name = "Hopra"
 internal_name = "frog"
 beastiepedia_id = 10
 bar_color = Color(0.90588236, 0.18039216, 0.33333334, 1)
-body_base_pow = 64
-spirit_base_pow = 100
-mind_base_pow = 26
-body_base_def = 85
-spirit_base_def = 110
+body_base_pow = 69
+spirit_base_pow = 105
+mind_base_pow = 31
+body_base_def = 90
+spirit_base_def = 115
+mind_base_def = 60
 plays_string_array = Array[String](["pepshot", "bring the heat", "supercommit", "jammer", "mighty yell", "net rush", "cover", "forward pass", "battle cry", "whistle", "chant", "cheer", "drum", "shield", "dramatic exit", "introduce", "trait dance", "soliloquy", "energized", "stomp", "relaxed hit", "thriller", "rousing strike", "hum"])
 traits_string_array = Array[String](["high spirits", "rumpus"])
 possible_plays = Array[ExtResource("1_5u6mg")]([ExtResource("3_6y1uc"), ExtResource("4_yppus"), ExtResource("5_f2hg7"), ExtResource("6_a23g4"), ExtResource("21_ip0cs"), ExtResource("22_lr314"), ExtResource("15_rdxag"), ExtResource("24_jswyg"), ExtResource("25_urxnr")])

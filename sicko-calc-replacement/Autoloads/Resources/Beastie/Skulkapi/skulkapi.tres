@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="Beastie" load_steps=20 format=3 uid="uid://cc7qncaq8t4eo"]
+[gd_resource type="Resource" script_class="Beastie" load_steps=20 format=3 uid="uid://dvl3fh6qvkfi6"]
 
 [ext_resource type="Script" uid="uid://07ew5v3khpsn" path="res://Autoloads/Resources/Plays/plays.gd" id="1_pva2w"]
 [ext_resource type="Resource" uid="uid://bgw24my40dsfo" path="res://Autoloads/Resources/Trait/stealthy.tres" id="2_7046n"]
@@ -28,11 +28,12 @@ specie_name = "Skulkapi"
 internal_name = "okapi"
 beastiepedia_id = 50
 bar_color = Color(0.8666667, 0.09019608, 0.8392157, 1)
-body_base_pow = 26
-spirit_base_pow = 78
-mind_base_pow = 86
-spirit_base_def = 89
-mind_base_def = 104
+body_base_pow = 31
+spirit_base_pow = 83
+mind_base_pow = 91
+body_base_def = 55
+spirit_base_def = 94
+mind_base_def = 109
 plays_string_array = Array[String](["practice shot", "twist", "pressure", "zigzag", "lure shot", "ego blast", "sneak attack", "soulcrusher", "relentless", "toppler", "jammer", "cut shot", "net rush", "cover", "forward pass", "excited pass", "feint", "teleport", "meditate", "mark", "mind read", "fall back", "staredown", "intimidate", "exhaust", "shield", "flight", "whoosh", "thrash", "goo-goo eyes", "wink", "reign"])
 traits_string_array = Array[String](["stealthy"])
 possible_plays = Array[ExtResource("1_pva2w")]([ExtResource("3_mhno4"), ExtResource("4_kc7mx"), ExtResource("5_brjfu"), ExtResource("6_4a86h"), ExtResource("19_i6d4d"), ExtResource("8_fvmdd"), ExtResource("9_syr2v"), ExtResource("10_7vju4"), ExtResource("11_m88ve"), ExtResource("17_7gamc"), ExtResource("13_4nkes"), ExtResource("14_qqnkq"), ExtResource("29_m8ah2"), ExtResource("31_bfi3e")])

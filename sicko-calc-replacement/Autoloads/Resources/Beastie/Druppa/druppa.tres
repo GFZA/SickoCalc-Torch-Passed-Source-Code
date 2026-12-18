@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="Beastie" load_steps=19 format=3 uid="uid://k2ww4rb6gj3h"]
+[gd_resource type="Resource" script_class="Beastie" load_steps=19 format=3 uid="uid://cpxc3b6u13rtl"]
 
 [ext_resource type="Script" uid="uid://07ew5v3khpsn" path="res://Autoloads/Resources/Plays/plays.gd" id="1_2gsfb"]
 [ext_resource type="Resource" uid="uid://cttwmg6bjdiwo" path="res://Autoloads/Resources/Trait/foggy.tres" id="2_2qr6f"]
@@ -28,11 +28,12 @@ internal_name = "kettle1"
 beastiepedia_id = 94
 is_nfe = true
 bar_color = Color(0.8666667, 0.49019608, 0.38039216, 1)
-body_base_pow = 35
-spirit_base_pow = 65
-mind_base_pow = 55
-body_base_def = 60
-spirit_base_def = 75
+body_base_pow = 40
+spirit_base_pow = 70
+mind_base_pow = 60
+body_base_def = 65
+spirit_base_def = 80
+mind_base_def = 60
 plays_string_array = Array[String](["heat up", "steamer", "relentless", "bring the heat", "eruption", "explosive spirit", "challenge", "floater", "pressure", "excited pass", "pipe", "updraft", "blaze", "whistle", "hunker", "tough front", "exhaust", "patience", "intimidate", "shield", "clear field", "spitball", "dreadful mist", "heat wave", "cook", "hum", "burnout", "reign"])
 traits_string_array = Array[String](["foggy", "sauna"])
 possible_plays = Array[ExtResource("1_2gsfb")]([ExtResource("4_png1u"), ExtResource("5_flsuw"), ExtResource("6_fio7e"), ExtResource("7_o2bkh"), ExtResource("8_a4rx5"), ExtResource("9_7vf3s"), ExtResource("10_cuiji"), ExtResource("11_r240e"), ExtResource("24_ix5dg"), ExtResource("26_3cpt3"), ExtResource("27_8oqn2"), ExtResource("29_png1u")])

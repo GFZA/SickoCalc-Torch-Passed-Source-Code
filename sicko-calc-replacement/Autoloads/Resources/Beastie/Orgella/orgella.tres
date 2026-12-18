@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="Beastie" load_steps=16 format=3 uid="uid://d2b151v58r1y7"]
+[gd_resource type="Resource" script_class="Beastie" load_steps=16 format=3 uid="uid://bwnp520e0mqls"]
 
 [ext_resource type="Script" uid="uid://07ew5v3khpsn" path="res://Autoloads/Resources/Plays/plays.gd" id="1_ijef1"]
 [ext_resource type="Script" uid="uid://bslfuaragw1g7" path="res://Autoloads/Resources/Trait/trait.gd" id="2_hdk44"]
@@ -9,7 +9,7 @@
 [ext_resource type="Resource" uid="uid://dfq6t4eiyi64b" path="res://Autoloads/Resources/Plays/Attack/Spirit/grit.tres" id="5_hismk"]
 [ext_resource type="Resource" uid="uid://cpdvsedakhf2s" path="res://Autoloads/Resources/Plays/Attack/Spirit/cut_shot.tres" id="6_vmxmi"]
 [ext_resource type="Resource" uid="uid://m72wab08pnvy" path="res://Autoloads/Resources/Plays/Attack/Spirit/turnabout.tres" id="7_vanyd"]
-[ext_resource type="Resource" uid="uid://qfxv11mpmmrd" path="res://Autoloads/Resources/Plays/Attack/Spirit/raw_fury.tres" id="8_8ifis"]
+[ext_resource type="Resource" uid="uid://beu1a5lfm5wds" path="res://Autoloads/Resources/Plays/Attack/Spirit/raw_fury.tres" id="8_8ifis"]
 [ext_resource type="Resource" uid="uid://kgmhp21oxv4j" path="res://Autoloads/Resources/Plays/Attack/Spirit/relentless.tres" id="10_j1f17"]
 [ext_resource type="Texture2D" uid="uid://c3coheb4jjuu1" path="res://Autoloads/Resources/Beastie/Orgella/icon_orgella.png" id="15_3yjis"]
 [ext_resource type="Resource" uid="uid://bw6o2bqu5uma7" path="res://Autoloads/Resources/Plays/Attack/Spirit/jammer.tres" id="23_0a8kx"]
@@ -24,12 +24,12 @@ specie_name = "Orgella"
 internal_name = "jellyfish"
 beastiepedia_id = 64
 bar_color = Color(0.89411765, 0.17254902, 0.32156864, 1)
-body_base_pow = 16
-spirit_base_pow = 81
-mind_base_pow = 49
-body_base_def = 90
-spirit_base_def = 101
-mind_base_def = 79
+body_base_pow = 21
+spirit_base_pow = 86
+mind_base_pow = 54
+body_base_def = 95
+spirit_base_def = 106
+mind_base_def = 84
 plays_string_array = Array[String](["beginner effort", "careful shot", "grit", "cut shot", "turnabout", "raw fury", "net rush", "relentless", "cover", "refresh", "excited pass", "hunker", "dispel", "blaze", "lay trap", "shake off", "patience", "nettle", "sting", "shield", "jammer", "teleport", "gloom", "swarm", "passion strike", "hum"])
 traits_string_array = Array[String](["superorganism"])
 possible_plays = Array[ExtResource("1_ijef1")]([ExtResource("3_jevp1"), ExtResource("3_wjx85"), ExtResource("5_hismk"), ExtResource("6_vmxmi"), ExtResource("7_vanyd"), ExtResource("8_8ifis"), ExtResource("10_j1f17"), ExtResource("23_0a8kx"), ExtResource("26_t3yoc"), ExtResource("27_l0s4r")])

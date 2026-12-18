@@ -10,7 +10,7 @@ extends Resource
 @export var always_activate : bool = false
 @export var condition_name : String = ""
 @export_range(0.75, 2.0, 0.05) var damage_dealt_mult : float = 1.0
-@export_range(1.0, 1.5, 0.1) var def_mult : float = 1.0
+@export_range(1.0, 1.5) var def_mult : float = 1.0
 @export_group("Starter Special")
 @export var is_starter_trait : bool = false
 @export var starter_trait_type : Global.ColorType = Global.ColorType.BODY

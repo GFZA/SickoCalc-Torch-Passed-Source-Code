@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="Beastie" load_steps=17 format=3 uid="uid://br66eu8sv2lk8"]
+[gd_resource type="Resource" script_class="Beastie" load_steps=17 format=3 uid="uid://yh4ck6rnowym"]
 
 [ext_resource type="Script" uid="uid://07ew5v3khpsn" path="res://Autoloads/Resources/Plays/plays.gd" id="1_kbt7v"]
 [ext_resource type="Script" uid="uid://bslfuaragw1g7" path="res://Autoloads/Resources/Trait/trait.gd" id="2_6tamj"]
@@ -25,12 +25,12 @@ specie_name = "Bindiva"
 internal_name = "ibis"
 beastiepedia_id = 88
 bar_color = Color(0.5921569, 0.5058824, 0.87058824, 1)
-body_base_pow = 71
-spirit_base_pow = 39
-mind_base_pow = 100
-body_base_def = 71
-spirit_base_def = 38
-mind_base_def = 88
+body_base_pow = 76
+spirit_base_pow = 44
+mind_base_pow = 105
+body_base_def = 76
+spirit_base_def = 43
+mind_base_def = 93
 plays_string_array = Array[String](["practice shot", "pierce", "lure shot", "sneak attack", "heartbreaker", "roll shot", "dump", "tool", "high slam", "dig", "steal", "quick set", "exhaust", "provoke", "jeer", "hawkeye", "shield", "intimidate", "dramatic exit", "distraction", "echo strike", "clear field", "wink", "catwalk"])
 traits_string_array = Array[String](["thief", "majesty"])
 possible_plays = Array[ExtResource("1_kbt7v")]([ExtResource("3_1qfpu"), ExtResource("4_ju5xg"), ExtResource("18_6un3h"), ExtResource("6_yfhwi"), ExtResource("7_s0lmw"), ExtResource("8_0isfj"), ExtResource("9_hxpma"), ExtResource("10_gxd8r"), ExtResource("11_jlc0c"), ExtResource("23_5ii4r")])

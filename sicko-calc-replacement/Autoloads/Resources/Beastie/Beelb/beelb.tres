@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="Beastie" load_steps=14 format=3 uid="uid://b0wja5g14pvhv"]
+[gd_resource type="Resource" script_class="Beastie" load_steps=14 format=3 uid="uid://js3y6r3hhs85"]
 
 [ext_resource type="Script" uid="uid://07ew5v3khpsn" path="res://Autoloads/Resources/Plays/plays.gd" id="1_ioeqj"]
 [ext_resource type="Resource" uid="uid://dc45gmv3q1bg7" path="res://Autoloads/Resources/Trait/charge.tres" id="2_8ney0"]
@@ -6,7 +6,7 @@
 [ext_resource type="Resource" uid="uid://bvconqtxqmogy" path="res://Autoloads/Resources/Plays/Attack/Body/energized.tres" id="4_8ney0"]
 [ext_resource type="Resource" uid="uid://lep6vctbtbfi" path="res://Autoloads/Resources/Plays/Attack/Body/zinger.tres" id="5_xgnbv"]
 [ext_resource type="Resource" uid="uid://dokb5fgdehhvy" path="res://Autoloads/Resources/Plays/Attack/Body/thunder.tres" id="8_3kfxm"]
-[ext_resource type="Resource" uid="uid://dm7kvoffputoc" path="res://Autoloads/Resources/Plays/Attack/Body/overpower.tres" id="9_ffvtv"]
+[ext_resource type="Resource" uid="uid://bxnnscsfrl564" path="res://Autoloads/Resources/Plays/Attack/Body/overpower.tres" id="9_ffvtv"]
 [ext_resource type="Resource" uid="uid://bul5jwe1qisst" path="res://Autoloads/Resources/Plays/Attack/Body/vigor_beam.tres" id="10_ca443"]
 [ext_resource type="Resource" uid="uid://bjcli6tikgdm3" path="res://Autoloads/Resources/Plays/Attack/Body/power_sap.tres" id="10_gg4kb"]
 [ext_resource type="Resource" uid="uid://chimd5aoryek2" path="res://Autoloads/Resources/Plays/Attack/Body/relaxed_hit.tres" id="17_n6brn"]
@@ -22,12 +22,12 @@ specie_name = "Beelb"
 internal_name = "snake"
 beastiepedia_id = 85
 bar_color = Color(0.7411765, 0.827451, 0.5686275, 1)
-body_base_pow = 91
-spirit_base_pow = 29
-mind_base_pow = 33
-body_base_def = 80
-spirit_base_def = 104
-mind_base_def = 92
+body_base_pow = 96
+spirit_base_pow = 34
+mind_base_pow = 38
+body_base_def = 85
+spirit_base_def = 109
+mind_base_def = 97
 plays_string_array = Array[String](["basic hit", "energized", "zinger", "relaxed hit", "power sap", "thunder", "overpower", "vigor beam", "refresh", "net rush", "deep breath", "hunker", "exhaust", "tough front", "goo-goo eyes", "quick breath", "fall back", "shield", "frazzle", "high five", "shake off", "body ready"])
 traits_string_array = Array[String](["charge"])
 possible_plays = Array[ExtResource("1_ioeqj")]([ExtResource("3_ioeqj"), ExtResource("4_8ney0"), ExtResource("5_xgnbv"), ExtResource("17_n6brn"), ExtResource("10_gg4kb"), ExtResource("8_3kfxm"), ExtResource("9_ffvtv"), ExtResource("10_ca443")])

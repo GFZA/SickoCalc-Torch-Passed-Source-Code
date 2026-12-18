@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="Beastie" load_steps=16 format=3 uid="uid://cawdr61poq63m"]
+[gd_resource type="Resource" script_class="Beastie" load_steps=16 format=3 uid="uid://c4ey6a47wn4yi"]
 
 [ext_resource type="Script" uid="uid://07ew5v3khpsn" path="res://Autoloads/Resources/Plays/plays.gd" id="1_5701n"]
 [ext_resource type="Script" uid="uid://bslfuaragw1g7" path="res://Autoloads/Resources/Trait/trait.gd" id="2_7c8yp"]
@@ -24,12 +24,12 @@ specie_name = "Deluja"
 internal_name = "beluga"
 beastiepedia_id = 99
 bar_color = Color(0.827451, 0.9098039, 1, 1)
-body_base_pow = 89
-spirit_base_pow = 59
-mind_base_pow = 29
-body_base_def = 111
-spirit_base_def = 63
-mind_base_def = 99
+body_base_pow = 94
+spirit_base_pow = 64
+mind_base_pow = 34
+body_base_def = 116
+spirit_base_def = 68
+mind_base_def = 104
 plays_string_array = Array[String](["energized", "zinger", "relaxed hit", "nice shot", "high slam", "thunder", "hyperspike", "refresh", "updraft", "calming aura", "whoosh", "chill out", "clear field", "patience", "hawkeye", "cyclone", "staredown", "heat up", "exhaust", "shield", "shake off", "boom", "demolish", "wall", "true strike"])
 traits_string_array = Array[String](["in the clouds"])
 possible_plays = Array[ExtResource("1_5701n")]([ExtResource("3_8kkme"), ExtResource("4_ha0xy"), ExtResource("5_rtp85"), ExtResource("6_qg6aj"), ExtResource("7_rtp85"), ExtResource("8_6cxiw"), ExtResource("9_d50ja"), ExtResource("17_3cg3p"), ExtResource("16_yfr2u"), ExtResource("27_3cg3p")])
@@ -37,6 +37,6 @@ possible_traits = Array[ExtResource("2_7c8yp")]([ExtResource("2_l3acx")])
 sprites = Dictionary[int, Texture2D]({
 6: ExtResource("30_ysmj0")
 })
-ball_anchor_position_receive = Vector2(60, -115)
-ball_anchor_position_ready = Vector2(110, -145)
+ball_anchor_position_receive = Vector2(60, -210)
+ball_anchor_position_ready = Vector2(100, -85)
 metadata/_custom_type_script = "uid://ehabj4qsgxpl"

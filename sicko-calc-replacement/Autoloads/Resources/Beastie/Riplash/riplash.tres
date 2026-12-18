@@ -1,4 +1,4 @@
-[gd_resource type="Resource" script_class="Beastie" load_steps=15 format=3 uid="uid://bel7bh6gejngq"]
+[gd_resource type="Resource" script_class="Beastie" load_steps=15 format=3 uid="uid://d2e47wkq0wddq"]
 
 [ext_resource type="Script" uid="uid://07ew5v3khpsn" path="res://Autoloads/Resources/Plays/plays.gd" id="1_md10g"]
 [ext_resource type="Script" uid="uid://bslfuaragw1g7" path="res://Autoloads/Resources/Trait/trait.gd" id="2_mbf1s"]
@@ -23,12 +23,12 @@ specie_name = "Riplash"
 internal_name = "shark"
 beastiepedia_id = 59
 bar_color = Color(0.94509804, 0.7647059, 0.28627452, 1)
-body_base_pow = 105
-spirit_base_pow = 29
-mind_base_pow = 40
-body_base_def = 55
-spirit_base_def = 80
-mind_base_def = 105
+body_base_pow = 110
+spirit_base_pow = 34
+mind_base_pow = 45
+body_base_def = 60
+spirit_base_def = 85
+mind_base_def = 110
 plays_string_array = Array[String](["thump", "breaker", "rocket", "hyperspike", "launch", "muscle memory", "shove", "exhaust", "trait dance", "flex", "quick breath", "hunker", "body ready", "shield", "dig", "pump up", "cyclone", "high five", "smack", "jeer", "shake off", "basic hit"])
 traits_string_array = Array[String](["launcher", "steadfast"])
 possible_plays = Array[ExtResource("1_md10g")]([ExtResource("3_5vt0p"), ExtResource("6_earaa"), ExtResource("5_akxu5"), ExtResource("6_rjen3"), ExtResource("7_6mfnk"), ExtResource("8_1kcg5"), ExtResource("9_upwac"), ExtResource("24_qekin")])
